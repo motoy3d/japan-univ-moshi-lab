@@ -384,10 +384,21 @@ export class MoshiLabStack extends Stack {
     }
 
     // ---------- フロントのデプロイ ----------
-    new s3deploy.BucketDeployment(this, "DeploySite", {
+    // ブラウザのキャッシュ: 名前に版の印（ハッシュ）が付く assets/ は長く覚えさせ、
+    // 入口の index.html・config.json などは毎回「最新か」を確かめさせる（no-cache）。
+    // Cache-Control が無いと、ブラウザが自分の判断で古い index.html を使い続け、デプロイ後も古い画面が出ることがある。
+    // 2つに分けるので prune は無効（古い assets/ が残るが、古い画面を開いたままの人の読み込みが失敗しないので都合がよい）。
+    const deployAssets = new s3deploy.BucketDeployment(this, "DeployAssets", {
+      destinationBucket: siteBucket,
+      sources: [s3deploy.Source.asset(path.join(root, "web/dist"), { exclude: ["*", "!assets/**"] })],
+      cacheControl: [s3deploy.CacheControl.fromString("public, max-age=31536000, immutable")],
+      prune: false,
+      memoryLimit: 512,
+    });
+    const deploySite = new s3deploy.BucketDeployment(this, "DeploySite", {
       destinationBucket: siteBucket,
       sources: [
-        s3deploy.Source.asset(path.join(root, "web/dist")),
+        s3deploy.Source.asset(path.join(root, "web/dist"), { exclude: ["assets/**"] }),
         s3deploy.Source.jsonData("config.json", {
           authMode: "cognito",
           cognitoDomain: domain.baseUrl(),
@@ -398,10 +409,13 @@ export class MoshiLabStack extends Stack {
           photoGrading: !!props.photoGrading,
         }),
       ],
+      cacheControl: [s3deploy.CacheControl.noCache()],
+      prune: false,
       distribution,
       distributionPaths: ["/*"],
       memoryLimit: 512,
     });
+    deploySite.node.addDependency(deployAssets); // 新しい index.html より先に、それが読む assets/ を置く
 
     new CfnOutput(this, "SiteUrl", { value: siteUrl });
     new CfnOutput(this, "CognitoDomain", { value: domain.baseUrl() });
