@@ -196,6 +196,16 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
       )}
 
       <h2 id="review">解答・解説</h2>
+      {exam.sections.length > 1 && (
+        // 解説は長い（世界史は79問）ので、大問ごとに飛べるようにする
+        <nav className="review-nav no-print" aria-label="大問へ移動">
+          {exam.sections.map((s) => (
+            <a key={s.label} href={`#rev-${s.label}`} onClick={(e) => { e.preventDefault(); document.getElementById(`rev-${s.label}`)?.scrollIntoView({ behavior: "smooth" }); }}>
+              大問{s.label}
+            </a>
+          ))}
+        </nav>
+      )}
       <div className="row small no-print" style={{ marginBottom: 8 }}>
         <label className="row"><input type="checkbox" checked={onlyWrong} onChange={(e) => setOnlyWrong(e.target.checked)} /> 間違えた問題だけ</label>
         {catFilter && (
@@ -209,7 +219,7 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
         const shown = items.filter(({ q }) => (!onlyWrong || !resultById.get(q.id)?.correct) && (!catFilter || q.category === catFilter));
         if (!shown.length) return null;
         return (
-          <div className="card" key={s.label} style={{ marginBottom: 12 }}>
+          <div className="card review-sec" id={`rev-${s.label}`} key={s.label} style={{ marginBottom: 12 }}>
             <h3 style={{ marginTop: 0, fontFamily: "var(--font-en)" }}>{s.label}</h3>
             {shown.map(({ q, g }) => {
               const res = resultById.get(q.id);

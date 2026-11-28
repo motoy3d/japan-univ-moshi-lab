@@ -91,7 +91,7 @@ function WebExam({ exam }: { exam: Exam }) {
   }, [started]);
 
   const qs = useMemo(() => allQuestions(exam), [exam]);
-  const answeredCount = qs.filter((q) => draft.answers[q.id] !== undefined && draft.answers[q.id] !== "").length;
+  const answeredCount = qs.filter((q) => draft.answers[q.id] != null && draft.answers[q.id] !== "").length;
   const elapsed = started ? Math.floor((now - draft.startedAt) / 1000) : 0;
   const remain = exam.durationMin * 60 - elapsed;
   const timeUp = started && remain <= 0;
@@ -121,7 +121,19 @@ function WebExam({ exam }: { exam: Exam }) {
     window.scrollTo({ top: 0 });
     document.querySelectorAll(".take-body > .pane").forEach((p) => (p.scrollTop = 0));
   };
+  // 語群（50語以上）から選ぶ空欄は、本文の空欄を押したその場で一覧を開く（設問の画面へ移らずに済む）
+  const [picking, setPicking] = useState<{ q: Question; g: QuestionGroup } | null>(null);
   const jumpTo = (q: Question) => {
+    const g = exam.sections[draft.section].groups.find((x) => x.questions.some((y) => y.id === q.id));
+    if (q.kind === "mark" && g?.choiceStart && g.choices) {
+      // スマホでは一覧が下半分を覆うので、押した空欄を画面の上の方へ動かし、前後の文を見ながら選べるようにする
+      const el = document.activeElement as HTMLElement | null;
+      if (el?.classList.contains("blank") && matchMedia("(max-width: 820px)").matches) {
+        window.scrollBy({ top: el.getBoundingClientRect().top - 110 });
+      }
+      setPicking({ q, g });
+      return;
+    }
     if (pane !== "questions") scrollPos.current.passage = window.scrollY;
     setPane("questions");
     requestAnimationFrame(() => {
@@ -142,10 +154,11 @@ function WebExam({ exam }: { exam: Exam }) {
           <ol style={{ paddingLeft: "1.2em", margin: 0, fontSize: 14 }}>
             <li>試験時間は <b>{exam.durationMin}分</b> です。開始するとタイマーが動き出します。</li>
             <li>解答は自動で端末に一時保存されます。途中でページを閉じても、同じ端末なら続きから再開できます。</li>
-            <li>本文中の空所をタップすると、その設問に移動します。</li>
+            {!usesTwoDigitMarks(exam) && <li>本文中の空所をタップすると、その設問に移動します。</li>}
             {usesTwoDigitMarks(exam) ? (
               <>
-                <li>空欄は、各大問の語群から語句を選びます（本番では語群の2桁の番号をマーク）。問2以降は語句を入力してください。</li>
+                <li>問1の空欄は、本文の空欄を押すと語群の一覧が開くので、そこから選びます（本番では語群の2桁の番号をマーク）。</li>
+                <li>問2以降（語句・論述）は、「設問」の画面の入力欄に書きます（本番では解答用紙Bに記入）。</li>
                 <li>字数指定のある論述は自動採点されません。提出後に模範解答と採点の観点を見て、自分で点を付けます。</li>
               </>
             ) : (
@@ -209,7 +222,7 @@ function WebExam({ exam }: { exam: Exam }) {
             <SectionHead section={section} />
           )}
           {section.groups.map((g, gi) => (
-            <GroupView key={gi} group={g} answers={draft.answers} onPick={setAnswer} onText={setText} onBlank={jumpTo} disabled={timeUp} />
+            <GroupView key={gi} group={g} answers={draft.answers} onPick={setAnswer} onText={setText} onBlank={jumpTo} onWord={(q) => setPicking({ q, g })} disabled={timeUp} />
           ))}
           <div className="row submit-area">
             {draft.section > 0 && <button className="btn" onClick={() => goSection(draft.section - 1)}>← 大問{exam.sections[draft.section - 1].label}</button>}
@@ -222,6 +235,18 @@ function WebExam({ exam }: { exam: Exam }) {
         </div>
       </div>
 
+      {picking && (
+        <WordPicker
+          q={picking.q}
+          group={picking.g}
+          answers={draft.answers}
+          onChoose={(i) => {
+            setDraft((d) => ({ ...d, answers: { ...d.answers, [picking.q.id]: i } }));
+            setPicking(null);
+          }}
+          onClose={() => setPicking(null)}
+        />
+      )}
       {(confirm || timeUp) && (
         <div className="modal-bg" role="dialog" aria-modal="true">
           <div className="modal">
@@ -311,30 +336,48 @@ function PassageView({ passage: p, answers, onBlank, qs, groups }: { passage: Pa
 }
 
 function GroupView({
-  group, answers, onPick, onText, onBlank, disabled,
+  group, answers, onPick, onText, onBlank, onWord, disabled,
 }: {
   group: QuestionGroup;
   answers: Answers;
   onPick: (id: string, v: number) => void;
   onText: (id: string, v: string) => void;
   onBlank: (q: Question) => void;
+  onWord: (q: Question) => void;
   disabled: boolean;
 }) {
+  const wordGroup = !!(group.choiceStart && group.choices);
   return (
     <div className="q-group">
       {group.instruction && <p className="instruction">{group.instruction}</p>}
+      {/* 本番の指示文は紙の解答用紙のもの。画面での答え方を添える */}
+      {wordGroup && <p className="web-hint">画面では、本文の空欄か下のボタンを押して、語群から選びます。</p>}
+      {!wordGroup && /解答用紙B/.test(group.instruction ?? "") && <p className="web-hint">画面では、下の入力欄に記入します。</p>}
       {group.passage && <PassageView passage={group.passage} answers={answers} onBlank={onBlank} qs={group.questions} />}
       {group.wordBox && (
         <div className="word-box" aria-label="語群">
           {group.wordBox.map((w) => <span key={w}>{w}</span>)}
         </div>
       )}
-      {group.choices && (
+      {group.choices && !wordGroup && (
         <div className="shared-choices">
           <ol start={group.choiceStart ?? 1}>{group.choices.map((c, i) => <li key={i}>{c}</li>)}</ol>
         </div>
       )}
-      {group.questions.map((q) => (
+      {wordGroup && (
+        <div className="word-blanks">
+          {group.questions.map((q) => {
+            const v = answers[q.id] as number | null | undefined;
+            return (
+              <button key={q.id} id={`q-${q.kind}-${q.no}`} type="button" className={`word-blank ${v ? "filled" : ""}`} disabled={disabled} onClick={() => onWord(q)}>
+                <span className="q-no">({questionLabel(q)})</span>
+                {v ? <span className="wb-val"><b>{choiceNumber(group, v)}</b> {group.choices![v - 1]}</span> : <span className="wb-empty">語群から選ぶ</span>}
+              </button>
+            );
+          })}
+        </div>
+      )}
+      {!wordGroup && group.questions.map((q) => (
         <div key={q.id} className="question" id={`q-${q.kind}-${q.no}`}>
           <div className="q-head">
             <span className="q-no">({questionLabel(q)})</span>
@@ -389,6 +432,52 @@ function GroupView({
   );
 }
 
+/**
+ * 語群から語句を選ぶ一覧（60語ほど）。番号と語句を並べ、絞り込める。
+ * スマホでは下から出るシート、PC では中央の窓。ほかの空欄で選んだ語には印を付ける。
+ */
+function WordPicker({ q, group, answers, onChoose, onClose }: {
+  q: Question; group: QuestionGroup; answers: Answers; onChoose: (i: number | null) => void; onClose: () => void;
+}) {
+  const [filter, setFilter] = useState("");
+  const current = answers[q.id] as number | null | undefined;
+  const used = new Map(group.questions.filter((x) => x.id !== q.id && answers[x.id]).map((x) => [answers[x.id] as number, questionLabel(x)]));
+  const inputRef = useRef<HTMLInputElement>(null);
+  const closeRef = useRef(onClose);
+  closeRef.current = onClose;
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && closeRef.current();
+    document.addEventListener("keydown", onKey);
+    // 画面の大きい端末だけ入力欄に移る（スマホはキーボードで一覧が隠れるため）
+    if (matchMedia("(min-width: 821px)").matches) inputRef.current?.focus();
+    return () => document.removeEventListener("keydown", onKey);
+  }, []);
+  const f = filter.trim();
+  const items = group.choices!.map((c, i) => ({ i: i + 1, n: choiceNumber(group, i + 1), c })).filter((x) => !f || x.c.includes(f) || String(x.n).startsWith(f));
+  return (
+    <div className="picker-bg" role="presentation" onClick={onClose}>
+      <div className="picker" role="dialog" aria-modal="true" aria-label={`空欄(${questionLabel(q)})の語句を選ぶ`} onClick={(e) => e.stopPropagation()}>
+        <div className="picker-head">
+          <b>空欄（{questionLabel(q)}）</b>
+          <input ref={inputRef} type="search" placeholder="番号・語句で絞り込み" value={filter} onChange={(e) => setFilter(e.target.value)} aria-label="語群を絞り込む" />
+          <button type="button" className="icon-btn" onClick={onClose} aria-label="閉じる">✕</button>
+        </div>
+        <div className="picker-grid">
+          {items.map((x) => (
+            <button key={x.i} type="button" className={`pick ${current === x.i ? "on" : ""} ${used.has(x.i) ? "used" : ""}`} onClick={() => onChoose(x.i)}>
+              <span className="pick-n">{x.n}</span>
+              <span className="pick-c">{x.c}</span>
+              {used.has(x.i) && <span className="pick-used">({used.get(x.i)})で選択</span>}
+            </button>
+          ))}
+          {items.length === 0 && <p className="muted small">当てはまる語句がありません。</p>}
+        </div>
+        {current ? <button type="button" className="btn picker-clear" onClick={() => onChoose(null)}>この空欄の選択を外す</button> : null}
+      </div>
+    </div>
+  );
+}
+
 /* ---------------- 紙で解いた解答の入力 ---------------- */
 function PaperEntry({ exam }: { exam: Exam }) {
   const draftKey = `moshi.draft.${exam.id}.paper`;
@@ -435,7 +524,7 @@ function PaperEntry({ exam }: { exam: Exam }) {
           かかった時間
           <input type="number" min={1} max={300} value={minutes} onChange={(e) => setMinutes(e.target.value)} style={{ width: 90 }} />分
         </label>
-        <h2>マーク（1〜{marks.length}）</h2>
+        <h2>{usesTwoDigitMarks(exam) ? <>空欄（語群の2桁の番号を入力・{marks.length}か所）</> : <>マーク（1〜{marks.length}）</>}</h2>
         <div className="sheet-grid">
           {marks.map(({ q, g, n }) => (
             <div className={`sheet-row ${low.includes(q.id) ? "low" : ""}`} key={q.id}>

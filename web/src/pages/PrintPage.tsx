@@ -358,8 +358,10 @@ export function MarkSheet({ exam, filled, page = 0 }: { exam: Exam; filled?: Rec
 /* ---------------- 記述解答用紙 ---------------- */
 function WriteSheet({ exam }: { exam: Exam }) {
   const secs = exam.sections.filter((s) => s.groups.some((g) => g.questions.some((q) => q.kind === "write")));
+  const rows = secs.reduce((n, s) => n + s.groups.flatMap((g) => g.questions).filter((q) => q.kind === "write").length, 0);
   return (
-    <div className="ws">
+    // 欄が多いとき（世界史など）は行を詰めて、1枚に収める
+    <div className={`ws ${rows > 14 ? "dense" : ""}`}>
       <div className="ws-head">
         <div className="ws-title">{exam.subject}　解答用紙B</div>
         <div className="ws-id">
@@ -376,8 +378,15 @@ function WriteSheet({ exam }: { exam: Exam }) {
               <tbody>
                 {qs.map((q) => (
                   <tr key={q.id}>
-                    <td className="no">({questionLabel(q)})</td>
-                    <td className="ans">{q.maxChars && <span className="small" style={{ opacity: 0.6 }}>（{q.maxChars}字以内）</span>}</td>
+                    <td className={`no ${questionLabel(q).startsWith("問") ? "jp" : ""}`}>{questionLabel(q).startsWith("問") ? questionLabel(q) : `(${questionLabel(q)})`}</td>
+                    <td className="ans">
+                      {q.maxChars ? (
+                        // 字数の指定がある論述は、原稿用紙のように1字1マス（20字ずつ折り返す）
+                        <div className="ws-grid" aria-label={`${q.maxChars}字以内`}>
+                          {Array.from({ length: q.maxChars }, (_, i) => <span key={i} className={(i + 1) % 10 === 0 ? "ten" : ""} />)}
+                        </div>
+                      ) : null}
+                    </td>
                     <td className="score" />
                   </tr>
                 ))}
