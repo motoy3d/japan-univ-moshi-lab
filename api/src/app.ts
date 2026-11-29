@@ -111,7 +111,10 @@ function grade(exam: ExamWithKey, req: SubmitAttemptRequest) {
 }
 
 async function makeAttempt(repo: Repo, exam: ExamWithKey, req: SubmitAttemptRequest, populationKey: string): Promise<AttemptDetail> {
-  const { answers, scored, durationSec, excludedReason } = grade(exam, req);
+  const graded = grade(exam, req);
+  const { answers, scored, durationSec } = graded;
+  // 先に解答・解説を見た人の受験は、正解を知ったうえでの受験なので母集団に入れない
+  const excludedReason = graded.excludedReason ?? ((await repo.hasViewedKey(exam.id, populationKey)) ? "先に解答・解説を見たため" : undefined);
   const attemptId = newAttemptId();
   const sec = Object.fromEntries(scored.sections.map((s) => [s.key, s.score]));
   // ボット的な提出・取り込みは母集団に入れない（「初回」の枠も消費しないので、次のまともな受験が初回扱いになる）
@@ -188,6 +191,22 @@ export async function route(
   if (method === "GET" && m) {
     if (!findExam(m[1])) return err(404, "模試が見つかりません");
     return ok(await currentStats(repo, m[1]));
+  }
+
+  // POST /guest/answer-key（登録なし）・POST /answer-key（ログイン中。JWT 付きの道を通る）
+  //   紙で自己採点する人向けに、提出せずに解答・解説を返す。見た印を残し、以後の受験は偏差値の母集団に入れない
+  if (method === "POST" && (p === "/guest/answer-key" || (p === "/answer-key" && userId))) {
+    const req = parse<{ examId?: string; clientId?: string }>(rawBody) ?? {};
+    const exam = findExam(String(req.examId ?? ""));
+    if (!exam) return err(404, "模試が見つかりません");
+    let key: string;
+    if (p === "/answer-key" && userId) key = userId;
+    else if (typeof req.clientId === "string" && CLIENT_ID.test(req.clientId)) key = `guest:${req.clientId}`;
+    else return err(400, "リクエストが不正です");
+    if ((await over(`key:${key}`, LIMITS.guestPerClientPerDay)) || (ctx.ip && (await over(`ip:${ctx.ip}`, LIMITS.guestPerIpPerDay))))
+      return err(429, "本日の上限に達しました。明日またお試しください");
+    await repo.markKeyViewed(exam.id, key);
+    return ok(exam);
   }
 
   // POST /guest/attempts （登録なし受験: 採点して、結果と正解・解説をまとめて返す。結果は端末に保存する）

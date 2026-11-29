@@ -5,5 +5,6 @@ Disallow: /admin
 Disallow: /settings
 Disallow: /history
 Disallow: /callback
+Disallow: /exams/*/answer-key
 
 Sitemap: https://moshi-lab.com/sitemap.xml

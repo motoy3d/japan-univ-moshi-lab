@@ -12,6 +12,7 @@ interface Data {
   feedback?: FeedbackRecord[];
   photoJobs?: Record<string, PhotoJob[]>;
   hits?: Record<string, number>;
+  keyViews?: Record<string, string>;
 }
 
 /** ローカル開発・テスト用。file を渡すと JSON に保存して再起動後も残す */
@@ -32,6 +33,13 @@ export class MemoryRepo implements Repo {
   }
   async getAttempt(userId: string, attemptId: string) {
     return this.data.attempts[userId]?.find((a) => a.attemptId === attemptId);
+  }
+  async markKeyViewed(examId: string, key: string) {
+    (this.data.keyViews ??= {})[`${examId}#${key}`] = new Date().toISOString();
+    this.save();
+  }
+  async hasViewedKey(examId: string, key: string) {
+    return !!this.data.keyViews?.[`${examId}#${key}`];
   }
   async recordFirstAttempt(examId: string, userId: string, attemptId: string, score: number, bucket: number, sectionScores: Record<string, number>) {
     const key = `${examId}#${userId}`;
@@ -101,6 +109,7 @@ export class MemoryRepo implements Repo {
     delete this.data.profiles[userId];
     if (this.data.photoJobs) delete this.data.photoJobs[userId];
     for (const k of Object.keys(this.data.firsts)) if (k.endsWith(`#${userId}`)) delete this.data.firsts[k];
+    for (const k of Object.keys(this.data.keyViews ?? {})) if (k.endsWith(`#${userId}`)) delete this.data.keyViews![k];
     this.save();
     return n;
   }

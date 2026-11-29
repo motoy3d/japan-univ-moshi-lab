@@ -19,6 +19,12 @@ export interface Repo {
     sectionScores: Record<string, number>,
   ): Promise<boolean>;
   getStats(examId: string): Promise<RawStats>;
+  /**
+   * 提出せずに解答・解説を見た印（紙で自己採点する人向け）。見たあとの受験は偏差値の母集団に入れない。
+   * key は母集団の印と同じ（ログイン中は sub、登録なしは guest:<clientId>）
+   */
+  markKeyViewed(examId: string, key: string): Promise<void>;
+  hasViewedKey(examId: string, key: string): Promise<boolean>;
   getProfile(userId: string): Promise<Profile>;
   putProfile(userId: string, profile: Profile): Promise<void>;
   /** 登録なし受験の匿名記録（KPI・設問の分析用） */

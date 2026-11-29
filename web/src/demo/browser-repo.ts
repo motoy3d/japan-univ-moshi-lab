@@ -12,6 +12,7 @@ interface Data {
   feedback?: FeedbackRecord[];
   photoJobs?: Record<string, PhotoJob[]>;
   hits?: Record<string, number>;
+  keyViews?: Record<string, string>;
   seeded?: number;
 }
 
@@ -48,6 +49,13 @@ export class BrowserRepo implements Repo {
   }
   async getAttempt(userId: string, attemptId: string) {
     return this.data.attempts[userId]?.find((a) => a.attemptId === attemptId);
+  }
+  async markKeyViewed(examId: string, key: string) {
+    (this.data.keyViews ??= {})[`${examId}#${key}`] = new Date().toISOString();
+    this.save();
+  }
+  async hasViewedKey(examId: string, key: string) {
+    return !!this.data.keyViews?.[`${examId}#${key}`];
   }
   async recordFirstAttempt(examId: string, userId: string, attemptId: string, score: number, bucket: number, sectionScores: Record<string, number>) {
     const key = `${examId}#${userId}`;

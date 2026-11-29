@@ -309,6 +309,7 @@ export class MoshiLabStack extends Stack {
     httpApi.addRoutes({ path: "/api/exams", methods: [apigw.HttpMethod.GET], integration });
     httpApi.addRoutes({ path: "/api/exams/{proxy+}", methods: [apigw.HttpMethod.GET], integration });
     httpApi.addRoutes({ path: "/api/guest/attempts", methods: [apigw.HttpMethod.POST], integration });
+    httpApi.addRoutes({ path: "/api/guest/answer-key", methods: [apigw.HttpMethod.POST], integration });
     httpApi.addRoutes({ path: "/api/feedback", methods: [apigw.HttpMethod.POST], integration });
     httpApi.addRoutes({ path: "/api/{proxy+}", methods: [apigw.HttpMethod.GET, apigw.HttpMethod.POST, apigw.HttpMethod.PUT, apigw.HttpMethod.DELETE], integration, authorizer });
 

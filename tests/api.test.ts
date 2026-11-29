@@ -194,3 +194,28 @@ test("撮影採点: ログイン必須・回数制限・この環境で使えな
   assert.equal((await route(repo, "GET", `/api/photo-jobs/${started[0]}`, "u2", undefined)).status, 404);
   assert.equal((await route(repo, "POST", "/api/photo-jobs", "u2", JSON.stringify({ examId: exam.id, images: [] }), services)).status, 400);
 });
+
+test("自己採点用の解答・解説: 提出せずに正解と解説を返し、そのあとの受験は偏差値の母集団に入れない", async () => {
+  const repo = new MemoryRepo();
+  // 登録なし: 端末IDで数える
+  const key = await route(repo, "POST", "/api/guest/answer-key", undefined, JSON.stringify({ examId: exam.id, clientId: "device-key1" }));
+  assert.equal(key.status, 200);
+  const q = (key.body as typeof exam).sections[0].groups[0].questions[0];
+  assert.ok(q.answer !== undefined && q.explanation.length > 0);
+  const after = (await route(repo, "POST", "/api/guest/attempts", undefined, JSON.stringify({ examId: exam.id, answers: perfect, durationSec: 4000, mode: "paper", clientId: "device-key1" }))).body as AttemptReview;
+  assert.equal(after.attempt.counted, false);
+  assert.equal(after.attempt.excludedReason, "先に解答・解説を見たため");
+  assert.equal(after.stats.count, 0);
+  // 別の端末の受験は今までどおり数える
+  const other = (await route(repo, "POST", "/api/guest/attempts", undefined, JSON.stringify({ examId: exam.id, answers: perfect, durationSec: 4000, mode: "paper", clientId: "device-key2" }))).body as AttemptReview;
+  assert.equal(other.attempt.counted, true);
+  // ログイン中: ユーザーで数える
+  assert.equal((await route(repo, "POST", "/api/answer-key", "u-key", JSON.stringify({ examId: exam.id }))).status, 200);
+  await route(repo, "POST", "/api/attempts", "u-key", JSON.stringify({ examId: exam.id, answers: perfect, durationSec: 4000, mode: "paper" }));
+  const [mine] = (await route(repo, "GET", "/api/attempts", "u-key", undefined)).body as { counted: boolean }[];
+  assert.equal(mine.counted, false);
+  // 不正な指定
+  assert.equal((await route(repo, "POST", "/api/guest/answer-key", undefined, JSON.stringify({ examId: exam.id, clientId: "x" }))).status, 400);
+  assert.equal((await route(repo, "POST", "/api/guest/answer-key", undefined, JSON.stringify({ examId: "nope", clientId: "device-key1" }))).status, 404);
+  assert.equal((await route(repo, "POST", "/api/answer-key", undefined, JSON.stringify({ examId: exam.id }))).status, 401);
+});

@@ -19,6 +19,7 @@ import { EXAMS } from "../../content/index";
  *   PK=USER#<sub>  SK=ATTEMPT#<attemptId>  受験記録（attemptId は時刻順に並ぶ）
  *   PK=USER#<sub>  SK=PROFILE              目標偏差値・受験日など
  *   PK=EXAM#<id>   SK=FIRST#<sub>          初回受験の印（母集団の重複防止）
+ *   PK=EXAM#<id>   SK=KEYVIEW#<sub>        提出せずに解答・解説を見た印（以後の受験は母集団に入れない）
  *   PK=EXAM#<id>   SK=STATS                集計値（n, Σx, Σx², ヒストグラム, 大問別合計）
  *   PK=GUEST#<examId> SK=<attemptId>       登録なし受験の匿名記録（clientId 付き）
  *   PK=FEEDBACK#<examId> SK=<日時>#<乱数>  問題への意見・満足度
@@ -64,6 +65,15 @@ export class DynamoRepo implements Repo {
       new GetCommand({ TableName: this.table, Key: { PK: `USER#${userId}`, SK: `ATTEMPT#${attemptId}` } }),
     );
     return r.Item ? strip(r.Item as AttemptDetail) : undefined;
+  }
+
+  async markKeyViewed(examId: string, key: string) {
+    await this.doc.send(new PutCommand({ TableName: this.table, Item: { PK: `EXAM#${examId}`, SK: `KEYVIEW#${key}`, at: new Date().toISOString() } }));
+  }
+
+  async hasViewedKey(examId: string, key: string) {
+    const r = await this.doc.send(new GetCommand({ TableName: this.table, Key: { PK: `EXAM#${examId}`, SK: `KEYVIEW#${key}` } }));
+    return !!r.Item;
   }
 
   async recordFirstAttempt(examId: string, userId: string, attemptId: string, score: number, bucket: number, sectionScores: Record<string, number>) {
@@ -226,7 +236,10 @@ export class DynamoRepo implements Repo {
       keys.push(...((r.Items ?? []) as { PK: string; SK: string }[]));
       ExclusiveStartKey = r.LastEvaluatedKey;
     } while (ExclusiveStartKey);
-    const all = [...keys, ...EXAMS.map((e) => ({ PK: `EXAM#${e.id}`, SK: `FIRST#${userId}` }))];
+    const all = [
+      ...keys,
+      ...EXAMS.flatMap((e) => [{ PK: `EXAM#${e.id}`, SK: `FIRST#${userId}` }, { PK: `EXAM#${e.id}`, SK: `KEYVIEW#${userId}` }]),
+    ];
     for (let i = 0; i < all.length; i += 25) {
       await this.doc.send(
         new BatchWriteCommand({ RequestItems: { [this.table]: all.slice(i, i + 25).map((Key) => ({ DeleteRequest: { Key } })) } }),

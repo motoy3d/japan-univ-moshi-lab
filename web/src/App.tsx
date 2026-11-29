@@ -17,7 +17,7 @@ import { TakePage } from "./pages/TakePage";
 import { PrintPage } from "./pages/PrintPage";
 import { ResultPage } from "./pages/ResultPage";
 import { HistoryPage } from "./pages/HistoryPage";
-import { AnswerKeyPrintPage } from "./pages/AnswerKeyPrintPage";
+import { AnswerKeyPrintPage, LocalAnswerKeyPrintPage, SelfGradeKeyPage } from "./pages/AnswerKeyPrintPage";
 import { SettingsPage } from "./pages/SettingsPage";
 import { PrivacyPage, TermsPage } from "./pages/LegalPages";
 import { AboutPage } from "./pages/AboutPage";
@@ -171,6 +171,8 @@ export function App({ designPreview = false }: { designPreview?: boolean }) {
       <Route path="/results/local/:id" element={open(<LocalResultPage />)} />
       <Route path="/results/:id" element={authed(<ResultPage />)} />
       <Route path="/results/:id/print" element={authed(<AnswerKeyPrintPage />, false)} />
+      <Route path="/results/local/:id/print" element={open(<LocalAnswerKeyPrintPage />, false)} />
+      <Route path="/exams/:id/answer-key" element={open(<SelfGradeKeyPage />, false)} />
       <Route path="/history" element={authed(<HistoryPage />)} />
       <Route path="/settings" element={authed(<SettingsPage />)} />
       <Route path="/admin" element={authed(<AdminPage />)} />

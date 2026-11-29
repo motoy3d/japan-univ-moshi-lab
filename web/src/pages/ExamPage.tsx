@@ -37,6 +37,7 @@ export function ExamPage() {
             <>
               <Link className="btn btn-primary btn-block" to={`/exams/${id}/take`}>今すぐ解く（{e.durationMin}分）</Link>
               <Link className="btn btn-block" to={`/exams/${id}/print`} onClick={() => track("print_open", { exam_id: id })}>印刷して解く</Link>
+              <Link className="btn btn-block" to={`/exams/${id}/answer-key`}>解答・解説を印刷（紙で自己採点）</Link>
             </>
           ) : (
             <>
@@ -49,6 +50,7 @@ export function ExamPage() {
                 </Link>
               )}
               <Link className="btn btn-block" to={`/exams/${id}/take?mode=paper`}>解き終えた答えを入力して採点</Link>
+              <Link className="btn btn-block" to={`/exams/${id}/answer-key`}>解答・解説を印刷（紙で自己採点）</Link>
               <p className="or" aria-hidden>または</p>
               <Link className="btn btn-block" to={`/exams/${id}/take`}>Webで受験する（{e.durationMin}分）</Link>
             </>
