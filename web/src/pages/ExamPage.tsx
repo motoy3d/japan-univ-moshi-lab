@@ -1,3 +1,4 @@
+import { ExamCrumbs, NextExams } from "../components/ExamNav";
 import { useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import { api } from "../api";
@@ -21,7 +22,7 @@ export function ExamPage() {
   const qs = allQuestions(e);
   return (
     <>
-      <p className="muted small" style={{ margin: 0 }}>{e.edition}</p>
+      <ExamCrumbs exam={e} />
       <h1>{e.title}</h1>
       <div className="grid grid-2">
         <div className="card">
@@ -77,6 +78,7 @@ export function ExamPage() {
           </tbody>
         </table>
       </div>
+      <NextExams exam={e} />
       <p className="small muted disclaimer">{e.disclaimer}</p>
     </>
   );

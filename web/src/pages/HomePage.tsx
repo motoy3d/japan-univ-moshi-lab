@@ -1,9 +1,10 @@
-import { Link } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { Link, useSearchParams } from "react-router-dom";
 import { api } from "../api";
 import { getConfig } from "../config";
 import { currentUser } from "../auth";
 import { localResults } from "../guest";
-import { fmtDate, useAsync, useTitle } from "../hooks";
+import { fmtDate, store, useAsync, useTitle } from "../hooks";
 import type { AttemptSummary, ExamListItem } from "../../../shared/types";
 import { Ring, daysUntil, opportunities } from "../components/Motivation";
 import { deviationScore, scoreForDeviation } from "../../../shared/stats";
@@ -20,63 +21,124 @@ function practiceTitle(e: ExamListItem) {
   return e.practiceType && t.startsWith(e.practiceType) ? t.slice(e.practiceType.length).trim() || t : t;
 }
 
+const SUBJECT_KEY = "moshi.subject";
+
+/** 一覧の科目の絞り込み。?subject= があればそれ、無ければ前に選んだもの（無ければ「すべて」） */
+function useSubject(subjects: string[]) {
+  const [params] = useSearchParams();
+  const fromUrl = params.get("subject");
+  const [subject, setSubject] = useState<string>(() => fromUrl ?? store.get<string>(SUBJECT_KEY) ?? "all");
+  useEffect(() => {
+    if (fromUrl) setSubject(fromUrl);
+  }, [fromUrl]);
+  const choose = (v: string) => {
+    setSubject(v);
+    store.set(SUBJECT_KEY, v);
+  };
+  const current = subject !== "all" && subjects.length > 0 && !subjects.includes(subject) ? "all" : subject;
+  return [current, choose] as const;
+}
+
+/** 模試の自己ベストを、マークシートの楕円10個の塗りで見せる */
+function BestMarks({ score, total }: { score: number; total: number }) {
+  const n = Math.round((score / total) * 10);
+  return (
+    <span className="best-marks" aria-hidden>
+      {Array.from({ length: 10 }, (_, i) => <i key={i} className={i < n ? "on" : ""} />)}
+    </span>
+  );
+}
+
 /** 模試と大問演習の一覧（ログインしていなくても見られる） */
 function ExamLists({ exams, list, error }: { exams?: ExamListItem[]; list: AttemptSummary[]; error?: string }) {
-  const mocks = exams?.filter((e) => e.kind !== "practice") ?? [];
-  const practice = exams?.filter((e) => e.kind === "practice") ?? [];
-  const practiceSubjects = [...new Set(practice.map((e) => e.subject))];
+  const subjects = [...new Set((exams ?? []).map((e) => e.subject))];
+  const [subject, setSubject] = useSubject(subjects);
+  const shown = (exams ?? []).filter((e) => subject === "all" || e.subject === subject);
+  const mocks = shown.filter((e) => e.kind !== "practice");
+  const practice = shown.filter((e) => e.kind === "practice");
+  const bySubject = (xs: ExamListItem[]) => subjects.map((sub) => [sub, xs.filter((e) => e.subject === sub)] as const).filter(([, l]) => l.length > 0);
+  const showSubjectHeads = subject === "all" && subjects.length > 1;
   const resultLink = (a: AttemptSummary) => (currentUser() ? `/results/${a.attemptId}` : `/results/local/${a.attemptId}`);
+  const mins = (xs: ExamListItem[]) => {
+    const m = [...new Set(xs.map((e) => e.durationMin))].sort((a, b) => a - b);
+    return m.length > 1 ? `${m[0]}〜${m[m.length - 1]}分` : m.length ? `${m[0]}分` : "";
+  };
   return (
     <>
       {error && <p className="error">{error}</p>}
-      <h2 id="practice">大問演習 <small className="muted">15〜25分・大問1つ</small></h2>
-      <p className="small muted section-lead">模試とは別の問題です。演習で解いた問題が模試に出ることはありません。</p>
-      {!exams && !error && <div className="grid grid-3"><Skeletons n={6} cls="practice-card" /></div>}
-      {/* 科目が2つ以上あるときは、科目ごとに見出しを付けて分ける（英語・世界史が混ざらないように） */}
-      {practiceSubjects.map((subject) => (
-      <section key={subject} aria-label={`大問演習（${subject}）`}>
-      {practiceSubjects.length > 1 && <h3 style={{ margin: "16px 0 8px" }}>{subject}</h3>}
-      <div className="grid grid-3">
-        {practice.filter((e) => e.subject === subject).map((e) => {
-          const mine = list.filter((a) => a.examId === e.id);
-          return (
-            <Link key={e.id} to={`/exams/${e.id}`} className="card exam-card practice-card">
-              <div className="exam-card-top">
-                <span className="badge">{e.practiceType}</span>
-                <span className={`status ${mine.length ? "done" : ""}`}>{mine.length ? `済 ${Math.max(...mine.map((a) => a.score))}/${e.totalPoints}` : `${e.durationMin}分`}</span>
-              </div>
-              <h3>{practiceTitle(e)}</h3>
-              <div className="meta">{e.questionCount}問 ・ {e.totalPoints}点</div>
-            </Link>
-          );
-        })}
-      </div>
-      </section>
-      ))}
+      {subjects.length > 1 && (
+        <div className="subject-tabs" role="tablist" aria-label="科目で絞り込む">
+          {["all", ...subjects].map((s) => (
+            <button key={s} role="tab" aria-selected={subject === s} className={subject === s ? "on" : ""} onClick={() => setSubject(s)}>
+              {s === "all" ? "すべて" : s}
+            </button>
+          ))}
+        </div>
+      )}
 
-      <h2 id="mocks">模試 <small className="muted">本番と同じ時間・形式</small></h2>
-      <p className="small muted section-lead">本番どおりに受けるなら、印刷して紙で解くのがおすすめです。{getConfig().photoGrading ? "解答用紙は撮影して採点できます。" : "解き終えた答えを入力すると採点できます。"}</p>
-      <div className="grid grid-2">
-        {!exams && !error && <Skeletons n={3} cls="mock-skel" />}
-        {mocks.map((e) => {
-          const mine = list.filter((a) => a.examId === e.id);
-          const top = mine.length ? Math.max(...mine.map((a) => a.score)) : 0;
-          return (
-            <Link key={e.id} to={`/exams/${e.id}`} className="card exam-card">
-              <div className="exam-card-top">
-                <span className="badge">{e.edition}</span>
-                <span className={`status ${mine.length ? "done" : ""}`}>{mine.length ? `受験済み ${mine.length}回` : "未受験"}</span>
-              </div>
-              <h3>{e.university}<br /><span>{e.faculty}　{e.subject}</span></h3>
-              <div className="meta">{e.durationMin}分 ・ {e.totalPoints}点満点 ・ {e.questionCount}問</div>
-              <div className="exam-progress" aria-label={`自己ベスト ${top}点`}>
-                <span style={{ width: `${(top / e.totalPoints) * 100}%` }} />
-              </div>
-              <div className="meta">{mine.length ? `自己ベスト ${top} / ${e.totalPoints}点` : "時間を計って1回"}</div>
-            </Link>
-          );
-        })}
-      </div>
+      <section className="home-sec" id="practice" aria-labelledby="practice-h">
+        <header className="home-sec-head">
+          <h2 id="practice-h">大問演習</h2>
+          <p className="home-sec-meta">{mins(practice) || "15〜25分"} ・ 大問1つ{exams ? ` ・ ${practice.length}セット` : ""}</p>
+        </header>
+        <p className="home-sec-lead">すき間の時間に、大問を1つ。模試とは別の問題なので、演習で解いた問題が模試に出ることはありません。</p>
+        {!exams && !error && <div className="grid grid-3"><Skeletons n={6} cls="practice-card" /></div>}
+        {bySubject(practice).map(([sub, items]) => (
+          <div key={sub} className="subject-group">
+            {showSubjectHeads && <h3 className="subject-head">{sub}<small>{items.length}セット</small></h3>}
+            <div className="grid grid-3">
+              {items.map((e) => {
+                const mine = list.filter((a) => a.examId === e.id);
+                return (
+                  <Link key={e.id} to={`/exams/${e.id}`} className="card exam-card practice-card">
+                    <div className="exam-card-top">
+                      <span className="badge">{e.practiceType}</span>
+                      <span className={`status ${mine.length ? "done" : ""}`}>{mine.length ? `済 ${Math.max(...mine.map((a) => a.score))}/${e.totalPoints}` : `${e.durationMin}分`}</span>
+                    </div>
+                    <h3>{practiceTitle(e)}</h3>
+                    <div className="meta">{e.questionCount}問 ・ {e.totalPoints}点</div>
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        ))}
+      </section>
+
+      <section className="home-sec" id="mocks" aria-labelledby="mocks-h">
+        <header className="home-sec-head">
+          <h2 id="mocks-h">模試</h2>
+          <p className="home-sec-meta">本番と同じ時間・形式{exams ? ` ・ ${mocks.length}回分` : ""}</p>
+        </header>
+        <p className="home-sec-lead">本番どおりに受けるなら、印刷して紙で解くのがおすすめです。{getConfig().photoGrading ? "解答用紙は撮影して採点できます。" : "解き終えた答えを入力すると採点できます。"}</p>
+        {!exams && !error && <div className="grid grid-mocks"><Skeletons n={3} cls="mock-skel" /></div>}
+        {bySubject(mocks).map(([sub, items]) => (
+          <div key={sub} className="subject-group">
+            {showSubjectHeads && <h3 className="subject-head">{sub}<small>{items.length}回分</small></h3>}
+            <div className="grid grid-mocks">
+              {items.map((e) => {
+                const mine = list.filter((a) => a.examId === e.id);
+                const top = mine.length ? Math.max(...mine.map((a) => a.score)) : 0;
+                return (
+                  <Link key={e.id} to={`/exams/${e.id}`} className="mock-card">
+                    <div className="mock-top">
+                      <span className="mock-edition">{e.edition} 予想模試</span>
+                      <span className={`status ${mine.length ? "done" : ""}`}>{mine.length ? `受験済み ${mine.length}回` : "未受験"}</span>
+                    </div>
+                    <p className="mock-univ">{e.university} {e.faculty}</p>
+                    <h3 className="mock-subject">{e.subject}</h3>
+                    <p className="mock-meta">{e.durationMin}分 ・ {e.totalPoints}点満点 ・ {e.questionCount}問</p>
+                    <div className="mock-best">
+                      <BestMarks score={top} total={e.totalPoints} />
+                      <span>{mine.length ? `自己ベスト ${top} / ${e.totalPoints}点` : "まだ受けていません"}</span>
+                    </div>
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        ))}
+      </section>
 
       {list.length > 0 && (
         <>
@@ -126,7 +188,7 @@ function GuestHome() {
           <p className="hero-sub">大問の並びも、設問の数も、本番に合わせて作っています。<b>無料・登録なし</b>で、すぐ受けられます。</p>
           <div className="row" style={{ marginTop: 14 }}>
             {firstPractice && <a className="btn btn-hero" href="#practice">大問演習（15〜25分）</a>}
-            {firstMock && <Link className="btn btn-ghost" to={`/exams/${firstMock.id}`}>模試（90分）</Link>}
+            {firstMock && <a className="btn btn-ghost" href="#mocks">模試（本番と同じ時間）</a>}
           </div>
           <p className="hero-more"><Link to="/about">模試ラボのこだわり →</Link></p>
         </div>

@@ -1,3 +1,4 @@
+import { ExamCrumbs } from "../components/ExamNav";
 import { useSerifFont } from "../fonts";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
@@ -148,7 +149,7 @@ function WebExam({ exam }: { exam: Exam }) {
   if (!started) {
     return (
       <div className="container" style={{ maxWidth: 640 }}>
-        <p className="muted small" style={{ margin: 0 }}>{exam.edition}</p>
+        <ExamCrumbs exam={exam} tail="受験の前に" />
         <h1>{exam.title}</h1>
         <div className="card">
           <ol style={{ paddingLeft: "1.2em", margin: 0, fontSize: 14 }}>

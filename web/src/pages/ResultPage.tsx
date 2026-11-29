@@ -1,3 +1,4 @@
+import { ExamCrumbs, NextExams } from "../components/ExamNav";
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { api } from "../api";
@@ -78,6 +79,7 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
 
   return (
     <>
+      <ExamCrumbs exam={exam} tail="結果" />
       <p className="muted small" style={{ margin: 0 }}>
         {fmtDate(a.createdAt)} ／ {a.mode === "paper" ? "紙で受験" : "Web受験"}
         {!a.counted && (a.excludedReason ? ` ／ ${a.excludedReason}、偏差値の母集団には含まれません` : " ／ 2回目以降（偏差値の母集団には含まれません）")}
@@ -257,6 +259,7 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
           </div>
         );
       })}
+      <NextExams exam={exam} />
     </>
   );
 }
