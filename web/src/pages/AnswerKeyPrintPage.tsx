@@ -74,7 +74,15 @@ const qName = (q: { kind: string } & Parameters<typeof questionLabel>[0]) => {
 
 /** 正解の表示。記述は1つ目を正解として太字にし、ほかは「別解」として小さく添える */
 function Correct({ q, g }: { q: ExamWithKey["sections"][number]["groups"][number]["questions"][number]; g: ExamWithKey["sections"][number]["groups"][number] }) {
-  if (q.kind !== "write") return <>{g.choiceStart ? answerText(q, g.choices, q.answer, g.choiceStart) : String(q.answer)}</>;
+  // マークは番号だけでなく選択肢の語句も出す（例: 4. Although）
+  // 長い選択肢（文）は先頭だけにして、答えの欄が縦に伸びないようにする
+  if (q.kind !== "write") {
+    const t = answerText(q, g.choices, q.answer, g.choiceStart ?? 1);
+    if (t.length <= 26) return <>{t}</>;
+    const cut = t.slice(0, 25);
+    const sp = cut.lastIndexOf(" "); // 英語は語の切れ目で切る
+    return <>{(sp > 8 ? cut.slice(0, sp) : cut).replace(/[,;:]$/, "")}…</>;
+  }
   const [first, ...rest] = q.answer as string[];
   return <>{first}{rest.length > 0 && <span className="ak-alt">別解: {rest.join("、")}</span>}</>;
 }
