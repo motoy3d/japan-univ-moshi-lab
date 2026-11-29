@@ -391,7 +391,9 @@ export class MoshiLabStack extends Stack {
     // 2つに分けるので prune は無効（古い assets/ が残るが、古い画面を開いたままの人の読み込みが失敗しないので都合がよい）。
     const deployAssets = new s3deploy.BucketDeployment(this, "DeployAssets", {
       destinationBucket: siteBucket,
-      sources: [s3deploy.Source.asset(path.join(root, "web/dist"), { exclude: ["*", "!assets/**"] })],
+      // web/dist/assets の中身を assets/ に置く（除外の指定で絞ると、すべてが外れて何も置かれないことがあった）
+      sources: [s3deploy.Source.asset(path.join(root, "web/dist/assets"))],
+      destinationKeyPrefix: "assets/",
       cacheControl: [s3deploy.CacheControl.fromString("public, max-age=31536000, immutable")],
       prune: false,
       memoryLimit: 512,
