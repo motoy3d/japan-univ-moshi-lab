@@ -23,3 +23,13 @@ export function loadFont(name: keyof typeof FAMILIES) {
 export function useSerifFont() {
   useEffect(() => loadFont("serif"), []);
 }
+
+/** 明朝などの書体の読み込みを待ってから印刷画面を開く（読み込み前に印刷すると、別の書体で印刷される） */
+export async function printWhenFontsReady() {
+  try {
+    await Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 3000))]);
+  } catch {
+    /* 待てなくても印刷はする */
+  }
+  window.print();
+}

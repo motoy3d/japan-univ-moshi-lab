@@ -23,7 +23,8 @@
   --radius: 10px;
   --shadow: 0 1px 2px rgb(0 0 0 / 0.06), 0 2px 8px rgb(0 0 0 / 0.04);
   --font-ui: "Noto Sans JP", system-ui, -apple-system, "Hiragino Sans", sans-serif;
-  --font-en: "Tinos", "Times New Roman", Times, serif;
+  /* 英文用。日本語が混ざる（世界史の本文など）ときは、日本語の字だけ明朝で出す */
+  --font-en: "Tinos", "Times New Roman", Times, "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
   --font-jp-serif: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
   color-scheme: light;
 }
@@ -1088,3 +1089,7 @@ main.container { min-height: 100dvh; } /* フッターを最初から画面の�
 .ak .exp.self { grid-template-columns: 24mm 30mm 1fr; }
 .ak-mark { white-space: nowrap; }
 .ak-alt { display: block; font-weight: 400; font-size: 0.82em; color: #444; }
+
+/* ---- 下線部の記号 (a)〜(f): 印刷で「( )」のようにつぶれないよう、本文に近い大きさにする ---- */
+.uline-no { font-size: 0.85em; vertical-align: 0.05em; margin-right: 2px; font-weight: 600; letter-spacing: 0.02em; }
+.b-passage .uline-no { font-size: 0.88em; }

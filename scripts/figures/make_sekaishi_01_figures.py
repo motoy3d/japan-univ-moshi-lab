@@ -99,7 +99,7 @@ def make_graph(csv_path):
 <line x1="{L}" y1="{H - B}" x2="{W - R}" y2="{H - B}" stroke="#000"/>
 <polyline points="{line}" fill="none" stroke="#000" stroke-width="2"/>
 {lab}
-<text x="{L - 30}" y="{(T + H - B) / 2:.1f}" font-size="11" text-anchor="middle" font-family="{FONT}" writing-mode="tb">円</text>
+<text x="{L - 6}" y="{T - 11}" font-size="11" text-anchor="end" font-family="{FONT}">（円）</text>
 <text x="{(W + L) / 2:.1f}" y="{H - 10}" font-size="12" text-anchor="middle" font-family="{FONT}">年</text>
 </svg>
 '''

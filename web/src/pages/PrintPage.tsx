@@ -1,3 +1,4 @@
+import { printWhenFontsReady } from "../fonts";
 import { useSerifFont } from "../fonts";
 import { useEffect, useState, type ReactNode } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
@@ -79,7 +80,7 @@ export function PrintPage() {
             <input type="checkbox" checked={parts.has(k)} onChange={() => toggle(k)} /> {label}
           </label>
         ))}
-        <button className="btn btn-primary" onClick={() => window.print()} style={{ marginLeft: "auto" }}>
+        <button className="btn btn-primary" onClick={printWhenFontsReady} style={{ marginLeft: "auto" }}>
           印刷 / PDFで保存
         </button>
         <span className="small muted" style={{ width: "100%" }}>
