@@ -4,6 +4,7 @@ import type { ExamWithKey } from "../shared/types";
 import keioShogakuEigo01 from "./exams/keio-shogaku-eigo-01.json";
 import keioShogakuEigo02 from "./exams/keio-shogaku-eigo-02.json";
 import keioShogakuEigo03 from "./exams/keio-shogaku-eigo-03.json";
+import keioShogakuEigo04 from "./exams/keio-shogaku-eigo-04.json";
 import keioShogakuSekaishi01 from "./exams/keio-shogaku-sekaishi-01.json";
 import keioShogakuEigoP01 from "./practice/keio-shogaku-eigo-p01.json";
 import keioShogakuEigoP02 from "./practice/keio-shogaku-eigo-p02.json";
@@ -15,7 +16,7 @@ import keioShogakuSekaishiP01 from "./practice/keio-shogaku-sekaishi-p01.json";
 import keioShogakuSekaishiP02 from "./practice/keio-shogaku-sekaishi-p02.json";
 import keioShogakuSekaishiP03 from "./practice/keio-shogaku-sekaishi-p03.json";
 
-const MOCKS = [keioShogakuEigo01, keioShogakuEigo02, keioShogakuEigo03, keioShogakuSekaishi01] as ExamWithKey[];
+const MOCKS = [keioShogakuEigo01, keioShogakuEigo02, keioShogakuEigo03, keioShogakuEigo04, keioShogakuSekaishi01] as ExamWithKey[];
 const PRACTICE = [keioShogakuEigoP01, keioShogakuEigoP02, keioShogakuEigoP03, keioShogakuEigoP04, keioShogakuEigoP05, keioShogakuEigoP06, keioShogakuSekaishiP01, keioShogakuSekaishiP02, keioShogakuSekaishiP03] as ExamWithKey[];
 
 export const EXAMS: ExamWithKey[] = [...MOCKS, ...PRACTICE];
