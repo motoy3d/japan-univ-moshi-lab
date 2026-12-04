@@ -1,0 +1,212 @@
+{
+  "id": "keio-shogaku-eigo-p12",
+  "kind": "practice",
+  "practiceType": "長文（学術）",
+  "profile": "keio-shogaku-eigo",
+  "university": "慶應義塾大学",
+  "faculty": "商学部",
+  "subject": "英語",
+  "title": "大問演習12 長文（学術）二つの側をもつ市場",
+  "edition": "大問演習",
+  "durationMin": 25,
+  "totalPoints": 42,
+  "coverNotes": [
+    "解答は、マークの設問は番号を、記述の設問は英単語を解答欄に記入すること。",
+    "問題冊子の余白は下書きに用いてよい。"
+  ],
+  "disclaimer": "本演習は、過去の出題形式を参考に独自に作成したオリジナル問題です。慶應義塾大学および同大学の入学試験とは一切関係がありません。模試（第1回・第2回…）とは別の問題で、模試に再び出ることはありません。",
+  "sections": [
+    {
+      "label": "I",
+      "instruction": "次の英文を読み、（1）〜（10）の設問について最も適切なものを選択肢 1〜4 から選び、その番号を解答用紙A（マークシート）の解答欄（1）〜（10）にマークしなさい。",
+      "passage": {
+        "paragraphs": [
+          "Many of the most valuable firms of recent decades share a peculiar structure. Rather than manufacturing commodities themselves, they operate platforms that bring together distinct groups of users who derive benefits from one another's participation: buyers and sellers in an online marketplace, drivers and passengers in a ride-hailing service, advertisers and readers in a search engine. Economists describe such arrangements as two-sided markets, and their analysis has {{b:1}} several long-standing assumptions about competition and pricing.",
+          "The defining feature of a two-sided market is the presence of indirect network effects. The utility of the platform to members of one group is contingent on the number of participants in the other: a marketplace with many sellers attracts buyers, and a marketplace with many buyers attracts sellers. {{b:2}}, a platform that gains an early advantage may find that its growth becomes self-sustaining, while a rival with a smaller network struggles to entice either side. Economists characterize such markets as exhibiting positive feedback, in which incremental advantages are amplified rather than dissipated. This dynamic illuminates why such markets are frequently dominated by one or two firms.",
+          "The concept was formalized in the early 2000s, partly in response to puzzles in the payment card industry. A card network must induce consumers to carry its cards and merchants to accept them, and neither group has much reason to participate unless the other already does. The fees that merchants pay, which consumers rarely see, have long been a source of controversy, and economists found that the standard tools for assessing whether such fees were excessive did not adequately capture the interdependence of the two sides.",
+          "The pricing strategies of platforms can appear irrational when viewed through the lens of conventional economics. Many platforms charge one side nothing at all, or even subsidize it, while recovering their costs from the other. Newspapers often sold copies at prices below the cost of printing them, relying on advertisers to offset the deficit; manufacturers of game consoles have sometimes sold consoles at a loss and earned their profits from fees paid by game developers. {{u:5|What looks like generosity toward one group is better understood as an investment in attracting the other}}. The side that is more sensitive to price, or whose presence is more valuable to the other side, is typically the one that receives preferential treatment.",
+          "Launching a platform presents a distinctive difficulty, often described as the chicken-and-egg problem. Buyers will not join a marketplace without sellers, and sellers will not join without buyers. Successful platforms have circumvented this dilemma in various ways: by initially supplying one side themselves, by concentrating on a small community in which both sides could be recruited simultaneously, or by offering substantial inducements to early participants. {{b:3}} such strategies are expensive, they are frequently the only means of reaching the point at which network effects begin to operate.",
+          "For antitrust authorities, two-sided markets pose genuine analytical challenges. A conventional test of market power asks whether a firm can profitably raise prices above costs, but a platform that charges consumers nothing may nonetheless exercise considerable power over the businesses that depend on it for access to those consumers. {{u:6|A price of zero is not necessarily evidence of a competitive market}}. Moreover, conduct that would arouse suspicion in a conventional industry, such as selling below cost, may be a legitimate response to the structure of a two-sided market, while conduct that appears harmless may serve to entrench a dominant position.",
+          "Some economists argue that the dominance of a single platform is partly beneficial, since users on both sides gain from being part of the largest possible network. Others contend that this argument is exaggerated, pointing out that users frequently participate in several platforms simultaneously, a practice known as multihoming, which limits the advantages of size. Where multihoming is inexpensive, as when a driver can easily work for two ride-hailing services, competition among platforms may remain vigorous. {{b:4}} switching is costly, because users' data, reputations, or social connections cannot easily be transferred, a dominant platform may face little effective challenge.",
+          "These considerations have prompted proposals to require that platforms allow users to transfer their data, or to operate in ways that are compatible with competitors. {{u:7|Such measures aim not to eliminate network effects but to prevent them from becoming permanent barriers}}. Proponents point to telecommunications, where rules allowing customers to keep their telephone numbers when changing providers reduced the cost of switching without undermining the networks themselves. Whether similar measures can succeed without diminishing the benefits that large digital networks provide remains one of the central questions in the economics of platforms."
+        ],
+        "notes": [
+          "ride-hailing 配車サービス",
+          "inducement 誘因",
+          "entrench 固定化する、根づかせる"
+        ],
+        "source": "[Original passage written for this mock exam]"
+      },
+      "groups": [
+        {
+          "instruction": "(i) In the context of this passage, choose the most suitable expression to fill in each blank.",
+          "answerLine": true,
+          "questions": [
+            {
+              "id": "m1",
+              "kind": "mark",
+              "no": 1,
+              "category": "vocab",
+              "choices": [
+                "invented",
+                "confirmed",
+                "unsettled",
+                "simplified"
+              ],
+              "points": 3,
+              "answer": 3,
+              "explanation": "二つの側をもつ市場の分析は、競争と価格についての長年の前提を『揺るがした』。後の段落で、従来の経済学では不合理に見える価格設定や、従来の市場支配力の検査が当てはまらないことが述べられる。unsettled。confirmed（裏づけた）は逆、invented（作り出した）・simplified（単純にした）も後の内容と合わない。"
+            },
+            {
+              "id": "m2",
+              "kind": "mark",
+              "no": 2,
+              "category": "logic",
+              "choices": [
+                "Consequently",
+                "Nonetheless",
+                "Conversely",
+                "Meanwhile"
+              ],
+              "points": 3,
+              "answer": 1,
+              "explanation": "一方の側の価値がもう一方の人数で決まる『結果として』、早く優位に立った基盤は自然に成長し続ける。Consequently。Nonetheless（それでも）は逆接、Conversely（逆に）・Meanwhile（その間に）は因果を表さない。"
+            },
+            {
+              "id": "m3",
+              "kind": "mark",
+              "no": 3,
+              "category": "logic",
+              "choices": [
+                "Although",
+                "Because",
+                "Unless",
+                "Once"
+              ],
+              "points": 3,
+              "answer": 1,
+              "explanation": "「これらの戦略は費用がかかる『が』、ネットワーク効果が働き始める地点に達する唯一の手段であることが多い」という譲歩。Although。Because では因果になり、Unless・Once では意味が通らない。"
+            },
+            {
+              "id": "m4",
+              "kind": "mark",
+              "no": 4,
+              "category": "logic",
+              "choices": [
+                "Even if",
+                "Unless",
+                "Where",
+                "So that"
+              ],
+              "points": 3,
+              "answer": 3,
+              "explanation": "前文の Where multihoming is inexpensive（複数の基盤の併用が安くすむ場合）と対になる『乗り換えの費用が高い場合には』。Where。Even if・Unless では「支配的な基盤への挑戦がほとんどない」という結論と論理が合わず、So that は文が成り立たない。"
+            }
+          ]
+        },
+        {
+          "instruction": "(ii) In the context of this passage, choose the best answer for each question.",
+          "answerLine": true,
+          "questions": [
+            {
+              "id": "m5",
+              "kind": "mark",
+              "no": 5,
+              "category": "paraphrase",
+              "prompt": "What does the author mean by underlined (5)?",
+              "choices": [
+                "Platforms often give money to charities in order to improve their reputation.",
+                "Charging one group little or nothing is a deliberate strategy to attract the other group.",
+                "Platforms usually lose money on both sides of the market.",
+                "Advertisers are more generous than readers."
+              ],
+              "points": 5,
+              "answer": 2,
+              "explanation": "片方を無料にしたり補助したりするのは、気前のよさではなく、もう片方を引きつけるための投資だ、という意味。2 が一致。1・4 は本文にない。3 は「もう一方の側から費用を回収する」と矛盾。"
+            },
+            {
+              "id": "m6",
+              "kind": "mark",
+              "no": 6,
+              "category": "paraphrase",
+              "prompt": "Underlined (6) suggests that ___.",
+              "choices": [
+                "free services are always of lower quality than paid ones",
+                "a platform that charges consumers nothing may still have great power in the market",
+                "competition authorities should require platforms to charge consumers",
+                "markets in which prices are zero cannot be studied by economists"
+              ],
+              "points": 5,
+              "answer": 2,
+              "explanation": "直前の「消費者から何も取らない基盤でも、消費者に届くために依存する事業者に対しては大きな力をふるいうる」の言い換え。2 が一致。1・3・4 は本文にない。"
+            },
+            {
+              "id": "m7",
+              "kind": "mark",
+              "no": 7,
+              "category": "paraphrase",
+              "prompt": "Which one of the following best explains underlined (7)?",
+              "choices": [
+                "The proposals are intended to stop large networks from forming at all.",
+                "The proposals aim to make it harder for users to leave a platform.",
+                "The proposals would force all platforms to merge into a single network.",
+                "The proposals try to keep the benefits of network effects while making it easier for rivals to compete."
+              ],
+              "points": 5,
+              "answer": 4,
+              "explanation": "ネットワーク効果そのものをなくすのではなく、それが恒久的な参入の壁になるのを防ぐのがねらい。電話番号を持ち運べる制度の例も「乗り換えの費用を下げつつ、ネットワークは損なわなかった」。4 が一致。1 は not to eliminate と矛盾、3・2 は逆。"
+            },
+            {
+              "id": "m8",
+              "kind": "mark",
+              "no": 8,
+              "category": "detail",
+              "prompt": "According to the passage, what is the \"chicken-and-egg problem\" faced by new platforms?",
+              "choices": [
+                "Platforms cannot decide which product to sell first.",
+                "Each group of users is unwilling to join until the other group is already present.",
+                "Early participants usually leave as soon as the platform becomes popular.",
+                "Competition authorities refuse to approve new platforms."
+              ],
+              "points": 5,
+              "answer": 2,
+              "explanation": "第5段落「売り手がいなければ買い手は参加せず、買い手がいなければ売り手は参加しない」と一致する 2。1・3・4 は本文にない。"
+            },
+            {
+              "id": "m9",
+              "kind": "mark",
+              "no": 9,
+              "category": "detail",
+              "prompt": "Which one of the following is NOT mentioned in the passage as a way in which platforms have solved the problem of launching?",
+              "choices": [
+                "Merging with an established rival platform.",
+                "Concentrating on a small community where both sides can be recruited together.",
+                "Offering large incentives to early participants.",
+                "Supplying one side of the market themselves at first."
+              ],
+              "points": 5,
+              "answer": 1,
+              "explanation": "第5段落に、最初は片方を自ら供給する、両方を同時に集められる小さな共同体に絞る、初期の参加者に大きな誘因を与える、の三つが挙がっている。既存の競合との合併は述べられていないので 1。"
+            },
+            {
+              "id": "m10",
+              "kind": "mark",
+              "no": 10,
+              "category": "main-idea",
+              "prompt": "Which one of the following titles best captures the main idea of the passage?",
+              "choices": [
+                "How to Start a Successful Online Business",
+                "The History of the Payment Card",
+                "Why Newspapers Lost Their Advertisers",
+                "The Economics of Platforms That Serve Two Groups at Once"
+              ],
+              "points": 5,
+              "answer": 4,
+              "explanation": "二つの利用者集団をつなぐ基盤の仕組み（間接的ネットワーク効果）、価格設定、立ち上げの難しさ、競争政策の課題を論じた文章。4 が全体を表す。1 は実用の助言ではない。3・2 は一部の例にすぎない。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

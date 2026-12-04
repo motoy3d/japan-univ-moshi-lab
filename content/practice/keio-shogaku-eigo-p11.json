@@ -1,0 +1,266 @@
+{
+  "id": "keio-shogaku-eigo-p11",
+  "kind": "practice",
+  "practiceType": "記述（語形・名詞形）",
+  "profile": "keio-shogaku-eigo",
+  "university": "慶應義塾大学",
+  "faculty": "商学部",
+  "subject": "英語",
+  "title": "大問演習11 記述（動詞の語形・名詞形）",
+  "edition": "大問演習",
+  "durationMin": 15,
+  "totalPoints": 33,
+  "coverNotes": [
+    "解答は、マークの設問は番号を、記述の設問は英単語を解答欄に記入すること。",
+    "問題冊子の余白は下書きに用いてよい。"
+  ],
+  "disclaimer": "本演習は、過去の出題形式を参考に独自に作成したオリジナル問題です。慶應義塾大学および同大学の入学試験とは一切関係がありません。模試（第1回・第2回…）とは別の問題で、模試に再び出ることはありません。",
+  "sections": [
+    {
+      "label": "VII",
+      "instruction": "次の英文を読み、空所（a）〜（f）に入る、文脈の上で最も適した動詞を下記の語群から選び、必要に応じて語形を変えて解答用紙Bの解答欄に記入しなさい。ただし、各解答欄に記入する語は一語のみとし、同じ動詞を二回以上選んではいけない。同じ動詞を二回以上選んだ場合は、正解が含まれていてもその解答は得点にならない。",
+      "sheetNotice": "ここからは解答用紙Bを使用しなさい。",
+      "passage": {
+        "paragraphs": [
+          "The Rosetta Stone was discovered in 1799 by French soldiers who were {{w:a}} the foundations of a fort near the town of Rashid, in Egypt. The stone carried the same official decree written in three scripts: Egyptian hieroglyphs, a later Egyptian script known as demotic, and ancient Greek. Scholars had long been {{w:b}} by hieroglyphs, and since Greek could still be understood, many hoped that the stone would quickly reveal their meaning. In fact, the task would take more than twenty years.",
+          "Part of the difficulty {{w:c}} in a widely shared assumption. For centuries, European writers had {{w:d}} hieroglyphs for purely symbolic pictures, each standing for an idea rather than a sound. The French scholar Jean-François Champollion, who had {{w:e}} himself for years to the study of ancient languages, including Coptic, showed in 1822 that many of the signs represented sounds. The English scientist Thomas Young had made important progress earlier, and the question of how much credit each man deserves has {{w:f}} historians ever since."
+        ],
+        "source": "[Original passage written for this mock exam]"
+      },
+      "groups": [
+        {
+          "instruction": "",
+          "wordBox": [
+            "baffle",
+            "devote",
+            "dig",
+            "divide",
+            "lie",
+            "mistake"
+          ],
+          "wordForms": {
+            "baffle": [
+              "baffle",
+              "baffles",
+              "baffled",
+              "baffling"
+            ],
+            "devote": [
+              "devote",
+              "devotes",
+              "devoted",
+              "devoting"
+            ],
+            "dig": [
+              "dig",
+              "digs",
+              "dug",
+              "digging"
+            ],
+            "divide": [
+              "divide",
+              "divides",
+              "divided",
+              "dividing"
+            ],
+            "lie": [
+              "lie",
+              "lies",
+              "lay",
+              "lain",
+              "lying",
+              "lied"
+            ],
+            "mistake": [
+              "mistake",
+              "mistakes",
+              "mistook",
+              "mistaken",
+              "mistaking"
+            ]
+          },
+          "questions": [
+            {
+              "id": "w1",
+              "kind": "write",
+              "no": 1,
+              "label": "a",
+              "category": "verb-form",
+              "points": 3,
+              "answer": [
+                "digging"
+              ],
+              "explanation": "were + -ing（過去進行形）。dig the foundations「土台を掘る」。dig – dug – dug、-ing 形は g を重ねて digging。"
+            },
+            {
+              "id": "w2",
+              "kind": "write",
+              "no": 2,
+              "label": "b",
+              "category": "verb-form",
+              "points": 3,
+              "answer": [
+                "baffled"
+              ],
+              "explanation": "had been + 過去分詞（過去完了の受動態）。be baffled by ~「〜に当惑する・お手上げである」。"
+            },
+            {
+              "id": "w3",
+              "kind": "write",
+              "no": 3,
+              "label": "c",
+              "category": "verb-form",
+              "points": 3,
+              "answer": [
+                "lay"
+              ],
+              "explanation": "lie in ~「〜にある」の過去形。lie – lay – lain。他動詞 lay（置く）の過去形 laid と混同しない。"
+            },
+            {
+              "id": "w4",
+              "kind": "write",
+              "no": 4,
+              "label": "d",
+              "category": "verb-form",
+              "points": 3,
+              "answer": [
+                "mistaken"
+              ],
+              "explanation": "had + 過去分詞（過去完了）。mistake A for B「A を B と取り違える」。mistake – mistook – mistaken。"
+            },
+            {
+              "id": "w5",
+              "kind": "write",
+              "no": 5,
+              "label": "e",
+              "category": "verb-form",
+              "points": 3,
+              "answer": [
+                "devoted"
+              ],
+              "explanation": "had + 過去分詞。devote oneself to ~「〜に専念する」。"
+            },
+            {
+              "id": "w6",
+              "kind": "write",
+              "no": 6,
+              "label": "f",
+              "category": "verb-form",
+              "points": 3,
+              "answer": [
+                "divided"
+              ],
+              "explanation": "has + 過去分詞（現在完了）。divide historians「歴史家の意見を二分してきた」。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "VIII",
+      "instruction": "次の英文を読み、空所（a）〜（e）に入る、文脈の上で最も適した名詞を解答用紙Bの解答欄に記入しなさい。下記の動詞の最も適切な名詞形のみを使用すること。ただし、〜ing 形は使用してはいけない。また、同じ動詞を二回以上選んではいけない。同じ動詞を二回以上選んだ場合は、正解が含まれていてもその解答は得点にならない。",
+      "example": "例： arrive → arrival",
+      "passage": {
+        "paragraphs": [
+          "Adults who begin learning a foreign language often worry that they have started too late. It is true that children usually acquire a more native-like {{w:a}}, but adults have advantages of their own: they can follow a grammatical {{w:b}}, use dictionaries efficiently, and plan their study in ways that young children cannot. Many adults also have a clear sense of why they want to learn, which can carry them through difficult periods.",
+          "What matters most is {{w:c}}. Many learners give up after a few months, treating their first {{w:d}} to understand a real conversation as proof that they lack talent. Those who succeed tend to accept such moments as a normal part of learning. They also understand that a language, once learned, requires {{w:e}}: skills that are not used regularly gradually fade, and even fluent speakers who stop practicing for several years may find themselves searching for words they once knew well. Short, regular practice, even ten minutes a day, tends to work better than occasional long sessions."
+        ],
+        "source": "[Original passage written for this mock exam]"
+      },
+      "groups": [
+        {
+          "instruction": "",
+          "wordBox": [
+            "explain",
+            "fail",
+            "maintain",
+            "persist",
+            "pronounce"
+          ],
+          "wordForms": {
+            "explain": [
+              "explanation",
+              "explanations"
+            ],
+            "fail": [
+              "failure",
+              "failures"
+            ],
+            "maintain": [
+              "maintenance"
+            ],
+            "persist": [
+              "persistence"
+            ],
+            "pronounce": [
+              "pronunciation",
+              "pronunciations"
+            ]
+          },
+          "questions": [
+            {
+              "id": "w7",
+              "kind": "write",
+              "no": 7,
+              "label": "a",
+              "category": "noun-form",
+              "points": 3,
+              "answer": [
+                "pronunciation"
+              ],
+              "explanation": "a more native-like + 名詞。pronounce → pronunciation「発音」。つづりが pronounce から変わり o が落ちる点に注意。"
+            },
+            {
+              "id": "w8",
+              "kind": "write",
+              "no": 8,
+              "label": "b",
+              "category": "noun-form",
+              "points": 3,
+              "answer": [
+                "explanation"
+              ],
+              "explanation": "a grammatical + 名詞。explain → explanation「説明」。つづりの i が落ちる点に注意。"
+            },
+            {
+              "id": "w9",
+              "kind": "write",
+              "no": 9,
+              "label": "c",
+              "category": "noun-form",
+              "points": 3,
+              "answer": [
+                "persistence"
+              ],
+              "explanation": "What matters most is + 名詞。persist → persistence「粘り強さ」。直後の「数か月であきらめる人が多い」と対比。"
+            },
+            {
+              "id": "w10",
+              "kind": "write",
+              "no": 10,
+              "label": "d",
+              "category": "noun-form",
+              "points": 3,
+              "answer": [
+                "failure"
+              ],
+              "explanation": "their first + 名詞 + to do。fail → failure「（〜し）損なうこと」。初めて会話が分からなかったことを才能がない証拠と受け取る。"
+            },
+            {
+              "id": "w11",
+              "kind": "write",
+              "no": 11,
+              "label": "e",
+              "category": "noun-form",
+              "points": 3,
+              "answer": [
+                "maintenance"
+              ],
+              "explanation": "requires + 名詞。maintain → maintenance「維持」。ai が e に変わる点に注意。使わない技能は衰える、とコロン以下で説明。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "keio-shogaku-eigo-p07",
+  "kind": "practice",
+  "practiceType": "長文（論説）",
+  "profile": "keio-shogaku-eigo",
+  "university": "慶應義塾大学",
+  "faculty": "商学部",
+  "subject": "英語",
+  "title": "大問演習7 長文（論説）修繕の価値",
+  "edition": "大問演習",
+  "durationMin": 25,
+  "totalPoints": 44,
+  "coverNotes": [
+    "解答は、マークの設問は番号を、記述の設問は英単語を解答欄に記入すること。",
+    "問題冊子の余白は下書きに用いてよい。"
+  ],
+  "disclaimer": "本演習は、過去の出題形式を参考に独自に作成したオリジナル問題です。慶應義塾大学および同大学の入学試験とは一切関係がありません。模試（第1回・第2回…）とは別の問題で、模試に再び出ることはありません。",
+  "sections": [
+    {
+      "label": "III",
+      "instruction": "次の英文を読み、（1）〜（10）の設問について最も適切なものを選択肢 1〜4 から選び、その番号を解答用紙A（マークシート）の解答欄（1）〜（10）にマークしなさい。",
+      "passage": {
+        "paragraphs": [
+          "Politicians love to cut ribbons. A new bridge, a new hospital wing, or a new railway line offers a visible symbol of progress and a photograph for the next election campaign. Repairing an old bridge offers neither. It is expensive, it causes traffic delays, and when it is done well, nobody notices anything at all. {{b:1}}, many societies have developed a persistent bias toward building new things and neglecting the things they already have. I want to argue that this bias is not merely wasteful but dangerous, and that maintenance deserves far more respect than it receives.",
+          "The costs of neglect are rarely visible at first. A road surface develops small cracks; water seeps into them, freezes, and expands; the cracks widen into potholes; and eventually the foundation beneath the road must be rebuilt. Bridges, tunnels, and dams age in similar ways, although their failures are far rarer and far more dangerous. Engineers often say that money spent on timely repair can save several times as much in reconstruction later. Yet because the damage accumulates slowly, it is easy to postpone the work from one budget to the next. {{u:4|Each delay seems reasonable on its own; it is only the sum of them that proves ruinous}}.",
+          "The same pattern appears far beyond roads. Water pipes in many older cities lose a significant share of the water they carry through leaks before it reaches any household. School buildings are allowed to deteriorate until repairs cost more than replacement. Even software follows this logic: companies that keep adding new features to a program while neglecting the old code underneath eventually find that every change takes longer and breaks something else. Programmers have a name for this accumulated burden, \"technical debt,\" and the metaphor is apt, because the interest {{b:2}} whether or not anyone is paying attention.",
+          "Why does maintenance receive so little attention? Part of the answer lies in how organizations reward their members. An engineer who designs an innovative new structure may win prizes and promotions; an engineer who keeps an old one in good condition for thirty years is unlikely to be celebrated, since her success consists precisely in the absence of events. {{u:5|Disasters that never happen leave no trace in the record}}. Funding systems reinforce the problem. In many countries, governments find it easier to borrow money for new construction than to pay for routine upkeep, which must come out of ordinary annual budgets that are always under pressure.",
+          "There is also a cultural dimension. We tend to tell the history of technology as a story of inventions: the steam engine, the telephone, the computer. But for most of the time that any technology is in use, the work that keeps it running is repair, cleaning, and adjustment, performed by people whose names rarely appear in history books. A historian who wishes to understand how a city's water supply actually worked would learn more from the records of its maintenance crews than from the speeches made when the reservoir was opened. Museums proudly display the first examples of famous machines, but rarely the tools that were used to keep them in service.",
+          "Some organizations have shown that a different approach is possible. Certain railway companies, for example, monitor the condition of their tracks continuously and schedule repairs before faults develop, rather than waiting for something to break. Such programs require patience and steady funding, and their benefits appear only as an absence of accidents and delays. But when they are sustained over many years, they tend to cost less in total than a cycle of neglect followed by emergency reconstruction.",
+          "None of this means that new construction is unnecessary. Growing populations need new homes and new transport, and some old structures are genuinely beyond saving. The point is rather that the choice between building and maintaining should be made openly, on the basis of the full costs over the life of a structure, instead of being {{b:3}} by the attractions of a ribbon-cutting ceremony. Some governments now require that any proposal for a new project include a plan, and a budget, for its upkeep over several decades.",
+          "Ordinary citizens can contribute as well. Voters who reward politicians only for new projects encourage the very bias that causes the problem, while voters who ask what is being done to protect existing schools, pipes, and bridges create pressure in the opposite direction. {{u:6|Admiring what lasts is less exciting than admiring what is new}}, but a society that cannot learn to do so will find itself spending ever larger sums to replace things it could have kept."
+        ],
+        "notes": [
+          "pothole 道路の穴",
+          "technical debt 技術的負債（後回しにした手直しの積み重なり）",
+          "reservoir 貯水池"
+        ],
+        "source": "[Original passage written for this mock exam]"
+      },
+      "groups": [
+        {
+          "instruction": "(i) In the context of this passage, choose the most suitable expression to fill in each blank.",
+          "answerLine": true,
+          "questions": [
+            {
+              "id": "m1",
+              "kind": "mark",
+              "no": 1,
+              "category": "logic",
+              "choices": [
+                "As a result",
+                "Nevertheless",
+                "For instance",
+                "In contrast"
+              ],
+              "points": 3,
+              "answer": 1,
+              "explanation": "新しい建設は目に見えて評価され、修繕はうまくいっても誰にも気づかれない。『その結果』、新しい物を作り、すでにある物をおろそかにする偏りが生まれた。As a result。Nevertheless（それにもかかわらず）は逆接、For instance（例えば）・In contrast（対照的に）は前の内容とつながらない。"
+            },
+            {
+              "id": "m2",
+              "kind": "mark",
+              "no": 2,
+              "category": "vocab",
+              "choices": [
+                "accumulates",
+                "disappears",
+                "declines",
+                "pauses"
+              ],
+              "points": 3,
+              "answer": 1,
+              "explanation": "技術的負債の利子は、誰も注意を払っていなくても『たまっていく』。accumulates。直前の段落の「損傷はゆっくり積み重なる」とも対応する。disappears（消える）・declines（減る）・pauses（止まる）は「借金の比喩がぴったり」という流れと逆。"
+            },
+            {
+              "id": "m3",
+              "kind": "mark",
+              "no": 3,
+              "category": "vocab",
+              "choices": [
+                "prevented",
+                "driven",
+                "delayed",
+                "rejected"
+              ],
+              "points": 3,
+              "answer": 2,
+              "explanation": "be driven by ~「〜に突き動かされる・左右される」。建てるか直すかの選択は、テープカットの式典の魅力に『左右されて』ではなく、全期間の費用にもとづいて開かれた形で行うべきだ。prevented（妨げられる）・delayed（遅らされる）・rejected（退けられる）では「式典の魅力」とのつながりが通らない。"
+            }
+          ]
+        },
+        {
+          "instruction": "(ii) In the context of this passage, choose the best answer for each question.",
+          "answerLine": true,
+          "questions": [
+            {
+              "id": "m4",
+              "kind": "mark",
+              "no": 4,
+              "category": "paraphrase",
+              "prompt": "Underlined (4) suggests that ___.",
+              "choices": [
+                "repairs that are delayed usually turn out to be unnecessary",
+                "every single postponement looks sensible, but together they lead to great damage",
+                "engineers deliberately delay repairs in order to increase their budgets",
+                "the cost of a repair is the same whenever it is carried out"
+              ],
+              "points": 5,
+              "answer": 2,
+              "explanation": "一回ごとの先送りはもっともらしく見えるが、積み重なると破滅的になる、という意味。2 が一致。1 は「やがて土台から作り直すことになる」と矛盾。3 は本文にない。4 は「早めの修理は後の再建費用の何倍も節約できる」と矛盾。"
+            },
+            {
+              "id": "m5",
+              "kind": "mark",
+              "no": 5,
+              "category": "paraphrase",
+              "prompt": "What does the author mean by underlined (5)?",
+              "choices": [
+                "Engineers who maintain old structures rarely keep written records of their work.",
+                "Because good maintenance prevents events from happening, its success is hard to see and rarely rewarded.",
+                "Most disasters are never reported in the newspapers.",
+                "Historians are not interested in the causes of disasters."
+              ],
+              "points": 5,
+              "answer": 2,
+              "explanation": "古い構造物を30年良い状態に保った技術者の成功は『何も起きないこと』そのものなので、記録に残らず評価されにくい。2 が一致。1・3・4 は本文にない。"
+            },
+            {
+              "id": "m6",
+              "kind": "mark",
+              "no": 6,
+              "category": "paraphrase",
+              "prompt": "In underlined (6), the author implies that ___.",
+              "choices": [
+                "people should stop admiring new buildings altogether",
+                "old structures are usually more beautiful than new ones",
+                "valuing maintenance requires overcoming a natural preference for novelty",
+                "citizens are more interested in maintenance than politicians are"
+              ],
+              "points": 5,
+              "answer": 3,
+              "explanation": "長持ちする物を評価するのは、新しい物を評価するより地味だが、それを学ばない社会は保てたはずの物の作り直しに費用をかけ続ける。新しさを好む傾向を乗り越える必要がある、ということなので 3。1 は「新しい建設が不要というわけではない」と矛盾。2・4 は本文にない。"
+            },
+            {
+              "id": "m7",
+              "kind": "mark",
+              "no": 7,
+              "category": "detail",
+              "prompt": "According to the passage, why is it easy to postpone repairs?",
+              "choices": [
+                "Because the damage develops slowly, so that each year the need seems less urgent.",
+                "Because repairs are usually cheaper if they are carried out later.",
+                "Because most citizens prefer to keep old structures unchanged.",
+                "Because engineers are rarely consulted about the condition of roads."
+              ],
+              "points": 5,
+              "answer": 1,
+              "explanation": "第2段落「損傷はゆっくり積み重なるので、予算から予算へと先送りしやすい」と一致する 1。2 は本文と逆、3・4 は本文にない。"
+            },
+            {
+              "id": "m8",
+              "kind": "mark",
+              "no": 8,
+              "category": "detail",
+              "prompt": "Which one of the following is NOT mentioned in the passage as an example of neglected maintenance?",
+              "choices": [
+                "Water pipes that lose water through leaks.",
+                "School buildings that are allowed to deteriorate.",
+                "Software whose old code is neglected.",
+                "Airports whose runways are left unrepaired."
+              ],
+              "points": 5,
+              "answer": 4,
+              "explanation": "第3段落に、水道管の漏水、劣化するまで放置される校舎、古いコードを放置したソフトウェアが挙がっている。空港の滑走路は述べられていないので 4。"
+            },
+            {
+              "id": "m9",
+              "kind": "mark",
+              "no": 9,
+              "category": "detail",
+              "prompt": "Which one of the following best describes the author's view of new construction?",
+              "choices": [
+                "It should be banned until all existing structures have been repaired.",
+                "It is always more expensive than maintenance.",
+                "It is sometimes necessary, but the decision should take account of the full costs over a structure's life.",
+                "It is the main cause of traffic delays in modern cities."
+              ],
+              "points": 5,
+              "answer": 3,
+              "explanation": "第7段落「新しい建設が不要というわけではない」「建てるか直すかは、構造物の全期間の費用にもとづいて開かれた形で選ぶべきだ」と一致する 3。1・2 は言い過ぎ、4 は本文にない。"
+            },
+            {
+              "id": "m10",
+              "kind": "mark",
+              "no": 10,
+              "category": "main-idea",
+              "prompt": "Which one of the following titles best captures the main idea of the passage?",
+              "choices": [
+                "The History of the Steam Engine",
+                "How to Design a Famous Bridge",
+                "Why New Railways Are Better Than Old Ones",
+                "The Hidden Value of Keeping Things Working"
+              ],
+              "points": 5,
+              "answer": 4,
+              "explanation": "新しい物を作ることばかり評価され、修繕が軽んじられる偏りを批判し、修繕の価値を説く文章。4 が全体を表す。2・3・1 は本文の主張ではない。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

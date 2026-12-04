@@ -149,7 +149,7 @@
               "category": "detail",
               "prompt": "Why were shopkeepers at first unwilling to buy the machine?",
               "choices": [
-                "It was too large to fit on a counter.",
+                "It was too large to fit on the counter of an ordinary shop.",
                 "It was expensive, and employees disliked being checked by it.",
                 "It often recorded the wrong amounts.",
                 "The law did not allow it to be used in saloons."
@@ -165,7 +165,7 @@
               "category": "detail",
               "prompt": "According to the passage, how did later models of the cash register help owners?",
               "choices": [
-                "They automatically ordered new stock from suppliers.",
+                "They automatically ordered new stock from suppliers when goods ran low.",
                 "They showed which goods sold best and when.",
                 "They calculated the wages of each employee.",
                 "They prevented customers from paying with paper money."

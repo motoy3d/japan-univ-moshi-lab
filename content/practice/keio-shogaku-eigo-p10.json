@@ -1,0 +1,142 @@
+{
+  "id": "keio-shogaku-eigo-p10",
+  "kind": "practice",
+  "practiceType": "短文の内容推測",
+  "profile": "keio-shogaku-eigo",
+  "university": "慶應義塾大学",
+  "faculty": "商学部",
+  "subject": "英語",
+  "title": "大問演習10 短文の内容推測",
+  "edition": "大問演習",
+  "durationMin": 15,
+  "totalPoints": 16,
+  "coverNotes": [
+    "解答は、マークの設問は番号を、記述の設問は英単語を解答欄に記入すること。",
+    "問題冊子の余白は下書きに用いてよい。"
+  ],
+  "disclaimer": "本演習は、過去の出題形式を参考に独自に作成したオリジナル問題です。慶應義塾大学および同大学の入学試験とは一切関係がありません。模試（第1回・第2回…）とは別の問題で、模試に再び出ることはありません。",
+  "sections": [
+    {
+      "label": "VI",
+      "instruction": "次の英文（1）〜（4）を読み、それぞれの設問について最も適切なものを選択肢 1〜4 から選び、その番号を解答用紙A（マークシート）の解答欄（1）〜（4）にマークしなさい。",
+      "groups": [
+        {
+          "instruction": "",
+          "answerLine": true,
+          "passage": {
+            "label": "(1)",
+            "paragraphs": [
+              "In the hot summer of 1858, the smell from the River Thames in London became so bad that the episode became known as the Great Stink. For years, much of the city's sewage had flowed into the river, which was also a source of drinking water for many residents. Members of Parliament, whose building stood beside the river, found the smell almost unbearable, and within weeks they approved funding for a new system of sewers designed by the engineer Joseph Bazalgette. The system carried waste away from the center of the city and took many years to complete. Outbreaks of cholera in London became far less frequent once it was in operation, although at the time many experts believed that the disease was spread by bad air rather than by contaminated water."
+            ],
+            "source": "[Original passage written for this mock exam]"
+          },
+          "questions": [
+            {
+              "id": "m1",
+              "kind": "mark",
+              "no": 1,
+              "category": "inference",
+              "prompt": "Which one of the following can be inferred from the passage?",
+              "choices": [
+                "Experts in 1858 generally agreed that cholera was spread by contaminated water.",
+                "The discomfort of lawmakers helped to speed up a decision to improve the city's sewers.",
+                "The new sewers were completed within a few weeks.",
+                "The River Thames was not used as a source of drinking water."
+              ],
+              "points": 4,
+              "answer": 2,
+              "explanation": "議事堂が川沿いにあった議員たちが悪臭に耐えられず、数週間のうちに下水道の資金を承認した。議員の不快さが決定を早めたと推測できるので 2。1 は「多くの専門家は悪い空気が原因と考えていた」と矛盾。3 は「完成に何年もかかった」と矛盾。4 は「多くの住民の飲み水の源だった」と矛盾。"
+            }
+          ]
+        },
+        {
+          "instruction": "",
+          "answerLine": true,
+          "passage": {
+            "label": "(2)",
+            "paragraphs": [
+              "In salary negotiations, the first number mentioned often has a lasting influence on the final agreement. In a series of well-known experiments, participants who were shown an arbitrary high figure before estimating a price gave consistently higher estimates than those who were shown a low one, even when they knew that the figure had been chosen at random. Negotiation trainers therefore often advise people to make the first offer when they have a good idea of what a fair outcome would be, since a well-chosen opening figure frames the discussion that follows. When people know very little about the value of what is being discussed, however, it may be wiser to let the other side speak first, so that they do not accidentally set an anchor that works against their own interests."
+            ],
+            "source": "[Original passage written for this mock exam]"
+          },
+          "questions": [
+            {
+              "id": "m2",
+              "kind": "mark",
+              "no": 2,
+              "category": "inference",
+              "prompt": "Which one of the following statements is consistent with the content of the passage?",
+              "choices": [
+                "Whether to make the first offer depends partly on how much one knows about a fair outcome.",
+                "People are not influenced by numbers that they know were chosen at random.",
+                "Negotiators should always wait for the other side to speak first.",
+                "The final agreement in a negotiation is rarely related to the first offer."
+              ],
+              "points": 4,
+              "answer": 1,
+              "explanation": "公正な結果がよく分かっているときは先に提示し、価値がよく分からないときは相手に先に言わせるほうがよい。先に提示するかどうかは知識の量による、という内容なので 1。2 は「でたらめと知っていても影響された」と矛盾。3 は always が言い過ぎ。4 は「最初の数字が最終合意に影響し続ける」と矛盾。"
+            }
+          ]
+        },
+        {
+          "instruction": "",
+          "answerLine": true,
+          "passage": {
+            "label": "(3)",
+            "paragraphs": [
+              "Public libraries are often described as relics of an age before the internet, institutions whose purpose has been taken over by search engines and online shops. This view misunderstands what libraries actually do. On any weekday, a large public library may be helping job seekers fill out applications, offering a quiet place to study to students who have none at home, running reading groups for young children, and providing free internet access to people who cannot afford it at home. It is one of the few indoor public spaces where nobody is expected to buy anything. Cutting library budgets because books can now be found online is a little like closing parks because people can now look at pictures of trees on their screens."
+            ],
+            "source": "[Original passage written for this mock exam]"
+          },
+          "questions": [
+            {
+              "id": "m3",
+              "kind": "mark",
+              "no": 3,
+              "category": "inference",
+              "prompt": "With which one of the following statements would the author most likely agree?",
+              "choices": [
+                "Libraries should stop lending books and offer only internet access.",
+                "Search engines have made public libraries unnecessary.",
+                "Public libraries provide important services that go well beyond lending books.",
+                "Parks are more important to cities than libraries."
+              ],
+              "points": 4,
+              "answer": 3,
+              "explanation": "図書館は求職者の手助け、勉強場所、子どもの読書会、無料のネット接続など、本の貸し出しを超える役割を担い、何も買わなくてよい数少ない屋内の公共空間だ、という主張。2 に同意するはず。1 は本文にない、2 は筆者が退ける見方、4 は比喩を取り違えている。"
+            }
+          ]
+        },
+        {
+          "instruction": "",
+          "answerLine": true,
+          "passage": {
+            "label": "(4)",
+            "paragraphs": [
+              "On hot summer days, the center of a large city can be several degrees warmer than the surrounding countryside. Dark roofs and roads absorb sunlight during the day and release the heat slowly at night, while tall buildings block the wind and vehicles and air conditioners add heat of their own. This difference, known as the urban heat island effect, is not merely a matter of comfort: during heat waves, it can increase the risk of illness and death, especially among elderly people living alone. Cities are therefore experimenting with lighter-colored roofs and pavements that reflect more sunlight, and with planting trees, which provide shade and cool the air as water evaporates from their leaves."
+            ],
+            "source": "[Original passage written for this mock exam]"
+          },
+          "questions": [
+            {
+              "id": "m4",
+              "kind": "mark",
+              "no": 4,
+              "category": "inference",
+              "prompt": "Which one of the following statements best captures the main argument of the passage?",
+              "choices": [
+                "Cities are warmer than the countryside only during the day.",
+                "Air conditioners are the main cause of high temperatures in cities.",
+                "Trees make cities warmer by blocking the wind.",
+                "The extra heat in cities is a health risk that can be reduced by changes to surfaces and by planting trees."
+              ],
+              "points": 4,
+              "answer": 4,
+              "explanation": "都市の熱は快適さの問題にとどまらず健康の危険があり、明るい色の屋根や舗装、植樹で和らげようとしている、というのが要旨。4 が一致。1 は「夜にゆっくり熱を放出する」と矛盾。2 は原因の一つにすぎない。3 は「木は日陰をつくり空気を冷やす」と矛盾。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

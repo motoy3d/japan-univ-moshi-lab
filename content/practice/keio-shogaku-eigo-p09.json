@@ -1,0 +1,253 @@
+{
+  "id": "keio-shogaku-eigo-p09",
+  "kind": "practice",
+  "practiceType": "文法・語法／中文空所",
+  "profile": "keio-shogaku-eigo",
+  "university": "慶應義塾大学",
+  "faculty": "商学部",
+  "subject": "英語",
+  "title": "大問演習9 文法・語法と中文の空所補充",
+  "edition": "大問演習",
+  "durationMin": 15,
+  "totalPoints": 26,
+  "coverNotes": [
+    "解答は、マークの設問は番号を、記述の設問は英単語を解答欄に記入すること。",
+    "問題冊子の余白は下書きに用いてよい。"
+  ],
+  "disclaimer": "本演習は、過去の出題形式を参考に独自に作成したオリジナル問題です。慶應義塾大学および同大学の入学試験とは一切関係がありません。模試（第1回・第2回…）とは別の問題で、模試に再び出ることはありません。",
+  "sections": [
+    {
+      "label": "IV",
+      "instruction": "次の英文（1）〜（7）の空所に入る最も適切なものを選択肢 1〜4 から選び、その番号を解答用紙A（マークシート）の解答欄（1）〜（7）にマークしなさい。",
+      "groups": [
+        {
+          "instruction": "",
+          "questions": [
+            {
+              "id": "m1",
+              "kind": "mark",
+              "no": 1,
+              "category": "grammar",
+              "prompt": "Hardly had the meeting begun _____ the fire alarm went off.",
+              "choices": [
+                "than",
+                "that",
+                "when",
+                "then"
+              ],
+              "points": 2,
+              "answer": 3,
+              "explanation": "Hardly had S p.p. when ~「〜するとすぐに…」。否定の副詞 Hardly が文頭に出て倒置になっている。than は No sooner と組む。"
+            },
+            {
+              "id": "m2",
+              "kind": "mark",
+              "no": 2,
+              "category": "grammar",
+              "prompt": "The doctor suggested that he _____ more exercise.",
+              "choices": [
+                "to take",
+                "taking",
+                "take",
+                "having taken"
+              ],
+              "points": 2,
+              "answer": 3,
+              "explanation": "suggest that S (should) + 原形。提案・要求を表す動詞の後の that 節では、主語が he でも動詞の原形を使う。that 節の中には主語に続く述語動詞が必要なので、to take・taking・having taken は入らない。"
+            },
+            {
+              "id": "m3",
+              "kind": "mark",
+              "no": 3,
+              "category": "grammar",
+              "prompt": "I would rather you _____ anything about this to the others yet.",
+              "choices": [
+                "not saying",
+                "didn't say",
+                "won't say",
+                "to say"
+              ],
+              "points": 2,
+              "answer": 2,
+              "explanation": "would rather S + 過去形「S に〜してほしい」。現在のことでも仮定法過去を使うので didn't say。主語 you の後には述語動詞が必要なので not saying・to say は入らず、未来の will も使わない。"
+            },
+            {
+              "id": "m4",
+              "kind": "mark",
+              "no": 4,
+              "category": "grammar",
+              "prompt": "This is the village _____ my grandmother grew up.",
+              "choices": [
+                "which",
+                "whose",
+                "what",
+                "where"
+              ],
+              "points": 2,
+              "answer": 4,
+              "explanation": "後ろが my grandmother grew up で完全な文（目的語が欠けていない）なので関係副詞 where。which にするなら in which。"
+            },
+            {
+              "id": "m5",
+              "kind": "mark",
+              "no": 5,
+              "category": "grammar",
+              "prompt": "He is used to _____ up early, so the 6 a.m. flight does not bother him.",
+              "choices": [
+                "getting",
+                "get",
+                "got",
+                "have got"
+              ],
+              "points": 2,
+              "answer": 1,
+              "explanation": "be used to -ing「〜するのに慣れている」。to は前置詞。used to + 原形（以前は〜したものだ）と区別する。"
+            },
+            {
+              "id": "m6",
+              "kind": "mark",
+              "no": 6,
+              "category": "grammar",
+              "prompt": "Neither the manager nor the employees _____ aware of the problem.",
+              "choices": [
+                "was",
+                "were",
+                "is",
+                "has been"
+              ],
+              "points": 2,
+              "answer": 2,
+              "explanation": "neither A nor B が主語のとき、動詞は B（近い方）に合わせる。the employees は複数なので were。"
+            },
+            {
+              "id": "m7",
+              "kind": "mark",
+              "no": 7,
+              "category": "grammar",
+              "prompt": "The doctor advised him to cut _____ on sugar and salt.",
+              "choices": [
+                "off",
+                "down",
+                "out",
+                "in"
+              ],
+              "points": 2,
+              "answer": 2,
+              "explanation": "cut down on ~「〜を減らす」。cut off（切り離す）・cut out（切り取る・やめる）は on と組まない。cut in（割り込む）も意味が合わない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "V",
+      "instruction": "次の英文の空所（8）〜（13）に入る最も適切なものを選択肢 1〜4 から選び、その番号を解答用紙A（マークシート）の解答欄（8）〜（13）にマークしなさい。",
+      "passage": {
+        "paragraphs": [
+          "When people estimate how long a task will take, they are usually too {{b:8}}. Students predict that they will finish essays days before the deadline and then submit them at the last minute; governments announce that a new stadium will open in three years and cut the ribbon after six. Psychologists call this tendency the planning fallacy, and it is remarkably {{b:9}}: people continue to underestimate even after repeated experience of being late.",
+          "One explanation is that, when we plan, we imagine the task going smoothly. We picture the steps we intend to take, but we fail to {{b:10}} for interruptions, illnesses, and the many small problems that are individually unlikely but collectively almost certain to occur. Our own past delays, meanwhile, are easy to explain away as the result of unusual circumstances.",
+          "A useful remedy is to look outward rather than inward. Instead of asking how long this particular project should take, planners can ask how long similar projects have actually taken in the past, and use that figure as a starting point. This approach, sometimes called taking the outside view, feels less {{b:11}}, since it ignores everything we believe is special about our own case. Yet the evidence suggests that it {{b:12}} far more accurate forecasts.",
+          "Another simple technique is to break a task into small parts and estimate each one separately, which makes forgotten steps easier to notice. None of these methods eliminates the problem entirely, but even a modest improvement can {{b:13}} considerable frustration and expense."
+        ],
+        "source": "[Original passage written for this mock exam]"
+      },
+      "groups": [
+        {
+          "instruction": "",
+          "questions": [
+            {
+              "id": "m8",
+              "kind": "mark",
+              "no": 8,
+              "category": "vocab",
+              "choices": [
+                "optimistic",
+                "pessimistic",
+                "anxious",
+                "punctual"
+              ],
+              "points": 2,
+              "answer": 1,
+              "explanation": "optimistic「楽観的な」。レポートは締め切りぎりぎり、競技場は3年の予定が6年。時間を少なく見積もりすぎるのは楽観的すぎるから。pessimistic（悲観的な）・anxious（心配性の）なら多めに見積もるはずで逆。punctual（時間を守る）は例と矛盾。"
+            },
+            {
+              "id": "m9",
+              "kind": "mark",
+              "no": 9,
+              "category": "vocab",
+              "choices": [
+                "persistent",
+                "rare",
+                "harmless",
+                "recent"
+              ],
+              "points": 2,
+              "answer": 1,
+              "explanation": "persistent「しつこい・なかなか消えない」。遅れた経験を何度しても過小評価を続ける、というコロン以下の説明に合う。rare（まれな）・harmless（無害な）・recent（最近の）はコロン以下と結びつかない。"
+            },
+            {
+              "id": "m10",
+              "kind": "mark",
+              "no": 10,
+              "category": "vocab",
+              "choices": [
+                "compete",
+                "apologize",
+                "allow",
+                "qualify"
+              ],
+              "points": 2,
+              "answer": 3,
+              "explanation": "allow for ~「〜を考慮に入れる」。中断や病気など、一つ一つは起こりにくいが全体としてはほぼ確実に起こる問題を見込んでいない。apologize for（謝る）・compete for（競う）・qualify for（資格を得る）は意味が通らない。"
+            },
+            {
+              "id": "m11",
+              "kind": "mark",
+              "no": 11,
+              "category": "vocab",
+              "choices": [
+                "dangerous",
+                "expensive",
+                "common",
+                "satisfying"
+              ],
+              "points": 2,
+              "answer": 4,
+              "explanation": "feel less satisfying「あまり満足感がない」。自分の計画の特別な点をすべて無視するので、気持ちの上では納得しにくい。直後の Yet（しかし実際には予測がずっと正確になる）との対比にも合う。expensive・common・dangerous は since 以下の理由と結びつかない。"
+            },
+            {
+              "id": "m12",
+              "kind": "mark",
+              "no": 12,
+              "category": "vocab",
+              "choices": [
+                "pretends",
+                "prevents",
+                "postpones",
+                "produces"
+              ],
+              "points": 2,
+              "answer": 4,
+              "explanation": "produce more accurate forecasts「より正確な予測を生む」。prevents（妨げる）は Yet の逆接と合わず、postpones（延期する）・pretends（ふりをする）は意味が通らない。"
+            },
+            {
+              "id": "m13",
+              "kind": "mark",
+              "no": 13,
+              "category": "vocab",
+              "choices": [
+                "save",
+                "spend",
+                "cause",
+                "raise"
+              ],
+              "points": 2,
+              "answer": 1,
+              "explanation": "save frustration and expense「いらだちと出費を省く」。わずかな改善でもかなりの手間と費用が省ける。spend・cause・raise では改善がいらだちや出費を生むことになり逆。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
