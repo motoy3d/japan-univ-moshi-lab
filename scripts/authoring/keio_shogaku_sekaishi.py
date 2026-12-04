@@ -109,6 +109,11 @@ def section(label, paragraphs, blanks, bank, writes):
         return f"{{{{b:{n}}}}}"
 
     paras = [re.sub(r"\[\[(\w+)\]\]", repl, p) for p in paragraphs]
+    # 下線部の中に空欄を入れると表示が崩れる（{{u:a|…{{b:3}}…}} は入れ子にできない）
+    for p in paras:
+        for m in re.finditer(r"\{\{u:\w+\|([^}]*)", p):
+            if "{{" in m.group(1):
+                raise ValueError(f"大問{label}: 下線部の中に空欄がある: {m.group(0)[:30]}")
     unused = set(blanks) - set(used)
     if unused:
         raise ValueError(f"大問{label}: 本文に出てこない空欄 {sorted(unused)}")
@@ -121,6 +126,11 @@ def section(label, paragraphs, blanks, bank, writes):
         if len(t) >= 2 and not t.isdigit() and any(t in re.sub(r"\{\{b:\d+\}\}", "", p) for p in paras):
             raise ValueError(f"大問{label}: 語群の「{t}」が本文にそのまま出ている")
 
+    # 問2以降の設問文に空欄の正解が出ていると、答えが見えてしまう
+    answer_terms = [ordered[m["answer"] - 1] for m in marks]
+    leaks = [f"{w['label']}「{t}」" for w in writes for t in answer_terms if len(t) >= 2 and not t.isdigit() and t in w["prompt"]]
+    if leaks:
+        raise ValueError(f"大問{label}: 設問文に空欄の正解が出ている: {'、'.join(leaks)}")
     first, last = marks[0]["no"], marks[-1]["no"]
     c = lambda n: f"（{2 * n - 1}）（{2 * n}）"
     mark_group = {
