@@ -6,7 +6,7 @@ test("登録なしで大問演習を解き、結果・満足度・問題への�
 
   await page.goto("/");
   await expect(page.getByRole("heading", { name: "本番と同じ形の予想模試" })).toBeVisible();
-  await page.getByText("文法・語法と中文の空所補充").click();
+  await page.getByText("文法・語法と中文の空所補充", { exact: true }).click();
   await page.getByRole("link", { name: /今すぐ解く/ }).click();
   await page.getByRole("button", { name: "試験を開始する" }).click();
 

@@ -171,7 +171,7 @@ v = cloze_section([
     cloze(["save", "spend", "cause", "raise"], 1,
           "save frustration and expense「いらだちと出費を省く」。わずかな改善でもかなりの手間と費用が省ける。spend・cause・raise では改善がいらだちや出費を生むことになり逆。"),
 ], first=8, last=13)
-finalize_practice([iv, v], "keio-shogaku-eigo-p09", "大問演習9 文法・語法と中文の空所補充", "文法・語法／中文空所", 15, seed=109)
+finalize_practice([iv, v], "keio-shogaku-eigo-p09", "大問演習9 文法・語法と中文の空所補充 その2", "文法・語法／中文空所", 15, seed=109)
 
 # ───────────────────────── 演習10 短文の内容推測（4題） ─────────────────────────
 vi = short_section([
@@ -200,7 +200,7 @@ vi = short_section([
       "Trees make cities warmer by blocking the wind."],
      3, "都市の熱は快適さの問題にとどまらず健康の危険があり、明るい色の屋根や舗装、植樹で和らげようとしている、というのが要旨。3 が一致。1 は「夜にゆっくり熱を放出する」と矛盾。2 は原因の一つにすぎない。4 は「木は日陰をつくり空気を冷やす」と矛盾。"),
 ], first=1)
-finalize_practice([vi], "keio-shogaku-eigo-p10", "大問演習10 短文の内容推測", "短文の内容推測", 15, seed=110)
+finalize_practice([vi], "keio-shogaku-eigo-p10", "大問演習10 短文の内容推測 その2", "短文の内容推測", 15, seed=110)
 
 # ───────────────────────── 演習11 記述: 動詞の語形（6問）＋ 名詞形（5問） ─────────────────────────
 VII_FORMS = {
@@ -239,7 +239,7 @@ viii = noun_section([
     write("d", ["failure"], "their first + 名詞 + to do。fail → failure「（〜し）損なうこと」。初めて会話が分からなかったことを才能がない証拠と受け取る。", category="noun-form"),
     write("e", ["maintenance"], "requires + 名詞。maintain → maintenance「維持」。ai が e に変わる点に注意。使わない技能は衰える、とコロン以下で説明。", category="noun-form"),
 ], example="例： arrive → arrival")
-finalize_practice([vii, viii], "keio-shogaku-eigo-p11", "大問演習11 記述（動詞の語形・名詞形）", "記述（語形・名詞形）", 15, seed=111)
+finalize_practice([vii, viii], "keio-shogaku-eigo-p11", "大問演習11 記述（動詞の語形・名詞形） その2", "記述（語形・名詞形）", 15, seed=111)
 
 # ───────────────────────── 演習12 長文（学術）: 二つの側をもつ市場 ─────────────────────────
 p = [
