@@ -5,6 +5,7 @@ import {
   type Exam,
   type ExamWithKey,
   type PartScore,
+  type Passage,
   type Question,
   type QuestionGroup,
   type QuestionResult,
@@ -117,14 +118,27 @@ export function scoreExam(exam: ExamWithKey, answers: Answers): ScoreResult {
   return { score, maxScore, results, sections, categories: [...catMap.values()] };
 }
 
-/** 受験前クライアント向けに正解・解説を取り除く */
+/** 本文の全訳があるか */
+export function hasTranslation(exam: Exam<unknown>): boolean {
+  return exam.sections.some((s) => !!s.passage?.translation || s.groups.some((g) => !!g.passage?.translation));
+}
+
+const stripPassage = (p: Passage): Passage => {
+  const { translation: _t, ...rest } = p;
+  return rest;
+};
+
+/** 受験前クライアント向けに正解・解説・全訳を取り除く */
 export function stripAnswers(exam: ExamWithKey): Exam<Question> {
   return {
     ...exam,
+    ...(hasTranslation(exam) ? { hasTranslation: true } : {}),
     sections: exam.sections.map((s) => ({
       ...s,
+      ...(s.passage ? { passage: stripPassage(s.passage) } : {}),
       groups: s.groups.map(({ wordForms: _w, ...g }) => ({
         ...g,
+        ...(g.passage ? { passage: stripPassage(g.passage) } : {}),
         questions: g.questions.map(({ answer: _a, explanation: _e, ...q }) => q),
       })),
     })),

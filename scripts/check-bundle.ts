@@ -10,7 +10,7 @@ const code = fs.readdirSync(dir).filter((f) => f.endsWith(".js")).map((f) => fs.
 let bad = 0;
 for (const e of EXAMS) {
   const q = e.sections[0].groups[0].questions[0];
-  const samples = [q.explanation.slice(0, 30), (e.sections[0].passage?.paragraphs[0] ?? "").slice(0, 40)].filter((x) => x.length >= 20);
+  const samples = [q.explanation.slice(0, 30), (e.sections[0].passage?.paragraphs[0] ?? "").slice(0, 40), (e.sections[0].passage?.translation?.[0] ?? "").slice(0, 30)].filter((x) => x.length >= 20);
   for (const s of samples)
     if (code.includes(s)) {
       console.error(`✗ ${e.id} の問題データ（正解・解説・本文）が web/dist に含まれています: 「${s}…」`);

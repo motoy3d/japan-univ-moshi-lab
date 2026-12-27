@@ -168,6 +168,14 @@ python3 scripts/simulate/score.py report /tmp/sim/res/*.json --md docs/quality/s
 
 大問1つ（または同じ種類の2つ）の演習は `scripts/build-keio-shogaku-practice.py` に書き、`finalize_practice()` で `content/practice/` に出力する。番号は 1 から振る。演習の英文は模試に再掲しない（`npm run validate` が本文と選択肢の8語連続一致で検査する）。各大問はプロファイルの同じ大問の形式（設問数・語数・(i)/(ii) の構成）に合わせる。手順は模試と同じく 4〜6 章を通す。
 
+## 全訳（採点後に見せる和訳）
+
+- 訳は `content/translations/<模試ID>.json` に、本文ごと・段落ごとに書く。見出しは大問の番号（短文は `VI-43` のように問題番号を付ける）。このファイルがない模試では、全訳のボタンは出ない。
+- 空所と下線部に当たる訳を `{{b:1|訳}}`・`{{u:5|訳}}`・`{{w:a|訳}}` で囲む。訳語は、解説の訳語とそろえる。
+- 原稿のスクリプトを実行すると、模試の JSON の `translation` に入る。`source` は訳したときの英文の印で、英文を直すとスクリプトが止まる。訳を見直してから、表示された値に書き換える。
+- `npm run validate` が、段落の数と空所・下線部の番号を英文と照らし合わせる。**訳の正しさは検査できない**ので、公開前に英語の得意な人が読む。
+- 訳から答えが分かるため、正解・解説と同じく、受験前のデータには入れない（`stripAnswers`）。
+
 ## 8. 公開
 
 1. `content/index.ts` に追加（模試は `MOCKS`、演習は `PRACTICE`）。模試は `content/admissions.ts` の該当学部の `mockExamIds` にも追加。

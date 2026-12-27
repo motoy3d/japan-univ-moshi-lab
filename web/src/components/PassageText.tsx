@@ -5,13 +5,14 @@ import type { ReactNode } from "react";
  *   {{b:N}}       → 空所（ N ）
  *   {{u:N|text}}  → (N) 付きの下線部
  *   {{w:a}}       → 記述の空所（ a ）
+ * 全訳では {{b:N|訳}}・{{w:a|訳}} のように、空所に当たる訳を持つ
  */
 export function renderMarkup(
   text: string,
   opts: {
-    blank?: (no: number) => ReactNode;
+    blank?: (no: number, text?: string) => ReactNode;
     underline?: (no: number, text: string) => ReactNode;
-    write?: (label: string) => ReactNode;
+    write?: (label: string, text?: string) => ReactNode;
   } = {},
 ): ReactNode[] {
   const out: ReactNode[] = [];
@@ -24,9 +25,9 @@ export function renderMarkup(
     const no = Number(m[2]);
     if (m[1] === "w") {
       const label = m[2];
-      out.push(<span key={k++}>{opts.write ? opts.write(label) : <span className="b-blank w">(&nbsp;&nbsp;{label}&nbsp;&nbsp;)</span>}</span>);
+      out.push(<span key={k++}>{opts.write ? opts.write(label, m[3]) : <span className="b-blank w">(&nbsp;&nbsp;{label}&nbsp;&nbsp;)</span>}</span>);
     } else if (m[1] === "b") {
-      out.push(<span key={k++}>{opts.blank ? opts.blank(no) : <span className="b-blank">(&nbsp;&nbsp;{no}&nbsp;&nbsp;)</span>}</span>);
+      out.push(<span key={k++}>{opts.blank ? opts.blank(no, m[3]) : <span className="b-blank">(&nbsp;&nbsp;{no}&nbsp;&nbsp;)</span>}</span>);
     } else {
       out.push(
         <span key={k++}>

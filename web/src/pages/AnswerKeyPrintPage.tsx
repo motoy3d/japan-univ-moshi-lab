@@ -8,7 +8,8 @@ import { clientId, getLocalResult } from "../guest";
 import { useAsync, useTitle } from "../hooks";
 import { pageCss } from "./PrintPage";
 import { answerText } from "./ResultPage";
-import { questionLabel } from "../../../shared/scoring";
+import { TranslationSheet } from "../components/TranslationSheet";
+import { hasTranslation, questionLabel } from "../../../shared/scoring";
 import type { AttemptDetail, ExamWithKey } from "../../../shared/types";
 
 /** 解答・解説冊子（採点後: 自分の解答つき。ログイン中の受験） */
@@ -90,19 +91,39 @@ function Correct({ q, g }: { q: ExamWithKey["sections"][number]["groups"][number
 /** 解答・解説の版面。attempt があれば自分の解答と○×、無ければ丸付け用の空欄を出す */
 function AnswerKeySheet({ exam, attempt: a, back }: { exam: ExamWithKey; attempt?: AttemptDetail; back: string }) {
   useSerifFont();
-  const [params] = useSearchParams();
+  const [params, setParams] = useSearchParams();
   const large = params.get("text") === "large";
+  // 全訳（英語の模試で、訳のあるものだけ）。?view=translation で直接開ける
+  const canTranslate = hasTranslation(exam);
+  const translation = canTranslate && params.get("view") === "translation";
+  const show = (v: "key" | "translation") => {
+    const p = new URLSearchParams(params);
+    if (v === "key") p.delete("view");
+    else p.set("view", v);
+    setParams(p, { replace: true });
+    window.scrollTo(0, 0);
+  };
   const res = new Map((a?.results ?? []).map((x) => [x.id, x]));
   const title = `${exam.kind === "practice" ? "" : `${exam.edition} `}${exam.title}`;
+  // PDF に保存するときのファイル名になる
+  useTitle(`${title} ${translation ? "全訳" : "解答・解説"}`);
   return (
     <div className={`paper-A4 ${large ? "large-print" : ""}`}>
       <style>{pageCss("A4", large)}</style>
       <div className="print-toolbar no-print">
         <Link to={back} className="btn" style={{ minHeight: 36 }}>←</Link>
-        <b>解答・解説{a ? "" : "（自己採点用）"}</b>
+        {canTranslate ? (
+          <span className="print-tabs" role="group" aria-label="表示する内容">
+            <button className="btn" aria-pressed={!translation} onClick={() => show("key")}>解答・解説</button>
+            <button className="btn" aria-pressed={translation} onClick={() => show("translation")}>全訳</button>
+          </span>
+        ) : (
+          <b>解答・解説{a ? "" : "（自己採点用）"}</b>
+        )}
         <button className="btn btn-primary" style={{ marginLeft: "auto" }} onClick={printWhenFontsReady}>印刷 / PDFで保存</button>
       </div>
       <div className="print-stage">
+        {translation ? <TranslationSheet exam={exam} title={title} /> : (
         <div className="sheet ak">
           <h2>{title}　解答・解説</h2>
           {a ? (
@@ -140,6 +161,7 @@ function AnswerKeySheet({ exam, attempt: a, back }: { exam: ExamWithKey; attempt
             );
           })}
         </div>
+        )}
       </div>
     </div>
   );

@@ -202,6 +202,11 @@ test("自己採点用の解答・解説: 提出せずに正解と解説を返し
   assert.equal(key.status, 200);
   const q = (key.body as typeof exam).sections[0].groups[0].questions[0];
   assert.ok(q.answer !== undefined && q.explanation.length > 0);
+  // 全訳は、解答・解説といっしょにだけ返す。受験前のデータには、有無だけを入れる
+  assert.ok((key.body as typeof exam).sections[0].passage?.translation?.length);
+  const before = (await route(repo, "GET", `/api/exams/${exam.id}`, undefined, undefined)).body as typeof exam;
+  assert.equal(before.sections[0].passage?.translation, undefined);
+  assert.equal(before.hasTranslation, true);
   const after = (await route(repo, "POST", "/api/guest/attempts", undefined, JSON.stringify({ examId: exam.id, answers: perfect, durationSec: 4000, mode: "paper", clientId: "device-key1" }))).body as AttemptReview;
   assert.equal(after.attempt.counted, false);
   assert.equal(after.attempt.excludedReason, "先に解答・解説を見たため");
