@@ -18,20 +18,20 @@
     "e2e": "playwright test --trace off"
   },
   "devDependencies": {
-    "@aws-sdk/client-cognito-identity-provider": "^3.1193.0",
-    "@aws-sdk/client-dynamodb": "^3.1193.0",
-    "@aws-sdk/client-lambda": "^3.1192.0",
-    "@aws-sdk/client-s3": "^3.1193.0",
-    "@aws-sdk/client-secrets-manager": "^3.1192.0",
-    "@aws-sdk/lib-dynamodb": "^3.1193.0",
-    "@axe-core/playwright": "^4.14.0",
-    "@playwright/test": "^1.65.1",
-    "@types/aws-lambda": "^8.10.164",
-    "@types/node": "^26.6.6",
-    "concurrently": "^10.0.7",
+    "@aws-sdk/client-cognito-identity-provider": "^3.1194.0",
+    "@aws-sdk/client-dynamodb": "^3.1194.0",
+    "@aws-sdk/client-lambda": "^3.1194.0",
+    "@aws-sdk/client-s3": "^3.1194.0",
+    "@aws-sdk/client-secrets-manager": "^3.1194.0",
+    "@aws-sdk/lib-dynamodb": "^3.1194.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/aws-lambda": "^8.10.165",
+    "@types/node": "^26.6.12",
+    "concurrently": "^10.1.0",
     "esbuild": "^0.28.2",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   },
   "engines": {
     "node": ">=26"
@@ -40,7 +40,7 @@
     "esbuild@0.28.2": true
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.14.0",
+    "@anthropic-ai/sdk": "^1.23.0",
     "zod": "^4.6.7"
   }
 }
