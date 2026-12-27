@@ -3,6 +3,7 @@ import type {
   AttemptSummary,
   Exam,
   ExamListItem,
+  ExamWithKey,
   ExamStats,
   FeedbackRequest,
   GuestSubmitRequest,
@@ -46,6 +47,9 @@ export const api = {
   me: () => call<Profile>("GET", "/me"),
   saveMe: (p: Profile) => call<Profile>("PUT", "/me", p),
   deleteMe: () => call<{ ok: true }>("DELETE", "/me"),
+  /** 提出せずに解答・解説を受け取る（紙で自己採点する人向け。以後の受験は偏差値の母集団に入らない） */
+  answerKey: (examId: string, clientId: string, loggedIn: boolean) =>
+    call<ExamWithKey>("POST", loggedIn ? "/answer-key" : "/guest/answer-key", { examId, clientId }),
   guestSubmit: (req: GuestSubmitRequest) => call<AttemptReview>("POST", "/guest/attempts", req),
   feedback: (req: FeedbackRequest) => call<{ ok: true }>("POST", "/feedback", req),
   photoJob: (req: PhotoJobRequest) => call<PhotoJob>("POST", "/photo-jobs", req),

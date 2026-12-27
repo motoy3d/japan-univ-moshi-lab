@@ -43,6 +43,7 @@
 - **依存関係とコード**
   - CI で `npm audit`（high 以上で失敗）を実行する。
   - Dependabot で毎週更新を提案し、CodeQL で静的解析する。
+  - npm の小さな更新（minor / patch）は、`ci` と `codeql` がすべて通れば自動で main にマージする（`.github/workflows/dependabot-automerge.yml`）。Dependabot の署名付きコミットだけの PR で、変更が `package.json` と `package-lock.json` に限られるものだけが対象。公開から7日未満の版は取り込まない（セキュリティ更新を除く）。本番へのデプロイは手動のまま。
 
 ## 残っているリスク（受け入れたもの・今後の課題）
 

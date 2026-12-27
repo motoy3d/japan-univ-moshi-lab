@@ -10,6 +10,8 @@ new MoshiLabStack(app, "MoshiLab", {
   // クライアントシークレットは Secrets Manager の googleSecretName に {"clientSecret":"..."} で保存しておく
   googleClientId: app.node.tryGetContext("googleClientId") || undefined,
   googleSecretName: app.node.tryGetContext("googleSecretName"),
+  // シークレットを入れ替えたら、その新しいバージョンID を指定して再デプロイする（docs/deploy.md）
+  googleSecretVersionId: app.node.tryGetContext("googleSecretVersionId") || undefined,
   // エラー通知の送信先: -c alertEmail=you@example.com （個人情報なので cdk.json やリポジトリには書かない）
   alertEmail: app.node.tryGetContext("alertEmail") || undefined,
   // Google アナリティクス（GA4）の測定ID: -c gaId=G-XXXXXXXXXX （無ければ計測しない）
@@ -19,4 +21,7 @@ new MoshiLabStack(app, "MoshiLab", {
   anthropicSecretName: app.node.tryGetContext("anthropicSecretName") || undefined,
   // 月の予算（USD）: -c monthlyBudgetUsd=30
   monthlyBudgetUsd: Number(app.node.tryGetContext("monthlyBudgetUsd")) || undefined,
+  // 独自ドメイン: -c domainName=moshi-lab.com -c certificateArn=arn:aws:acm:us-east-1:...（docs/deploy.md）
+  domainName: app.node.tryGetContext("domainName") || undefined,
+  certificateArn: app.node.tryGetContext("certificateArn") || undefined,
 });

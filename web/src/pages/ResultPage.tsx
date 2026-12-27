@@ -1,3 +1,4 @@
+import { ExamCrumbs, NextExams } from "../components/ExamNav";
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { api } from "../api";
@@ -6,6 +7,7 @@ import { currentUser } from "../auth";
 import { clientId, getLocalResult, localResults } from "../guest";
 import { fmtDate, fmtDuration, store, useAsync } from "../hooks";
 import { Histogram, PartBars } from "../components/Charts";
+import { FigureView } from "../components/FigureView";
 import { CountUp, Ring, cheer, opportunities } from "../components/Motivation";
 import { MIN_POPULATION_FOR_DEVIATION, scoreForDeviation } from "../../../shared/stats";
 import { questionLabel } from "../../../shared/scoring";
@@ -29,11 +31,12 @@ export function LocalResultPage() {
   return <Result review={local.review} history={history} profile={{}} local />;
 }
 
-export function answerText(q: QuestionWithKey, groupChoices: string[] | undefined, v: unknown) {
+/** 解答の表示。start は語群の番号の始まり（世界史の語群は 11 から） */
+export function answerText(q: QuestionWithKey, groupChoices: string[] | undefined, v: unknown, start = 1) {
   if (v === undefined || v === null || v === "") return "（無解答）";
   if (q.kind === "write") return String(v);
   const c = (q.choices ?? groupChoices)?.[Number(v) - 1];
-  return c ? `${v}. ${c}` : String(v);
+  return c ? `${start + Number(v) - 1}. ${c}` : String(v);
 }
 
 function Result({ review, history, profile, local }: { review: AttemptReview; history: AttemptSummary[]; profile: Profile; local?: boolean }) {
@@ -41,14 +44,26 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
   const [onlyWrong, setOnlyWrong] = useState(false);
   const [catFilter, setCatFilter] = useState<string | null>(null);
   const resultById = new Map(a.results.map((x) => [x.id, x]));
+  // 論述（自己採点）: 模範解答と観点を見て、利用者が自分で点を付ける（この端末に保存。サーバーの得点・偏差値には入れない）
+  const selfQs = exam.sections.flatMap((s) => s.groups.flatMap((g) => g.questions)).filter((q) => q.selfGrade);
+  const selfMax = selfQs.reduce((t, q) => t + q.points, 0);
+  const selfKey = `moshi.self.${a.attemptId}`;
+  const [selfPts, setSelfPts] = useState<Record<string, number>>(() => store.get<Record<string, number>>(selfKey) ?? {});
+  const setSelf = (id: string, v: number) =>
+    setSelfPts((p) => {
+      const n = { ...p, [id]: v };
+      store.set(selfKey, n);
+      return n;
+    });
+  const selfTotal = selfQs.reduce((t, q) => t + (selfPts[q.id] ?? 0), 0);
   const loggedIn = !!currentUser();
   useEffect(() => track("result_view", { exam_id: exam.id, kind: exam.kind ?? "mock" }), [exam.id, exam.kind]);
   const pct = a.score / a.maxScore;
-  const msg = cheer(pct);
 
   // 同じ模試の過去の受験（この回より前）
   const sameExam = history.filter((h) => h.examId === a.examId);
   const before = sameExam.filter((h) => h.attemptId < a.attemptId);
+  const msg = cheer(pct, before.length === 0);
   const prev = before[0];
   const delta = prev ? a.score - prev.score : null;
   const isBest = before.length > 0 && before.every((h) => a.score > h.score);
@@ -64,6 +79,7 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
 
   return (
     <>
+      <ExamCrumbs exam={exam} tail="結果" />
       <p className="muted small" style={{ margin: 0 }}>
         {fmtDate(a.createdAt)} ／ {a.mode === "paper" ? "紙で受験" : "Web受験"}
         {!a.counted && (a.excludedReason ? ` ／ ${a.excludedReason}、偏差値の母集団には含まれません` : " ／ 2回目以降（偏差値の母集団には含まれません）")}
@@ -71,6 +87,7 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
       <h1>{a.examTitle}</h1>
 
       <section className="result-hero">
+        <Stamp pct={pct} />
         <Ring value={a.score} max={a.maxScore} size={156} label={String(a.score)} sub={`/ ${a.maxScore}点`} />
         <div className="result-hero-body">
           <div className="badges">
@@ -144,7 +161,7 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
       )}
 
       <div className="row no-print" style={{ marginTop: 8 }}>
-        {!local && <Link className="btn" to={`/results/${a.attemptId}/print`}>解答・解説を印刷 / PDF</Link>}
+        <Link className="btn" to={local ? `/results/local/${a.attemptId}/print` : `/results/${a.attemptId}/print`}>解答・解説を印刷 / PDF</Link>
         <Link className="btn btn-primary" to="/">次の演習・模試を選ぶ</Link>
         <Link className="btn" to={`/exams/${exam.id}/take`}>もう一度解く</Link>
         {loggedIn && <Link className="btn" to="/history">成績分析へ</Link>}
@@ -168,7 +185,29 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
         </>
       )}
 
+      {selfQs.length > 0 && (
+        <section className="card" style={{ marginTop: 16 }} aria-label="論述の自己採点">
+          <b>論述は自己採点です</b>
+          <p className="small" style={{ margin: "4px 0" }}>
+            論述 {selfQs.length}問（{selfMax}点）は自動採点の得点・偏差値に含めていません。下の解説にある模範解答と採点の観点を見て、各問に点を付けてください（この端末に保存されます）。
+          </p>
+          <p style={{ margin: 0 }}>
+            自動採点 {a.score} / {a.maxScore}点 ＋ 論述 {selfTotal} / {selfMax}点 ＝ <b>{a.score + selfTotal}</b> / {a.maxScore + selfMax}点（参考）
+          </p>
+        </section>
+      )}
+
       <h2 id="review">解答・解説</h2>
+      {exam.sections.length > 1 && (
+        // 解説は長い（世界史は79問）ので、大問ごとに飛べるようにする
+        <nav className="review-nav no-print" aria-label="大問へ移動">
+          {exam.sections.map((s) => (
+            <a key={s.label} href={`#rev-${s.label}`} onClick={(e) => { e.preventDefault(); document.getElementById(`rev-${s.label}`)?.scrollIntoView({ behavior: "smooth" }); }}>
+              大問{s.label}
+            </a>
+          ))}
+        </nav>
+      )}
       <div className="row small no-print" style={{ marginBottom: 8 }}>
         <label className="row"><input type="checkbox" checked={onlyWrong} onChange={(e) => setOnlyWrong(e.target.checked)} /> 間違えた問題だけ</label>
         {catFilter && (
@@ -182,21 +221,36 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
         const shown = items.filter(({ q }) => (!onlyWrong || !resultById.get(q.id)?.correct) && (!catFilter || q.category === catFilter));
         if (!shown.length) return null;
         return (
-          <div className="card" key={s.label} style={{ marginBottom: 12 }}>
+          <div className="card review-sec" id={`rev-${s.label}`} key={s.label} style={{ marginBottom: 12 }}>
             <h3 style={{ marginTop: 0, fontFamily: "var(--font-en)" }}>{s.label}</h3>
             {shown.map(({ q, g }) => {
               const res = resultById.get(q.id);
-              const correctText = q.kind === "write" ? (q.answer as string[]).join(" / ") : answerText(q, g.choices, q.answer);
+              const correctText = q.kind === "write" ? (q.answer as string[]).join(" / ") : answerText(q, g.choices, q.answer, g.choiceStart);
               return (
                 <div className="review-q" key={q.id}>
                   <div>
-                    <span className={`mark ${res?.correct ? "o" : "x"}`}>{res?.correct ? "○" : "×"}</span>
+                    {q.selfGrade ? (
+                      <span className="mark">自</span>
+                    ) : (
+                      <span className={`mark ${res?.correct ? "o" : "x"}`}>{res?.correct ? "○" : "×"}</span>
+                    )}
                     <b>{q.kind === "write" ? "記述" : ""}({questionLabel(q)})</b>
                     <span className="badge" style={{ marginLeft: 8 }}>{q.points}点</span>
                   </div>
                   {q.prompt && <div className="q-prompt" style={{ fontSize: 15, margin: "4px 0" }}>{q.prompt}</div>}
-                  <div className="ans">あなたの解答: {answerText(q, g.choices, a.answers[q.id])}</div>
-                  <div className="ans">正解: <b>{correctText}</b></div>
+                  {q.figure && <FigureView figure={q.figure} />}
+                  <div className="ans">あなたの解答: {answerText(q, g.choices, a.answers[q.id], g.choiceStart)}</div>
+                  {q.selfGrade ? (
+                    <label className="ans row no-print">
+                      自己採点
+                      <select value={selfPts[q.id] ?? 0} onChange={(e) => setSelf(q.id, Number(e.target.value))} aria-label={`(${questionLabel(q)}) の自己採点`}>
+                        {Array.from({ length: q.points + 1 }, (_, i) => <option key={i} value={i}>{i}点</option>)}
+                      </select>
+                      / {q.points}点
+                    </label>
+                  ) : (
+                    <div className="ans">正解: <b>{correctText}</b></div>
+                  )}
                   <div className="exp">{q.explanation}</div>
                   <QuestionFeedback examId={exam.id} questionId={q.id} attemptRef={a.attemptId} />
                 </div>
@@ -205,6 +259,7 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
           </div>
         );
       })}
+      <NextExams exam={exam} />
     </>
   );
 }
@@ -233,8 +288,8 @@ function Rating({ examId, attemptRef, kind }: { examId: string; attemptRef: stri
       <p className="rating-q">この{kind === "practice" ? "演習" : "模試"}を、また受けたいと思いますか？</p>
       <div className="rating-scale" role="radiogroup" aria-label="5段階">
         {[1, 2, 3, 4, 5].map((n) => (
-          <button key={n} role="radio" aria-checked={value === n} className={`rating-btn ${value === n ? "on" : ""}`} onClick={() => setValue(n)}>
-            {n}
+          <button key={n} role="radio" aria-checked={value === n} aria-label={`${n}`} className={`rating-btn ${value === n ? "on" : ""}`} onClick={() => setValue(n)}>
+            <span className="ms-o">{n}</span>
           </button>
         ))}
       </div>
@@ -283,6 +338,21 @@ function QuestionFeedback({ examId, questionId, attemptRef }: { examId: string; 
           <button className="btn" disabled={busy} onClick={send}>送る</button>
         </div>
       )}
+    </div>
+  );
+}
+
+/**
+ * 高得点のはんこ。得点率8割以上で「高得点！！」、満点で「満点！！」を、赤ペンのはんこのように押す。
+ * 結果を開いた最初の1回だけ動かし、動きを減らす設定の人には動かさずに見せる。
+ */
+function Stamp({ pct }: { pct: number }) {
+  if (pct < 0.8) return null;
+  const text = pct >= 1 ? "満点" : "高得点";
+  return (
+    <div className="stamp" role="img" aria-label={`${text}！`}>
+      <span className="stamp-text">{text}<em>！！</em></span>
+      {[0, 1, 2, 3, 4, 5].map((i) => <i key={i} className="spark" style={{ ["--a" as string]: `${i * 60 + 15}deg` }} />)}
     </div>
   );
 }

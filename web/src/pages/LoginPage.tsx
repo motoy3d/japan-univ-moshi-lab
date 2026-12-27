@@ -1,9 +1,11 @@
+import { useTitle } from "../hooks";
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { currentUser, handleCallback, localLogin, login } from "../auth";
 import { getConfig } from "../config";
 
 export function LoginPage() {
+  useTitle("ログイン");
   const [params] = useSearchParams();
   const next = params.get("next") ?? "/";
   const nav = useNavigate();
@@ -20,7 +22,8 @@ export function LoginPage() {
         <h1>受験の記録を残す</h1>
         <ul>
           <li>受験は登録なしでもできます。ログインすると、結果が履歴に残り、前回と比べられます</li>
-          <li>解答用紙を撮影して採点する機能が使えます</li>
+          {cfg.photoGrading && <li>解答用紙を撮影して採点する機能が使えます</li>}
+          <li>目標の偏差値と志望校の試験日から、あと何点・あと何日かを表示します</li>
           <li>この端末で登録なしで受けた結果も、ログイン後に履歴へ取り込みます</li>
         </ul>
       </div>

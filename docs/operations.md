@@ -24,6 +24,9 @@
   - 完了率 = `exam_submit` / `exam_start`
 - **費用を見る。** AWS の請求ダッシュボードと、Anthropic Console の使用量。
 - **事業企画書の「検証方針」の数字を更新する。**
+- **Dependabot の PR が残っていないか見る。** npm の小さな更新は自動でマージされる。残るのは、メジャー更新、GitHub Actions の更新、検査に落ちたもの。理由は Actions の `dependabot-automerge` のログに出る。
+  - 自動マージのあとは main の `ci` も動く。失敗していたら、そのマージを取り消すか直す。
+  - 止めたいときは、Actions の画面で `dependabot-automerge` を無効にする。
 
 ## 問題の誤りを直す
 

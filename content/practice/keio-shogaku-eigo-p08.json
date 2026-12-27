@@ -1,0 +1,196 @@
+{
+  "id": "keio-shogaku-eigo-p08",
+  "kind": "practice",
+  "practiceType": "長文（物語・歴史）",
+  "profile": "keio-shogaku-eigo",
+  "university": "慶應義塾大学",
+  "faculty": "商学部",
+  "subject": "英語",
+  "title": "大問演習8 長文（物語・歴史）コンテナが変えた港",
+  "edition": "大問演習",
+  "durationMin": 25,
+  "totalPoints": 39,
+  "coverNotes": [
+    "解答は、マークの設問は番号を、記述の設問は英単語を解答欄に記入すること。",
+    "問題冊子の余白は下書きに用いてよい。"
+  ],
+  "disclaimer": "本演習は、過去の出題形式を参考に独自に作成したオリジナル問題です。慶應義塾大学および同大学の入学試験とは一切関係がありません。模試（第1回・第2回…）とは別の問題で、模試に再び出ることはありません。",
+  "sections": [
+    {
+      "label": "II",
+      "instruction": "次の英文を読み、（1）〜（9）の設問について最も適切なものを選択肢 1〜4 から選び、その番号を解答用紙A（マークシート）の解答欄（1）〜（9）にマークしなさい。",
+      "passage": {
+        "paragraphs": [
+          "In the early 1950s, loading a cargo ship was much as it had been for centuries. Goods arrived at the dock in sacks, barrels, crates, and bundles of every shape and size, and gangs of dockworkers carried them aboard one piece at a time, fitting them into the hold like the pieces of a puzzle. A large ship could spend a week or more in port, and the cost of handling cargo often {{b:1}} the cost of carrying it across the ocean. Theft was common, since goods passed through many hands, and damage was frequent. Workers often waited for hours for a ship to arrive, and employment on the docks was irregular and frequently dangerous.",
+          "Malcolm McLean was not a sailor. He had little experience of the sea, but he understood the cost of moving goods very well. He had built a successful trucking company in North Carolina, and he spent much of his time watching his trucks wait in long lines at the docks while their loads were unpacked and carried onto ships. According to a story he later told, it occurred to him during one such wait that it would be far simpler to lift the entire body of the truck onto the ship. {{u:4|Whether or not the moment happened exactly as he described it}}, the idea that followed was simple in principle and extremely difficult in practice.",
+          "Rather than putting whole trucks on ships, which would waste space on wheels and engines, McLean settled on detachable metal boxes that could be lifted from a truck by a crane and stacked aboard a vessel. To test the idea, he bought a shipping company and converted an old tanker. In April 1956, the ship, named the Ideal X, sailed from Newark, New Jersey, to Houston, Texas, carrying fifty-eight containers on a platform built over its deck. The crane lifted each box from its truck and set it in place in a matter of minutes. The voyage was a success, and the handling costs proved to be {{b:2}} a small fraction of those for conventional cargo.",
+          "The early years were nevertheless difficult. Ports had to build new cranes and large open areas for storing containers, and railways and trucking firms had to adapt their equipment. Different companies used boxes of different sizes, and shipping lines, ports, and governments all had reasons to prefer the sizes they already used, so that a container belonging to one line could not easily be handled by another. {{u:5|The container could not deliver its full benefits until it stopped being one company's invention and became everyone's standard}}. In the late 1960s, after lengthy negotiations, international standards for container dimensions and fittings were adopted, allowing boxes to move freely among ships, trains, and trucks around the world.",
+          "Demand from an unexpected source also helped. During the Vietnam War, the American military struggled to move supplies through crowded ports, and McLean's company was hired to carry cargo by container. The military was impressed by how quickly the containers could be unloaded and how little of their contents went missing. McLean's ships, which might otherwise have returned empty across the Pacific, began stopping in Japan to collect goods for the American market, an early sign of the trade routes that would later carry vast quantities of Asian manufactured goods to consumers around the world.",
+          "The consequences reached far beyond the docks. Because containers required space and deep water, shipping moved away from old harbors in city centers toward new terminals on the outskirts, and waterfront districts that had been busy for generations fell silent. Some of them were later redeveloped as offices, apartments, and parks. The number of dockworkers needed to handle a given amount of cargo fell dramatically, and dockworkers' unions, which had resisted the change, negotiated agreements to protect the incomes of their members as jobs disappeared. Manufacturers, on the other hand, gained the ability to {{b:3}} production in distant countries, confident that parts and finished goods could be moved cheaply and reliably.",
+          "Today the container is so familiar that it is easy to overlook. Millions of identical steel boxes cross the oceans every year, and few of the people who buy the goods inside them have any idea how they arrived. {{u:6|Its very ordinariness is a measure of its success}}. Like many of the most influential inventions, it did not create a new product so much as change the cost of doing something old, and in doing so it reshaped where goods are made, where people work, and how cities use their waterfronts."
+        ],
+        "notes": [
+          "hold 船倉",
+          "chassis （トラックの）車台",
+          "terminal （港の）ターミナル"
+        ],
+        "source": "[Original passage written for this mock exam]"
+      },
+      "groups": [
+        {
+          "instruction": "(i) In the context of this passage, choose the most suitable expression to fill in each blank.",
+          "answerLine": true,
+          "questions": [
+            {
+              "id": "m1",
+              "kind": "mark",
+              "no": 1,
+              "category": "vocab",
+              "choices": [
+                "lowered",
+                "excused",
+                "followed",
+                "exceeded"
+              ],
+              "points": 3,
+              "answer": 4,
+              "explanation": "荷役の費用が、海を越えて運ぶ費用を『上回る』ことも多かった。exceeded。直前の「1週間以上港に留まる」「一つずつ運び込む」という非効率の説明に合う。excused（許した）・followed（後に続いた）・lowered（下げた）は意味が通らない。"
+            },
+            {
+              "id": "m2",
+              "kind": "mark",
+              "no": 2,
+              "category": "logic",
+              "choices": [
+                "only",
+                "never",
+                "hardly",
+                "no longer"
+              ],
+              "points": 3,
+              "answer": 1,
+              "explanation": "航海は成功し、荷役の費用は従来の貨物の『ほんの』一部にすぎなかった。only。never・hardly・no longer では「わずかな割合ではない」ことになり、The voyage was a success と合わない。"
+            },
+            {
+              "id": "m3",
+              "kind": "mark",
+              "no": 3,
+              "category": "vocab",
+              "choices": [
+                "locate",
+                "abandon",
+                "forbid",
+                "restrict"
+              ],
+              "points": 3,
+              "answer": 1,
+              "explanation": "locate production in ~「生産を〜に置く」。部品や完成品を安く確実に運べると確信できたので、遠い国に生産拠点を置けるようになった。abandon（やめる）・forbid（禁じる）・restrict（制限する）は confident that ~ の内容と合わない。"
+            }
+          ]
+        },
+        {
+          "instruction": "(ii) In the context of this passage, choose the best answer for each question.",
+          "answerLine": true,
+          "questions": [
+            {
+              "id": "m4",
+              "kind": "mark",
+              "no": 4,
+              "category": "paraphrase",
+              "prompt": "By underlined (4), the author suggests that ___.",
+              "choices": [
+                "McLean's story was invented by journalists after his death",
+                "McLean never actually worked in the trucking industry",
+                "the author is not certain that McLean's account of the moment is completely accurate",
+                "McLean was unable to remember when he had the idea"
+              ],
+              "points": 5,
+              "answer": 3,
+              "explanation": "「その瞬間が本人の語ったとおりに起きたかどうかはともかく」という言い方で、筆者は話の正確さを保証していない。3 が一致。1・2・4 は本文にない（2 は「トラック会社を築いた」と矛盾）。"
+            },
+            {
+              "id": "m5",
+              "kind": "mark",
+              "no": 5,
+              "category": "paraphrase",
+              "prompt": "What does the author mean by underlined (5)?",
+              "choices": [
+                "The container became truly useful only after boxes of common sizes were adopted by everyone.",
+                "Containers were useful only to the company that had invented them.",
+                "Other companies refused to use containers because they were too expensive.",
+                "Each company should design containers suited to its own ships."
+              ],
+              "points": 5,
+              "answer": 1,
+              "explanation": "会社ごとに箱の大きさが違い、他社の箱を扱えなかった。寸法と金具の国際規格ができて初めて、船・鉄道・トラックの間を自由に動けるようになった。1 が一致。2 は言い過ぎ、3・4 は本文にない。"
+            },
+            {
+              "id": "m6",
+              "kind": "mark",
+              "no": 6,
+              "category": "paraphrase",
+              "prompt": "Which one of the following best explains underlined (6)?",
+              "choices": [
+                "Most people dislike containers because they are ugly.",
+                "Containers are no longer as successful as they once were.",
+                "The success of containers depends on their being painted in ordinary colors.",
+                "Containers are now so common that people no longer notice them, which shows how completely they have succeeded."
+              ],
+              "points": 5,
+              "answer": 4,
+              "explanation": "直前の「あまりに身近なので見過ごしやすい」「中の商品を買う人はどう届いたか知らない」を受けて、誰も気に留めないほど当たり前になったこと自体が成功の証しだ、という意味。4 が一致。2・3・1 は本文にない。"
+            },
+            {
+              "id": "m7",
+              "kind": "mark",
+              "no": 7,
+              "category": "detail",
+              "prompt": "Which one of the following is NOT mentioned in the passage as a problem of conventional cargo handling?",
+              "choices": [
+                "Ships spent a long time in port.",
+                "There were not enough ships to carry the cargo.",
+                "Goods were frequently damaged.",
+                "Goods were often stolen."
+              ],
+              "points": 5,
+              "answer": 2,
+              "explanation": "第1段落に、港に1週間以上とどまること、盗難、破損、不規則で危険な雇用が挙がっている。船の不足は述べられていないので 2。"
+            },
+            {
+              "id": "m8",
+              "kind": "mark",
+              "no": 8,
+              "category": "detail",
+              "prompt": "According to the passage, why did shipping move away from old harbors in city centers?",
+              "choices": [
+                "Because city governments banned large ships from their harbors.",
+                "Because containers required large areas of space and deep water.",
+                "Because dockworkers refused to work in the old harbors.",
+                "Because the old harbors had been damaged during the war."
+              ],
+              "points": 5,
+              "answer": 2,
+              "explanation": "第6段落「コンテナには広い場所と深い水深が必要だったので、海運は都心の古い港から郊外の新しいターミナルへ移った」と一致する 2。1・3・4 は本文にない。"
+            },
+            {
+              "id": "m9",
+              "kind": "mark",
+              "no": 9,
+              "category": "detail",
+              "prompt": "Which one of the following is true according to the passage?",
+              "choices": [
+                "International standards for containers were adopted before 1956.",
+                "The Ideal X was a new ship built specially to carry containers.",
+                "Before turning to shipping, McLean had run a trucking business.",
+                "Dockworkers' unions welcomed the introduction of containers."
+              ],
+              "points": 5,
+              "answer": 3,
+              "explanation": "第2段落「ノースカロライナでトラック会社を築いた」と一致する 3。2 は「古いタンカーを改造した」と矛盾。1 は「1960年代後半」と矛盾。4 は「変化に抵抗した」と矛盾。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

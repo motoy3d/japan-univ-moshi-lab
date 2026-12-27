@@ -1,15 +1,24 @@
-# 依存関係の更新を毎週提案する（セキュリティ更新は随時）
+# 依存関係の更新を提案する（npm は毎週、GitHub Actions は毎月。セキュリティ更新は随時）
+# 小さな更新（minor / patch）は1つの PR にまとまり、検査に通れば dependabot-automerge.yml が自動でマージする
 version: 2
 updates:
   - package-ecosystem: npm
     directory: /
     schedule:
       interval: weekly
+    # 公開直後の版は取り込まない（乗っ取られた版や不具合のある版を避ける。セキュリティ更新には効かない）
+    cooldown:
+      default-days: 7
     groups:
-      aws-sdk:
+      minor-and-patch:
+        patterns: ["*"]
+        update-types: [minor, patch]
+      aws-major:
         patterns: ["@aws-sdk/*", "aws-cdk-lib", "constructs"]
-      react:
+        update-types: [major]
+      react-major:
         patterns: ["react", "react-dom", "@types/react*", "react-router-dom"]
+        update-types: [major]
     open-pull-requests-limit: 5
   - package-ecosystem: github-actions
     directory: /

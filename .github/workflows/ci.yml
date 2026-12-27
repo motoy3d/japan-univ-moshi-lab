@@ -3,6 +3,7 @@ name: ci
 on:
   push:
   pull_request:
+  workflow_dispatch: # Dependabot の自動マージのあとに main で動かす
 permissions:
   contents: read
 jobs:
@@ -18,6 +19,9 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build # 模試データの検証（validate）を含む
+      - name: CDK の合成（AWS には接続しない）
+        working-directory: infra
+        run: npx cdk synth -q -c domainPrefix=ci-check -c photoGrading=true
       - name: 依存関係の脆弱性（high 以上で失敗）
         run: npm audit --audit-level=high --omit=dev
   e2e:

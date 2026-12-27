@@ -1,5 +1,6 @@
 # 模試の英文の難しさを数値で測り、入試プロファイルの目標範囲（difficulty）と照合する。
 #   python3 scripts/quality_metrics.py content/exams/<id>.json [--reference 本番の英文テキスト]
+#   大問演習（content/practice/<id>.json）も測れる（その大問にある項目だけ照合する）
 # 依存: pip install wordfreq（語の頻度。Zipf 値が低いほど難しい語）
 # --reference は本番問題の英文（OCR 等）。著作権があるため、ローカルの .local/ にだけ置き、コミットしないこと。
 import argparse
@@ -71,7 +72,10 @@ def main():
 
     # 学術的な長文（低頻度語の割合が最も高いもの）が1題、残りは論説レベル
     ranked = sorted(out["passages"], key=lambda m: -m["rareShare"])
-    acad, others = ranked[: diff["academicPassage"]["count"]], ranked[diff["academicPassage"]["count"]:]
+    n_acad = diff["academicPassage"]["count"]
+    if exam.get("kind") == "practice":  # 大問演習は1題だけなので、種類が「学術」のときだけ学術の基準で見る
+        n_acad = 1 if "学術" in exam.get("practiceType", "") else 0
+    acad, others = ranked[:n_acad], ranked[n_acad:]
     for m in acad:
         out["checks"].append((f"長文{m['section']}（学術）低頻度語 {m['rareShare']:.1%}", in_range(m["rareShare"], diff["academicPassage"]["rareShare"])))
         out["checks"].append((f"長文{m['section']}（学術）FK {m['fkGrade']}", in_range(m["fkGrade"], diff["academicPassage"]["fkGrade"])))
@@ -81,10 +85,11 @@ def main():
     for m in out["passages"]:
         out["checks"].append((f"長文{m['section']} (ii) の語数 {m['partIIWords']}", in_range(m["partIIWords"], diff["partIIWordsPerSection"])))
 
-    cloze = next(s for s in exam["sections"] if s["label"] == "V")
-    cz = st.mean(zipf_frequency(c.lower(), "en") for g in cloze["groups"] for q in g["questions"] for c in q["choices"])
-    out["clozeChoiceZipf"] = round(cz, 2)
-    out["checks"].append((f"V 選択肢の平均Zipf {cz:.2f}", in_range(cz, diff["clozeChoiceZipf"])))
+    cloze = next((s for s in exam["sections"] if s["label"] == "V"), None)  # 大問演習では無いことがある
+    if cloze:
+        cz = st.mean(zipf_frequency(c.lower(), "en") for g in cloze["groups"] for q in g["questions"] for c in q["choices"])
+        out["clozeChoiceZipf"] = round(cz, 2)
+        out["checks"].append((f"V 選択肢の平均Zipf {cz:.2f}", in_range(cz, diff["clozeChoiceZipf"])))
 
     if a.reference:
         ref = open(a.reference, encoding="utf-8").read()
