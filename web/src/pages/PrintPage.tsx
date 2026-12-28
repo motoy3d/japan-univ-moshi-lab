@@ -1,4 +1,4 @@
-import { printWhenFontsReady } from "../fonts";
+import { PrintButton } from "../components/PrintButton";
 import { useSerifFont } from "../fonts";
 import { useEffect, useState, type ReactNode } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
@@ -80,9 +80,7 @@ export function PrintPage() {
             <input type="checkbox" checked={parts.has(k)} onChange={() => toggle(k)} /> {label}
           </label>
         ))}
-        <button className="btn btn-primary" onClick={printWhenFontsReady} style={{ marginLeft: "auto" }}>
-          印刷 / PDFで保存
-        </button>
+        <PrintButton />
         <span className="small muted" style={{ width: "100%" }}>
           印刷ダイアログで送信先を「PDFに保存」にするとPDFになります。「ヘッダーとフッター」はオフ、倍率は100%を推奨（Chrome / Edge 推奨）。
         </span>

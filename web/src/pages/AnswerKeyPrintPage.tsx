@@ -1,4 +1,4 @@
-import { printWhenFontsReady } from "../fonts";
+import { PrintButton } from "../components/PrintButton";
 import { useSerifFont } from "../fonts";
 import { useState } from "react";
 import { useParams, useSearchParams, Link } from "react-router-dom";
@@ -120,7 +120,7 @@ function AnswerKeySheet({ exam, attempt: a, back }: { exam: ExamWithKey; attempt
         ) : (
           <b>解答・解説{a ? "" : "（自己採点用）"}</b>
         )}
-        <button className="btn btn-primary" style={{ marginLeft: "auto" }} onClick={printWhenFontsReady}>印刷 / PDFで保存</button>
+        <PrintButton />
       </div>
       <div className="print-stage">
         {translation ? <TranslationSheet exam={exam} title={title} /> : (

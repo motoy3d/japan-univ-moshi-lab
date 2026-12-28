@@ -1174,3 +1174,7 @@ main.container { min-height: 100dvh; } /* フッターを最初から画面の�
 .print-tabs { display: inline-flex; gap: 4px; }
 .print-tabs .btn { min-height: 36px; padding: 4px 12px; }
 .print-tabs .btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+
+/* 印刷画面が開かないときの案内 */
+.print-help { width: 100%; font-size: 14px; padding: 10px 12px; border: 1px solid var(--accent); border-radius: 8px; background: var(--accent-soft); color: var(--ink); }
+.print-help ul { margin: 4px 0 8px; padding-left: 1.3em; }
