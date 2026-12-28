@@ -36,7 +36,16 @@
           "warranty 品質保証",
           "credential 資格、経歴"
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "1970年、経済学者ジョージ・アカロフは、中古車市場についての短い論文を発表した。それはやがて、経済学者の交換についての考え方を一変させることになる。彼の出発点は、中古の車を買ったことのある人なら誰でもよく知っていることだった。売り手は車の状態について、買い手が短い点検で知ることのできるよりもはるかに多くを知っている、ということだ。アカロフは欠陥のある車を「レモン」と呼び、良い車と悪い車を見分けることが{{b:1|できない}}買い手が、売られている車の平均的な品質を反映した値段をつけざるをえない市場では何が起こるかを問うた。",
+          "その答えは不安を覚えさせるものである。良い車の持ち主は、平均の値段しか提示されないので、売るのをためらう。自分の車には、買い手が払うつもりの額以上の価値があるからだ。彼らが市場から退くと、残っている車の平均的な品質は下がり、買い手はそれに応じて提示額を下げ、まずまずの車の持ち主のうち、さらに多くが手放さないことに決める。極端な場合には、{{u:5|悪い車が良い車を市場から完全に追い出し}}、双方の得になったはずの取引が決して行われなくなる。難点は、買いたい人や売りたい人が足りないことにあるのではなく、両者の間で情報が偏っていることにある。",
+          "アカロフの主張は、最初は懐疑的に受け止められた。複数の学術誌の査読者が、取るに足りない、あるいは間違っているとみなしたと伝えられている。その重要性は、取引の一方の当事者が、他方の持たない情報を持っているところではどこでも、同じ仕組みが働くことに経済学者が気づくにつれて、ようやく少しずつ明らかになった。労働者の雇用、お金の貸し付け、保険の販売などである。この種の市場は必ずしも崩壊するわけではないが、情報の偏りを減らす制度や慣行を{{b:2|生み出す}}。そしてこうした制度は、そうでなければ不可解に見える経済生活の特徴を説明してくれることが多い。",
+          "そのような慣行の一つがシグナリングである。2001年にアカロフ、ジョセフ・スティグリッツとともにノーベル経済学賞を受けたマイケル・スペンスは、自分に有利な内々の情報を持つ人は、その情報を持たない人には費用がかかりすぎてとてもできないような行動をとることによって、それを伝えられるかもしれないと述べた。自社製品の信頼性に自信のあるメーカーは、手厚い品質保証をつけることができる。その保証が請求されることはめったにないからだ。信頼できない商品のメーカーには、同じ約束をする余裕はない。{{u:6|保証に説得力があるのは、まさに、見せかけでまねをするには高くつくからなのだ}}。スペンスがもともと挙げた例は、教育に関するものだった。もし、能力の高い人ほど楽に学位を取れるのなら、教育そのものが生産性を高めるかどうかにかかわらず、雇用主は学位を能力の証拠として扱うかもしれない。",
+          "教育をシグナルとみなす解釈には異論が多く、学校教育は生徒を選別するだけで何も教えていないと考える経済学者はほとんどいない。{{b:3|それでもなお}}、この理論は、それだけを取り出して見ると無駄に思える行動を説明するのに役立つことが分かっている。企業は、製品についての事実の情報をほとんど何も伝えない広告に惜しみなく金を使う。銀行は、大理石の床を備えた堂々たる本店を建てる。仕事に応募する人は、実際にすることになる仕事とほとんど関係のない資格をいくつも取る。いずれの場合も、その出費は、価値に直接貢献するものとしてよりも、自分では品質を確かめられない見る側の人々に向けた、費用のかかる自信の表明として働いているのかもしれない。",
+          "ブランドも同じように理解することができる。評判を築くことに多額の投資をしてきた企業は、欠陥のある製品を売れば、失うものが非常に大きい。そして、そのことを知っている消費者は、ブランドを、不正をした場合に没収される一種の保証金として扱うことができる。ブランドに価値が{{b:4|あるからこそ}}、その所有者には、品質を保つことによってブランドを守る動機があるのだ。この論理は、ノーブランドの代替品が物としてはまったく同じときでさえ、消費者が、なじみのある名前に割高な金額を払うことが多い理由を説明するのに役立つ。消費者は、製品だけに金を払っているのではなく、その生産者には失うものがあるという安心に金を払っているのだ。高級品は、同じ論理を極端な形で示している。その魅力のかなりの部分は、手に入れるのに金がかかり、したがって他人がまねをしにくいという、まさにその事実から生まれているからである。",
+          "しかし、シグナルは不完全な対策である。シグナルは、もともと費用がかかるようにできているため、そうでなければ生産的な目的に向けられたかもしれない資源を消費する。そして、誰もが競って資格や経歴を見せようとする社会は、相対的な順位以外のことをほとんど何も伝えないシグナルに、多額の投資をする結果になるかもしれない。そのうえ、シグナルが安くまねできるようになると、情報としての中身が失われ、新しい、より費用のかかるシグナルを考え出さなければならなくなる。{{u:7|このように、情報の経済学は、目の覚めるような厳しい結論を指し示している}}。私たちが市場のせいだと考えている費用の多くは、実は不確実さの代償であり、私たちが無駄だとみなしている制度の一部は、信頼を可能にするからこそ存在しているのである。"
+        ]
       },
       "groups": [
         {
@@ -227,7 +236,16 @@
           "thriller スリラー（はらはらさせる小説）",
           "Woolworth ウールワース（安売りの雑貨店のチェーン）"
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "1934年のある週末、イギリスの出版人アレン・レーンは、エクセターの駅のホームで、読む物が何もないまま列車を待っていた。推理作家アガサ・クリスティを訪ねた帰りで、家路につく前に、駅の売店で買う価値のあるものを探した。見つかったのは、高価なハードカバーの本と、質の悪い安い雑誌だけだった。彼が後に語ったところによれば、この経験によって彼は、たばこ1箱くらいの値段で売られる良い本の市場があるに違いないと{{b:11|確信した}}。",
+          "レーンは、一族の出版社であるボドリー・ヘッドで働いていたが、その取締役たちは懐疑的だった。ペーパーバック版は目新しいものではなかったが、イギリスでは、安っぽいスリラーと粗い印刷という評判があり、既存の出版社は、わずか6ペンスの値段をつけた版のために、真面目な本の権利を売ることに乗り気ではなかった。書店は、安い本が、もうけの大きいハードカバーの売り上げを{{b:12|損なう}}ことを恐れた。レーンはあきらめず、1935年に最初の10冊のペンギン・ブックスを世に出した。その中には、アーネスト・ヘミングウェイや、ほかならぬアガサ・クリスティの小説も含まれていた。翌年、彼は兄弟のリチャードとジョンとともに、ペンギンを、古い会社の慎重さから解放された独立の会社として設立した。",
+          "これほど安い値段で利益を出すには、レーンは膨大な量を売らなければならず、一つの作品につき何万部も売る必要があった。決定的な瞬間は、ウールワースのチェーン店の買い付け担当者が大口の注文をしたときに訪れた。それまで、その店ではこの種の本を売ったことが一度もなかった。{{u:14|ある話によれば、担当者の妻がたまたまその本を目にして気に入り}}、その意見が決定を後押ししたのだという。1年もしないうちにペンギンは何百万部も売り上げ、協力を拒んでいた他の出版社も、この若者の試みを見直し始めた。大失敗を予想していた書店は、安い版が新しい客を店に呼び込み、その多くがさらに高い本も買っていくことに気づいた。レーンは、ロンドン中心部の自動販売機で本を売ることさえ試みたが、このアイデアは、客よりも注目を集めただけだった。",
+          "本のデザインも、その魅力の一つだった。どの表紙も、同じ単純な型に従っていた。上と下に色の帯があり、中央に飾り気のない活字で書名と著者名が入り、小さなペンギンの絵が添えられていた。それは、鳥をスケッチするためにロンドン動物園に行かされた若い社員が描いたものだった。色は本の種類を{{b:13|示していた}}。小説はオレンジ、推理は緑、伝記は紺色で、客は、欲しい種類の本を一目で見つけることができた。{{u:15|統一された見た目は、個々の著者ではなく出版社を、読者が信頼する名前に変えたのである}}。",
+          "レーンはまもなく、このアイデアを広げた。1937年にはペリカンを創刊した。これは本格的なノンフィクションのシリーズで、大学に足を踏み入れたことの一度もない読者に、科学、経済学、政治についての著作を届けた。初期のペリカンの成功は、労働者が難しい本を買うはずはないと思い込んでいた多くの評論家を驚かせた。第二次世界大戦中、ペーパーバックは、海外の兵士に送れるほど軽くて安いことが分かり、学校教育を早くに終えた多くの読者が、この形で初めて本格的な文学に出会った。",
+          "誰もがこの変化を歓迎したわけではない。安い版によって自分の収入が減ると心配する著者もいれば、靴下やお菓子と並べて売られる本は品位を失うと主張する評論家も少数いた。一方、ハードカバーを買う余裕など決してなかった人々に教育を広める手段として、これらの本を歓迎する人もおり、多くの教師が、生徒にこの本を買うよう勧めた。数年のうちに、コートのポケットからのぞくオレンジ色の表紙は、イギリスの日常生活の見慣れた光景になっていた。作家ジョージ・オーウェルは、初期の作品のいくつかを書評した際に、あまりにお買い得なので、他の出版社は団結して対抗するのが賢明だろうと述べた。{{u:16|もちろん、読者にとっては、それこそがまさに肝心な点だったのだ}}。",
+          "ペーパーバックは、多くの人が予想したようにハードカバーを滅ぼしはしなかった。それどころか、この二つの形式は異なる目的を果たすようになり、まず高価な初版が出て、何か月か後に、より広い読者に向けた安い再版が出るようになった。1930年代に確立されたこの型は今日の出版にも残っており、その背後にあった、良い本は読みたい人なら誰でも手の届くものであるべきだという信念は、それを実行に移した人物よりも長く生き続けている。16歳で学校を離れたレーン自身も、本格的な読書は教育を受けた少数の人だけのものだという考えへの疑いを、決して失うことがなかった。"
+        ]
       },
       "groups": [
         {
@@ -405,7 +423,18 @@
           "outage （システムの）停止",
           "armored 装甲した"
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "いくつかの国で、現金が、気づかれないほど少しずつ姿を消しつつある。店は、紙幣や硬貨はもう受け付けないと知らせる掲示を出し、銀行の支店は窓口を閉め、若者は、形のあるお金に何週間も触れないことがある。政府や銀行は、おおむねこの流れを歓迎している。電子決済は、より速く、記録しやすく、犯罪に使われにくい、というのが彼らの主張だ。{{b:20|そうだとしても}}、この変化は、これまでよりも綿密に吟味されるべきである。なぜなら、現金の衰退によって最も多くを失う人々は、最も異議を唱えにくい人々だからだ。",
+          "第一の集団は、銀行口座を持たない人や、デジタルのサービスを使うのに苦労する人からなる。非常に貧しい人々、多くの高齢者、そして障害のある人の一部である。彼らにとって、現金は感傷的な好みではなく、欠かすことのできない必需品だ。現金を断る店は、事実上、彼らがパンを買うことから彼らを{{b:21|締め出している}}。デジタルの技能が広まるにつれて、こうした集団は小さくなるとよく言われるし、もしかするとそうなるかもしれない。しかし、決済の仕組みは、それを便利だと思う多数派だけでなく、そのもとで暮らすすべての人の役に立つべきである。",
+          "第二の懸念は、プライバシーである。電子決済はすべて記録を残し、その記録は、銀行やカード会社、そしてますます多くの場合、データを集めることで事業が成り立っているテクノロジー企業の手に握られている。{{u:23|現金は、他の誰にも知られずに物を買うために残された、数少ない方法の一つである}}。ほとんどの人は、食料品を買うときに隠すものなど何もない。しかし、名前を明かさずに支払えることは、恋人や配偶者に秘密にしておく贈り物から、支持の少ない運動への寄付まで、多くの正当な活動を守っている。いったんそれができなくなれば、取り戻すのは難しいだろう。",
+          "もっと目立たない代償もある。人はカードで払うとき、より気前よくお金を使うことを示唆する研究がある。形のある紙幣を手渡すほうが、出費をより実感できるからだ。支払いに行き詰まる瀬戸際で暮らしている家庭にとっては、現金を数えて出すというありふれた習慣が貴重な歯止めになっているかもしれず、カードや電話をかざすだけという、どこにでもある便利さは、それをひそかに損なうかもしれない。お金を楽に使えるようにする決済の仕組みは、中立ではない。それは日々の判断を消費のほうへ傾けるのであり、失敗の許される余地が最も少ない人々が、その傾きの影響を最も受けやすいのだ。",
+          "第三に、現金のない経済は、権力とリスクの両方を集中させる。ほとんどすべての支払いが少数の民間の通信網を通るようになると、たった一つの技術的な故障が、国全体の商取引を麻痺させかねない。近年起きたいくつかの大規模な停止が、それを実証している。決済会社はまた、取引のたびに手数料を取り、店は、その手数料を値上げという形で客に転嫁する。{{u:24|それに対して、現金は、それを使う人に何の費用も負わせない}}。",
+          "デジタル決済を擁護する人々は、現金を扱うこと自体に、数える手間や安全な保管、装甲車での輸送が必要で費用がかかるのであり、カードの手数料は便利さの代価にすぎない、と答える。それは確かにそうかもしれない。しかしそれは、手数料を低く抑えるべきだという論拠であって、もう一方の手段を{{b:22|廃止する}}べきだという論拠ではない。現金が消えるのを許す国は、民間企業の善意と信頼性に左右されない、唯一の支払い手段を手放すことになる。",
+          "現金には守る価値があると、すでに判断した場所もある。いくつもの都市や国の法律が、今では、普通の買い物で現金を受け付けることを店に義務づけており、また一部の中央銀行は、紙幣と硬貨の利用が減っていっても、その流通を維持すると約束している。このような措置は、{{u:25|潮の流れを押しとどめようとする試み}}として片づけられることもある。しかし、それは筋の通った判断を反映している。すなわち、決済の仕組みは道路や水道のような公共の社会基盤の一部であり、その設計を、そこから利益を得る企業にすっかり任せるべきではない、という判断である。",
+          "このような法律を批判する人々は、それが時代遅れの義務を商店に課し、技術革新を抑えつけると主張する。もし費用が相当なものなら、この反対論にはもっと説得力があるだろう。しかし、現金を受け付けるのに必要なのは、レジの引き出しとわずかな用心くらいのものである。現金を残す負担は、企業に軽くかかるだけだ。一方、現金をなくす負担は、抵抗する手段も政治的な発言力も持たない、社会の片隅に追いやられた人々に、不釣り合いに重くのしかかる。",
+          "だからといって、ほとんどの人に本当の恩恵をもたらしているデジタル決済を拒む必要があるわけではない。問題は、カードや電話を使うべきかどうかではなく、現金を必要とする人や好む人のために、現金が選択肢として残るべきかどうかである。社会は、現金に頼る人々が日常生活から締め出されないことを保証しながら、電子決済の便利さを享受することができる。社会がすべきでないのは、公共の重要な決定が、誰もそれを選んだことがないまま、銀行の支店が一つ閉まり、「カード専用」の掲示が一つ増えるたびに、なし崩しに下されるのを許すことである。"
+        ]
       },
       "groups": [
         {
@@ -713,7 +742,14 @@
           "For delivery riders, the arrangement offers flexibility but little {{b:40}}. They are usually treated as independent contractors rather than employees, which means that they receive no paid holidays and must cover the cost of their own vehicles. Courts in several countries have {{b:41}} whether this classification is fair, with differing results.",
           "None of this means that delivery apps will disappear; customers value them too highly for that. But the current arrangement, in which the platform captures much of the value while restaurants and riders bear much of the risk, may prove difficult to {{b:42}} for long."
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "料理の宅配アプリは、何百万もの人々の食事のしかたを変え、客が、電話を何回かタップするだけで何十ものレストランから注文できるようにした。レストランにとって、アプリは、店の扉をくぐることなど決してなかったかもしれない客に出会う機会を与えてくれる。しかし今では、多くの店主がアプリについて複雑な思いを語り、その利用をすっかり{{b:37|やめ}}始めた店もある。",
+          "主な不満は手数料に関するものである。アプリはふつう、レストランに注文ごとの一定の割合を請求するが、それはしばしば{{b:38|かなりの}}割合で、その料理でレストランが得る利益の全額を上回ることもある。手数料を埋め合わせるためにアプリでの値段を上げるレストランは、客を失う危険を冒すことになり、一方、値段を上げないレストランは、料理を1食配達するたびに損をしていることに気づくかもしれない。",
+          "アプリはまた、客との関係も支配している。注文はアプリを通るので、レストランは、直接割引を案内できるようにするための{{b:39|連絡}}先はもちろん、客の名前さえ知らないことが多い。小さなレストランの常連客が、事実上、アプリのものになっているのかもしれない。",
+          "配達員にとって、この仕組みは柔軟さを与えてくれるが、{{b:40|安定}}はほとんど与えてくれない。彼らはふつう、従業員ではなく独立の請負業者として扱われる。つまり、有給休暇はなく、自分の車両の費用も自分で負担しなければならない。いくつかの国の裁判所が、この分類が公正かどうかを{{b:41|審理した}}が、結論は分かれている。",
+          "だからといって、宅配アプリがなくなるというわけではない。客がそれを非常に高く評価しているからだ。しかし、アプリの運営会社が価値の多くを手に入れる一方で、レストランと配達員がリスクの多くを負う今の仕組みは、長く{{b:42|維持する}}のは難しいということになるかもしれない。"
+        ]
       },
       "groups": [
         {
@@ -825,7 +861,10 @@
             "paragraphs": [
               "In a well-known experiment, a grocery store set up a tasting table that offered either six or twenty-four varieties of jam on different days. The larger display attracted more shoppers to stop and taste. Yet among those who tasted, people who had faced only six choices were far more likely to go on to buy a jar than those who had faced twenty-four. Similar results have been reported for other products, although not every study has found the same effect, and researchers continue to debate when and why it appears. One suggestion is that a very large number of options makes choosing feel difficult, so that some shoppers simply put off the decision."
             ],
-            "source": "[Original passage written for this mock exam]"
+            "source": "[Original passage written for this mock exam]",
+            "translation": [
+              "よく知られた実験で、ある食料品店が、日によって6種類か24種類のどちらかのジャムを出す試食台を設けた。種類の多い陳列のほうが、足を止めて試食する買い物客を多く引きつけた。しかし試食した人の中では、6種類の選択肢しか見なかった人のほうが、24種類を見た人よりも、その後ジャムを一瓶買う割合がはるかに高かった。他の商品についても同じような結果が報告されているが、すべての研究で同じ効果が見つかっているわけではなく、この効果がいつ、なぜ現れるのかについて、研究者は議論を続けている。一つの説は、選択肢の数が非常に多いと、選ぶことが難しく感じられるため、一部の買い物客は単に決定を先延ばしにする、というものである。"
+            ]
           },
           "questions": [
             {
@@ -854,7 +893,10 @@
             "paragraphs": [
               "In 1967, a bank branch in a suburb of London installed one of the world's first machines that dispensed cash automatically. Customers did not use plastic cards. Instead, they obtained special paper vouchers from the bank in advance, inserted one into the machine, and entered a personal number, after which the machine paid out a fixed sum of ten pounds. The voucher was later returned to the customer's account, much like a cheque. The machine allowed customers to obtain money when the branch was closed, but it was some years before machines that used reusable cards became common. Newspapers at the time treated the machine as a novelty, and few people predicted how ordinary such machines would one day become."
             ],
-            "source": "[Original passage written for this mock exam]"
+            "source": "[Original passage written for this mock exam]",
+            "translation": [
+              "1967年、ロンドン郊外のある銀行の支店が、現金を自動的に払い出す世界最初の機械の一つを設置した。客はプラスチックのカードを使ったのではない。その代わり、専用の紙の引換券を前もって銀行から受け取り、それを1枚機械に入れて個人の番号を打ち込むと、機械が10ポンドという決まった額を払い出した。引換券は後で、小切手とほぼ同じように、客の口座に回された。この機械のおかげで、客は支店が閉まっているときにもお金を手に入れることができたが、繰り返し使えるカードを使う機械が普及するまでには、何年かかかった。当時の新聞はこの機械を物珍しいものとして扱い、このような機械がいつかどれほどありふれたものになるかを予想した人は、ほとんどいなかった。"
+            ]
           },
           "questions": [
             {
@@ -883,7 +925,10 @@
             "paragraphs": [
               "Many organizations schedule meetings in blocks of thirty or sixty minutes simply because that is how calendar software divides the day. The result is that discussions expand to fill the time available, whether or not the subject requires it. A meeting that could have been settled in ten minutes becomes an hour of repetition, and every participant loses an hour of other work. Setting a shorter default, and asking organizers to justify anything longer, costs nothing and would return a large amount of time to people whose real work happens outside the meeting room. Shorter meetings also oblige organizers to prepare an agenda and to decide in advance what the meeting is for."
             ],
-            "source": "[Original passage written for this mock exam]"
+            "source": "[Original passage written for this mock exam]",
+            "translation": [
+              "多くの組織が、会議の予定を30分または60分単位で組んでいるが、それは単に、カレンダーのソフトが1日をそのように区切っているからにすぎない。その結果、議題がそれを必要とするかどうかにかかわらず、議論は使える時間いっぱいにまで膨らむ。10分で片づいたはずの会議が、1時間の同じ話の繰り返しになり、参加者全員が、他の仕事をする1時間を失う。もっと短い時間を既定とし、それより長くする場合には主催者に理由を説明するよう求めることには、何の費用もかからず、しかも、本当の仕事が会議室の外にある人々に、多くの時間を返すことになるだろう。会議を短くすれば、主催者は、議題を準備し、何のための会議なのかを前もって決めざるをえなくもなる。"
+            ]
           },
           "questions": [
             {
@@ -900,7 +945,7 @@
               ],
               "points": 4,
               "answer": 4,
-              "explanation": "会議の長さはカレンダーの区切りで決まり、議論は時間いっぱいに膨らむ。既定の時間を短くし、長くするなら理由を求めれば、多くの時間が戻る、という主張。3 に同意するはず。1・2 は本文にない（言い過ぎ）。3 は逆。"
+              "explanation": "会議の長さはカレンダーの区切りで決まり、議論は時間いっぱいに膨らむ。既定の時間を短くし、長くするなら理由を求めれば、多くの時間が戻る、という主張。4 に同意するはず。1・2 は本文にない（言い過ぎ）。3 は逆。"
             }
           ]
         },
@@ -912,7 +957,10 @@
             "paragraphs": [
               "Tipping was once confined largely to restaurants and a few other services in which a worker provided personal attention. Today, payment screens at bakeries, ticket counters, and even self-service kiosks routinely suggest a tip of fifteen or twenty percent. The custom has spread not because the work has changed but because the technology makes asking effortless and refusing awkward. Customers who feel pressured are unlikely to complain, but many quietly resent the practice, and some avoid the businesses that use it. A business that wants to pay its staff more would do better to raise its prices openly than to rely on the discomfort of its customers."
             ],
-            "source": "[Original passage written for this mock exam]"
+            "source": "[Original passage written for this mock exam]",
+            "translation": [
+              "チップを渡す習慣は、かつては、レストランや、従業員が客に個別の気配りをするその他の少数のサービスに、おおむね限られていた。今日では、パン屋や切符売り場、さらにはセルフサービスの端末の支払い画面までもが、15パーセントや20パーセントのチップを当たり前のように勧めてくる。この習慣が広まったのは、仕事が変わったからではなく、技術のおかげで、頼むのは楽に、断るのは気まずくなったからである。圧力を感じている客が苦情を言うことはあまりないが、多くの人がひそかにこのやり方を不快に思っており、それを使う店を避ける人もいる。従業員の賃金を上げたい企業は、客の気まずさに頼るよりも、堂々と値段を上げるほうがよいだろう。"
+            ]
           },
           "questions": [
             {
@@ -944,7 +992,11 @@
           "The zipper took decades to become the ordinary object it is today. An early version, patented in the 1890s, was clumsy and unreliable: its fastenings often {{w:a}} open at awkward moments, and few people saw any reason to trust it. Tailors, in particular, {{w:b}} to buttons, which had served them well for centuries and which customers already knew how to use without any instruction.",
           "Progress came from an engineer named Gideon Sundback, who had {{w:c}} the task of improving the device and who produced a far more reliable design around 1913. In his version, two rows of small interlocking teeth {{w:d}} together smoothly as a pull was drawn along them. The new fastener was used at first mainly on boots and tobacco pouches, and its adoption in clothing was {{w:e}} only in the 1930s, when fashion designers began to show it off rather than hide it. Today zippers are made in countless sizes and colors and attached to fabrics {{w:f}} from cotton, wool, and plastic fibers."
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "ファスナーが、今日のようなありふれた物になるまでには、何十年もかかった。1890年代に特許を取った初期のものは、扱いにくく、信頼できなかった。その留め具は、しばしば間の悪いときに{{w:a|ぱっと開いてしまい}}、それを信頼する理由があると思う人はほとんどいなかった。とりわけ仕立て屋は、ボタンに{{w:b|固執した}}。ボタンは何世紀にもわたって十分に役に立ってきたし、客も、何の説明も受けずにすでに使い方を知っていたからである。",
+          "進歩をもたらしたのは、ギデオン・サンドバックという技術者だった。この装置を改良する仕事を{{w:c|引き受けていた}}人物で、1913年頃に、はるかに信頼性の高い設計を生み出した。彼の作ったものでは、引き手を動かすと、かみ合う小さな歯の2本の列が、なめらかに{{w:d|滑るように合わさった}}。この新しい留め具は、最初は主に長靴やたばこ入れに使われ、衣服への採用が{{w:e|促された}}のは、ファッションデザイナーがそれを隠すのではなく見せるようになった、1930年代になってからのことだった。今日、ファスナーは数え切れないほどの大きさと色で作られ、綿、毛、化学繊維から{{w:f|織られた}}布地に取り付けられている。"
+        ]
       },
       "groups": [
         {
@@ -1085,7 +1137,11 @@
           "In most markets, fierce {{w:a}} among firms is assumed to benefit consumers, and in the short run it often does. When two supermarket chains fight for the same customers, the most visible result is usually a {{w:b}} in the prices of everyday goods such as bread and milk.",
           "The long-run effects are less certain. Firms that cut prices too far may save money by lowering quality, and a product whose packaging carries an attractive {{w:c}} may turn out to contain less than shoppers expect. Price wars can also encourage the {{w:d}} of goods that people do not really need, simply because they seem too cheap to refuse. Many shoppers fill their trolleys with special offers that they later throw away unopened, and the waste is rarely counted as part of the price war. The firms that survive such contests are not always the most efficient, but often the largest, and the {{w:e}} that customers once gave to small local shops may disappear along with the shops themselves."
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "ほとんどの市場で、企業間の激しい{{w:a|競争}}は消費者の利益になると考えられており、短期的には、実際にそうなることが多い。二つのスーパーマーケットのチェーンが同じ客をめぐって争うとき、最も目に見える結果はふつう、パンや牛乳のような日用品の値段の{{w:b|引き下げ}}である。",
+          "長期的な影響は、それほど確かではない。値段を下げすぎる企業は、質を落とすことで費用を節約するかもしれず、包装に魅力的な{{w:c|説明}}が書かれた製品が、買い物客が思っているより中身が少ないと分かることもある。値下げ競争はまた、断るにはあまりに安く思えるというだけの理由で、人々が本当は必要としていない商品の{{w:d|消費}}を促すこともある。多くの買い物客は、特売品でカートをいっぱいにし、後でそれを開けもせずに捨てているが、この無駄が値下げ競争の代償の一部に数えられることはめったにない。このような争いを生き残る企業は、必ずしも最も効率的な企業ではなく、多くの場合、最も大きな企業である。そして、客がかつて地元の小さな店に与えていた{{w:e|評価}}は、その店自体とともに消えてしまうかもしれない。"
+        ]
       },
       "groups": [
         {

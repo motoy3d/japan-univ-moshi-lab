@@ -1167,7 +1167,7 @@ main.container { min-height: 100dvh; } /* フッターを最初から画面の�
 .tr-fill small { font-family: var(--font-en); font-size: 0.75em; font-weight: 400; margin-right: 0.15em; }
 .tr .uline { text-underline-offset: 2px; text-decoration-thickness: 0.8pt; }
 .tr .uline-no { font-family: var(--font-en); font-size: 0.75em; }
-.tr-notes { font-size: 8.5pt; color: #444; margin: 0 0 3mm 12mm; }
+.tr-notes { break-before: avoid; font-size: 8.5pt; color: #444; margin: 0 0 3mm 12mm; }
 .large-print .tr-en { font-size: 13pt; }
 .large-print .tr-ja { font-size: 12.5pt; }
 .large-print .tr-guide, .large-print .tr-notes, .large-print .tr-no { font-size: 11pt; }

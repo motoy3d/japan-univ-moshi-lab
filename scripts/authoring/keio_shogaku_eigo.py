@@ -146,7 +146,7 @@ def noun_section(paragraphs, words, forms, questions, example="例： decide →
 
 
 # ---------- 仕上げ ----------
-_CHOICE_NO = re.compile(r"(?<![第\d.０-９])([1-4])(?=\s*(?:は|が|・|。|も|で|の|、|）|\)|$|と))")
+_CHOICE_NO = re.compile(r"(?<![第\d.０-９])([1-4])(?=\s*(?:は|が|・|。|も|で|の|に|、|）|\)|$|と))")
 
 
 def _swap_numbers(text, a, b):

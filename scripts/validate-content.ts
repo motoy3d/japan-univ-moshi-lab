@@ -241,6 +241,11 @@ for (const exam of EXAMS) {
             fail(exam.id, `${q.id}: 本文に記述の空所 {{w:${q.label}}} が見つからない`);
         }
         if (!q.explanation) fail(exam.id, `${q.id}: 解説がない`);
+        // 解説で同じ選択肢番号を二度挙げている = 正解の位置を入れ替えたときの番号の直し漏れ（「3 に同意するはず。…3 は逆」）
+        if (q.kind === "mark" && choices?.length === 4) {
+          const cited = [...q.explanation.matchAll(/(?<![0-9０-９第年（(\-,.])([1-4])(?=(?:・[1-4])*(?: ?[はがのを]|。| に| と))/g)].map((m) => m[1]);
+          if (new Set(cited).size !== cited.length) fail(exam.id, `${q.id}: 解説の選択肢番号が重複している（${cited.join(",")}）`);
+        }
         if (q.figure && !fs.existsSync(path.join(here, "../web/public", q.figure.src))) fail(exam.id, `${q.id}: 図 ${q.figure.src} が web/public にない`);
         if (q.figure && !q.figure.alt) fail(exam.id, `${q.id}: 図の説明（alt）がない`);
         if (!(q.category in CATEGORY_LABELS)) fail(exam.id, `${q.id}: 未定義の分野 ${q.category}`);
