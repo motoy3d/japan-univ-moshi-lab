@@ -196,6 +196,21 @@ for (const exam of EXAMS) {
       writes: [...text.matchAll(/\{\{w:([a-z]+)\}\}/g)].map((m) => m[1]),
     };
   };
+  // 全訳: 段落の数と、空所・下線部の番号が英文と同じか
+  const passages = exam.sections.flatMap((s) => [s.passage, ...s.groups.map((g) => g.passage)]).filter((p) => p !== undefined);
+  if (passages.some((p) => p.translation))
+    for (const p of passages) {
+      const name = `「${p.paragraphs[0].slice(0, 30)}…」の訳`;
+      if (p.translation?.length !== p.paragraphs.length) {
+        fail(exam.id, `${name}: 段落の数が英文と違う（${p.translation?.length ?? 0} / ${p.paragraphs.length}）`);
+        continue;
+      }
+      p.translation.forEach((ja, i) => {
+        const marks = (t: string) => [...t.matchAll(/\{\{([buw]:\w+)/g)].map((m) => m[1]).sort().join(",");
+        if (marks(ja) !== marks(p.paragraphs[i])) fail(exam.id, `${name}: 第${i + 1}段落の空所・下線部が英文と違う（${marks(ja)} / ${marks(p.paragraphs[i])}）`);
+        if (/\{\{[buw]:\w+(\|\s*)?\}\}/.test(ja)) fail(exam.id, `${name}: 第${i + 1}段落に、訳のない空所がある`);
+      });
+    }
   for (const section of exam.sections) {
     const secTokens = tokensOf(section.passage?.paragraphs);
     const allMarkTokens = [...secTokens.marks];

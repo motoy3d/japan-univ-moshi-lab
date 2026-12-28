@@ -46,6 +46,13 @@ test("模試は紙で受ける導線: 印刷 → 答えを入力して採点", a
   await page.getByRole("button", { name: "採点する" }).first().click();
   await expect(page).toHaveURL(/\/results\/local\//);
   await expect(page.getByText("紙で受験")).toBeVisible();
+
+  // 採点後は、英文と和訳を並べた全訳を印刷できる
+  await page.getByRole("link", { name: "全訳を印刷 / PDF" }).click();
+  await expect(page.getByRole("heading", { name: /全訳$/ })).toBeVisible();
+  await expect(page.getByText("ダイナミック・プライシング（変動価格制）とは", { exact: false })).toBeVisible();
+  await page.getByRole("button", { name: "解答・解説", exact: true }).click();
+  await expect(page.getByRole("heading", { name: /解答・解説$/ })).toBeVisible();
 });
 
 test("ログインした人は、端末に残っていた結果が履歴に取り込まれる", async ({ page }) => {

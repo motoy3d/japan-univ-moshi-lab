@@ -10,7 +10,7 @@ import { Histogram, PartBars } from "../components/Charts";
 import { FigureView } from "../components/FigureView";
 import { CountUp, Ring, cheer, opportunities } from "../components/Motivation";
 import { MIN_POPULATION_FOR_DEVIATION, scoreForDeviation } from "../../../shared/stats";
-import { questionLabel } from "../../../shared/scoring";
+import { hasTranslation, questionLabel } from "../../../shared/scoring";
 import { FEEDBACK_REASONS, type AttemptReview, type AttemptSummary, type FeedbackReason, type Profile, type QuestionWithKey } from "../../../shared/types";
 
 export function ResultPage() {
@@ -162,6 +162,7 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
 
       <div className="row no-print" style={{ marginTop: 8 }}>
         <Link className="btn" to={local ? `/results/local/${a.attemptId}/print` : `/results/${a.attemptId}/print`}>解答・解説を印刷 / PDF</Link>
+        {hasTranslation(exam) && <Link className="btn" to={`${local ? `/results/local/${a.attemptId}/print` : `/results/${a.attemptId}/print`}?view=translation`}>全訳を印刷 / PDF</Link>}
         <Link className="btn btn-primary" to="/">次の演習・模試を選ぶ</Link>
         <Link className="btn" to={`/exams/${exam.id}/take`}>もう一度解く</Link>
         {loggedIn && <Link className="btn" to="/history">成績分析へ</Link>}

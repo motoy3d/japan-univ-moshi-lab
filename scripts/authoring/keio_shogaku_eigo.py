@@ -1,6 +1,7 @@
 # 慶應義塾大学 商学部 英語 の模試を組み立てる共通部品。
 # 各回の原稿スクリプト（scripts/build-keio-shogaku-NN.py）から使う。形式の根拠は
 # content/profiles/keio-shogaku-eigo.json と docs/authoring/README.md を参照。
+import hashlib
 import json
 import pathlib
 import random
@@ -165,6 +166,40 @@ COVER_NOTES = [
 DISCLAIMER = "本模試は、過去の出題形式（大問構成・設問形式・分量）を参考に独自に作成したオリジナル問題です。慶應義塾大学および同大学の入学試験とは一切関係がありません。配点は大学から公表されていないため、本模試独自の想定配点です。"
 
 
+# ---------- 全訳 ----------
+def _hash(paragraphs):
+    return hashlib.sha256("\n".join(paragraphs).encode()).hexdigest()[:12]
+
+
+def passages_of(sections):
+    """本文と、訳のファイルでの見出し（大問の番号。短文は VI-43 のように問題番号を付ける）"""
+    for s in sections:
+        if s.get("passage"):
+            yield s["label"], s["passage"]
+        for g in s["groups"]:
+            if g.get("passage"):
+                yield f"{s['label']}-{g['passage']['label'].strip('()')}", g["passage"]
+
+
+def attach_translation(sections, exam_id):
+    """content/translations/<exam_id>.json があれば、本文に全訳（段落ごと）を付ける。
+    英文が訳を作ったときと違っていたら止める（訳を見直してから source を書き換える）"""
+    path = ROOT / "content/translations" / f"{exam_id}.json"
+    if not path.exists():
+        return
+    data = json.loads(path.read_text(encoding="utf-8"))
+    for key, passage in passages_of(sections):
+        t = data.pop(key, None)
+        if t is None:
+            raise SystemExit(f"{path.name}: {key} の訳がない")
+        now = _hash(passage["paragraphs"])
+        if t["source"] != now:
+            raise SystemExit(f"{path.name}: {key} の英文が、訳を作ったときから変わっている。訳を見直したら source を {now} にする")
+        passage["translation"] = t["paragraphs"]
+    if data:
+        raise SystemExit(f"{path.name}: 対応する本文がない訳: {', '.join(data)}")
+
+
 def finalize(sections, exam_id, edition, seed):
     """番号を振り、正解の位置を均等化して content/exams/<exam_id>.json に書き出す"""
     n_mark = n_write = 0
@@ -191,6 +226,7 @@ def finalize(sections, exam_id, edition, seed):
             q["answer"] = t
             q["explanation"] = _swap_numbers(q["explanation"], a, t)
 
+    attach_translation(sections, exam_id)
     exam = {
         "id": exam_id,
         "profile": "keio-shogaku-eigo",
@@ -246,6 +282,7 @@ def finalize_practice(sections, practice_id, title, practice_type, minutes, seed
             q["answer"] = t
             q["explanation"] = _swap_numbers(q["explanation"], a, t)
     total = sum(q["points"] for s in sections for g in s["groups"] for q in g["questions"])
+    attach_translation(sections, practice_id)
     exam = {
         "id": practice_id,
         "kind": "practice",

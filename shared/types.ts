@@ -112,6 +112,11 @@ export interface Passage {
   title?: string;
   /** 段落。{{b:N}} = 空所（マーク番号N）、{{u:N|text}} = 下線部（番号N）、{{w:a}} = 記述の空所（ラベル a） */
   paragraphs: string[];
+  /**
+   * 全訳（段落ごと。受験前のクライアントには送らない）。空所・下線部に当たる訳を
+   * {{b:N|訳}}・{{u:N|訳}}・{{w:a|訳}} で示す
+   */
+  translation?: string[];
   /** 本文の語注 */
   notes?: string[];
   /** 会話文の場合は話者付きの行として描画する */
@@ -157,6 +162,8 @@ export interface ExamMeta {
 }
 
 export interface Exam<Q = Question> extends ExamMeta {
+  /** 採点後に全訳を見られるか（受験前のデータで、訳の有無だけを知らせる） */
+  hasTranslation?: boolean;
   sections: Section<Q>[];
 }
 

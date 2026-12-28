@@ -1154,3 +1154,23 @@ main.container { min-height: 100dvh; } /* フッターを最初から画面の�
   .mock-subject { font-size: 28px; }
 }
 .grid-mocks { grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
+
+/* ---- 全訳（採点後）: 左に英文、右に和訳 ---- */
+.tr-guide { font-size: 8.5pt; color: #444; margin: 0 0 3mm; }
+.tr h3 { break-after: avoid; }
+.tr-row { display: grid; grid-template-columns: 8mm 1fr 1fr; gap: 0 4mm; margin-bottom: 3mm; break-inside: avoid; }
+.tr-row p { margin: 0; }
+.tr-no { font-family: var(--font-en); font-size: 9pt; color: #444; }
+.tr-en { font-family: var(--font-en); font-size: 10pt; line-height: 1.5; hyphens: auto; }
+.tr-ja { font-size: 9.5pt; line-height: 1.65; text-align: justify; }
+.tr-fill { font-weight: 700; }
+.tr-fill small { font-family: var(--font-en); font-size: 0.75em; font-weight: 400; margin-right: 0.15em; }
+.tr .uline { text-underline-offset: 2px; text-decoration-thickness: 0.8pt; }
+.tr .uline-no { font-family: var(--font-en); font-size: 0.75em; }
+.tr-notes { font-size: 8.5pt; color: #444; margin: 0 0 3mm 12mm; }
+.large-print .tr-en { font-size: 13pt; }
+.large-print .tr-ja { font-size: 12.5pt; }
+.large-print .tr-guide, .large-print .tr-notes, .large-print .tr-no { font-size: 11pt; }
+.print-tabs { display: inline-flex; gap: 4px; }
+.print-tabs .btn { min-height: 36px; padding: 4px 12px; }
+.print-tabs .btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
