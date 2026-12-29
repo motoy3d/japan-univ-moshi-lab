@@ -2,12 +2,15 @@
 // ログインしたら、端末内の結果を自分の履歴へ取り込む（偏差値の母集団には入れない）。
 import { api } from "./api";
 import { store } from "./hooks";
+import { mergeBest, type BestMap } from "./progress";
 import type { AttemptReview } from "../../shared/types";
 
 const CLIENT_KEY = "moshi.clientId";
 const RESULTS_KEY = "moshi.guest.results.v1";
 const COUNT_KEY = "moshi.attemptCount";
 const MAX_RESULTS = 10;
+/** 自己ベスト。結果の全文は10件までしか残さないので、ステッカーが消えないように点数だけ別に持つ */
+const BEST_KEY = "moshi.guest.best.v1";
 
 export function clientId(): string {
   let id = store.get<string>(CLIENT_KEY);
@@ -28,10 +31,14 @@ export const localResults = (): LocalResult[] => store.get<LocalResult[]>(RESULT
 
 export function saveLocalResult(review: AttemptReview): string {
   const id = review.attempt.attemptId;
+  store.set(BEST_KEY, mergeBest(guestBest(), [review.attempt]));
   const list = [{ id, review }, ...localResults().filter((r) => r.id !== id)].slice(0, MAX_RESULTS);
   store.set(RESULTS_KEY, list);
   return id;
 }
+
+/** 登録なし受験の記録。この仕組みが入る前の結果も数えるため、残っている結果を足し合わせて返す */
+export const guestBest = (): BestMap => mergeBest(store.get<BestMap>(BEST_KEY) ?? {}, localResults().map((r) => r.review.attempt));
 
 export const getLocalResult = (id: string) => localResults().find((r) => r.id === id);
 

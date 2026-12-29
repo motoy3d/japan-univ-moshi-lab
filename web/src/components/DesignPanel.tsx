@@ -1,11 +1,11 @@
 // デザイン確認用の切り替えパネル（designPreviewEnabled のときだけ表示）
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { DEFAULT, DESIGN_OPTIONS, currentDesign, saveDesign, type Design } from "../design";
+import { DEFAULT, DESIGN_OPTIONS, loadDesign, saveDesign, type Design } from "../design";
 
 export function DesignPanel() {
   const [open, setOpen] = useState(false);
-  const [d, setD] = useState<Design>(currentDesign);
+  const [d, setD] = useState<Design>(() => loadDesign(true));
   const set = <K extends keyof Design>(k: K, v: Design[K]) => {
     const next = { ...d, [k]: v };
     setD(next);

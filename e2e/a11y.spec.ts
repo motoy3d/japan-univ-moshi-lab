@@ -29,7 +29,7 @@ test("アクセシビリティ: ダークモードのホームと受験画面", 
 });
 
 test("アクセシビリティ: デザイン確認用の各配色（明るいモード）", async ({ page }) => {
-  const palettes = ["navy", "soft", "sakura", "mint", "lavender", "sky"];
+  const palettes = ["pop", "navy", "soft", "sakura", "mint", "lavender", "sky"];
   for (const palette of palettes) {
     for (const variant of [{ hero: "bold", header: "dark" }, { hero: "light", header: "light" }]) {
       await page.goto("/?design=1");

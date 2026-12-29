@@ -152,6 +152,12 @@ npm -w infra run synth # CDK の合成確認（infra/package.json 参照）
 - 運営者に渡した PDF: 模試1回ごとに1ファイル、大問演習6セットで1ファイル（本番サイズ版と文字大きめ版の2種類）。
 
 ## 8. デザイン（決定済み）
+**2026-12-29 に「ステッカーラリー」へ変更**（配色 `pop`、`web/src/styles-sticker.css`）。大問演習を1つ解くとステッカーが1枚、模試は点数入りの記念ステッカーになる。
+- 受験中・印刷の画面は空色のまま（`design.ts` の `applySurface`）。
+- 演習を足したら `web/src/components/Sticker.tsx` の `MOTIFS` に絵柄を1つ足す（無いあいだは種類ごとの絵柄で代用）。
+- 登録なしの人の自己ベストは `moshi.guest.best.v1` に点数だけ保存する（結果の全文は10件まで）。
+
+以下はそれまでの決定。
 運営者が選んだ組み合わせを既定にした（`web/src/design.ts` の `DEFAULT` と `web/index.html` の属性）:
 配色=空色（sky）、形=標準、トップ=濃い色、ヘッダー=白、書体=ゴシック、ロゴ=マークシート（bubbles）。
 他の配色（navy, soft, mint, sakura, lavender）やロゴ6案は、比較用に残してある（`?design=1`）。

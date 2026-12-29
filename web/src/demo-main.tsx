@@ -11,6 +11,7 @@ import { BrowserRepo } from "./demo/browser-repo";
 import { EXAMS } from "../../content/index";
 import { allQuestions } from "../../shared/scoring";
 import "./styles.css";
+import "./styles-sticker.css";
 
 const repo = new BrowserRepo();
 const SEED_USERS = 40;

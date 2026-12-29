@@ -2,7 +2,8 @@
 import { Link } from "react-router-dom";
 import { api } from "../api";
 import { currentUser } from "../auth";
-import { localResults } from "../guest";
+import { guestBest } from "../guest";
+import { mergeBest } from "../progress";
 import { useAsync } from "../hooks";
 import type { ExamListItem } from "../../../shared/types";
 
@@ -15,7 +16,8 @@ const listLink = (e: Pick<ExamMeta, "kind" | "subject">) => `/?subject=${encodeU
 export function shortName(e: ExamMeta) {
   if (e.kind !== "practice") return e.edition;
   const t = e.title.replace(/^大問演習\d+\s*/, "");
-  return e.practiceType && t.startsWith(e.practiceType) ? t.slice(e.practiceType.length).trim() || t : t;
+  const rest = e.practiceType && t.startsWith(e.practiceType) ? t.slice(e.practiceType.length).trim() : t;
+  return !rest || /^その\d+$/.test(rest) ? t : rest; // 「短文の内容推測 その2」は、種類の名前を残す
 }
 
 /** 道筋: ホーム › 大問演習（英語） › 返品無料の代償 [› 結果] */
@@ -44,10 +46,10 @@ export function ExamCrumbs({ exam, tail }: { exam: ExamMeta; tail?: string }) {
  */
 export function NextExams({ exam }: { exam: ExamMeta }) {
   const exams = useAsync(() => api.exams(), []);
-  const mine = useAsync(() => (currentUser() ? api.attempts() : Promise.resolve(localResults().map((r) => r.review.attempt))), []);
+  const mine = useAsync(() => (currentUser() ? api.attempts() : Promise.resolve(null)), []);
   if (!exams.data) return null;
-  const done = new Map<string, number>();
-  for (const a of mine.data ?? []) done.set(a.examId, Math.max(done.get(a.examId) ?? 0, a.score));
+  const best = mine.data ? mergeBest({}, mine.data) : currentUser() ? {} : guestBest();
+  const done = new Map(Object.entries(best).map(([id, b]) => [id, b.score]));
   const same = exams.data.filter((e) => e.subject === exam.subject && e.id !== exam.id);
   const sameKind = same.filter((e) => (e.kind === "practice") === (exam.kind === "practice")).sort((a, b) => Number(done.has(a.id)) - Number(done.has(b.id)));
   const other = same.filter((e) => (e.kind === "practice") !== (exam.kind === "practice")).sort((a, b) => Number(done.has(a.id)) - Number(done.has(b.id)))[0];
