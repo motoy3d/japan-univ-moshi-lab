@@ -269,7 +269,7 @@
               ],
               "points": 3,
               "answer": 2,
-              "explanation": "厳しい寒気の中で魚は『ほとんど瞬時に』凍り、数か月後でも新鮮な味がした。後の段落の「速く凍らせると結晶が小さい」という発見の伏線でもある。gradually（徐々に）は逆、reluctantly（しぶしぶ）は意味が通らず、partially（部分的に）では新鮮さが保たれた理由にならない。"
+              "explanation": "厳しい寒気の中で魚は『ほとんど瞬時に』凍り、数か月後でも新鮮な味がした。第2段落の「速く凍らせると結晶が小さい」という発見の伏線でもある。gradually（徐々に）は逆、reluctantly（しぶしぶ）は意味が通らず、partially（部分的に）では新鮮さが保たれた理由にならない。"
             },
             {
               "id": "m12",
@@ -1219,7 +1219,8 @@
               "category": "noun-form",
               "points": 3,
               "answer": [
-                "admission"
+                "admission",
+                "admissions"
               ],
               "explanation": "make an admission of ~「〜を認める」。admit → admission「（罪などを）認めること」。規則違反を見つかっても、非を認めることはめったにない。"
             },

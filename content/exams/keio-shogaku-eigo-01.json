@@ -333,7 +333,7 @@
               ],
               "points": 5,
               "answer": 2,
-              "explanation": "前の文脈は箱の寸法の統一をめぐる交渉と、20フィートの箱が業界の単位になったこと。『技術的な細部に見えたもの』＝箱の正確な寸法という些細に思える問題＝2。4 は次の段落の内容。"
+              "explanation": "前の文脈は箱の寸法の統一をめぐる交渉と、20フィートの箱が業界の単位になったこと。『技術的な細部に見えたもの』＝箱の正確な寸法という些細に思える問題＝2。4 は第5段落の内容。"
             },
             {
               "id": "m16",
@@ -559,7 +559,7 @@
               "kind": "mark",
               "no": 27,
               "category": "detail",
-              "prompt": "According to the fourth paragraph, why did nudges appear to have smaller effects when governments tested them?",
+              "prompt": "According to the fifth paragraph, why did nudges appear to have smaller effects when governments tested them?",
               "choices": [
                 "Governments tended to choose nudges that were quite different from those studied by researchers.",
                 "By the time governments used them, workers had learned to recognize and ignore nudges.",
@@ -584,7 +584,7 @@
               ],
               "points": 5,
               "answer": 2,
-              "explanation": "第5段落: 同じ手法が、不要なサブスクを払い続けさせることなどに使われうると批判者は懸念している＝2。3 は前半は正しいが、第4段落「多くは雇用主が決めた低い拠出率のまま」に反する。4 は第6段落「選択肢を中立に示す方法はない」と逆。"
+              "explanation": "第6段落: 同じ手法が、不要なサブスクを払い続けさせることなどに使われうると批判者は懸念している＝2。3 は前半は正しいが、第5段落「多くは雇用主が決めた低い拠出率のまま」に反する。4 は第7段落「選択肢を中立に示す方法はない」と逆。"
             },
             {
               "id": "m29",

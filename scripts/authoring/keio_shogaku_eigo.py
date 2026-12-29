@@ -146,13 +146,83 @@ def noun_section(paragraphs, words, forms, questions, example="例： decide →
 
 
 # ---------- 仕上げ ----------
-_CHOICE_NO = re.compile(r"(?<![第\d.０-９])([1-4])(?=\s*(?:は|が|・|。|も|で|の|に|、|）|\)|$|と))")
+# 解説・設問文に出てくる番号は、原稿に直接書かない。原稿には次の印を書き、番号はここで計算して埋める。
+#   {c2}        選択肢の番号（原稿での並びの2番目）→ 正解の位置を入れ替えたあとの番号
+#   {p:英文}    その英文がある段落 → 「第5段落」
+#   {nth:英文}  同じく、英語の設問文で使う序数 → "fifth"
+# 番号を直接書いた解説（「3 が一致」「第5段落」「次の段落」）と、本文にない・複数の段落にある英文は、ここで止める。
+# 段落を足す・選択肢を並べ替えると番号がずれるのに、直し漏れが公開まで残ったことがあるため（2026-12）
+ORDINALS = ["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth"]
+_TOKEN = re.compile(r"\{(c|p:|nth:)([^{}]+)\}")
+_RAW_CHOICE = re.compile(r"(?<![0-9０-９第.\-(（A-Za-z$約])[1-4](?=\s*(?:は|が|・|。|も|で|の|に|を|、|）|\)|$|と))")
+_RAW_PARA = re.compile(r"第[0-9０-９一二三四五六七八九十・]+段落|(?:前|次|後|直前|直後|最初|最終|冒頭|末尾)の?段落")
+_RAW_ORDINAL = re.compile(r"\b(?:%s|last|final|next|previous|\d+(?:st|nd|rd|th))\s+paragraph" % "|".join(ORDINALS), re.I)
 
 
-def _swap_numbers(text, a, b):
-    if a == b:
-        return text
-    return _CHOICE_NO.sub(lambda m: str(b) if m.group(1) == str(a) else str(a) if m.group(1) == str(b) else m.group(1), text)
+def plain(text):
+    """本文の印（空所・下線部）を外した英文"""
+    return re.sub(r"\{\{[bw]:\w+\}\}", "___", re.sub(r"\{\{u:\w+\|(.*?)\}\}", r"\1", text))
+
+
+def _paragraph_of(quote, paragraphs, where):
+    hits = [i for i, p in enumerate(paragraphs) if quote in plain(p)]
+    if len(hits) != 1:
+        raise SystemExit(f"{where}: 根拠の英文「{quote}」が、本文の{'どの段落にもない' if not hits else f'{len(hits)}つの段落にある'}")
+    return hits[0]
+
+
+def fill_numbers(text, paragraphs, order, where, prompt=False):
+    """印を番号に置き換える。order[i] は、原稿の選択肢 i+1 の、並べ替え後の番号"""
+    raw = _TOKEN.sub("＃", text)
+    bad = [m.group(0) for m in _RAW_PARA.finditer(raw)] + [m.group(0) for m in _RAW_ORDINAL.finditer(raw)]
+    if order and not prompt:
+        bad += [m.group(0) for m in _RAW_CHOICE.finditer(raw)]
+    if bad:
+        raise SystemExit(f"{where}: 番号が直接書かれている（{'、'.join(bad)}）。{{c2}} {{p:英文}} {{nth:英文}} で書く: {text}")
+
+    def sub(m):
+        kind, v = m.groups()
+        if kind == "c":
+            if not order or not v.isdigit() or not 1 <= int(v) <= len(order):
+                raise SystemExit(f"{where}: 選択肢の印 {m.group(0)} が不正")
+            return str(order[int(v) - 1])
+        n = _paragraph_of(v, paragraphs, where)
+        return f"第{n + 1}段落" if kind == "p:" else ORDINALS[n]
+
+    return _TOKEN.sub(sub, text)
+
+
+def _number_and_balance(sections, exam_id, seed):
+    """番号を振り、正解の位置を 1〜4 に均等に散らし（作問時は正解を2番目に置きがちなため）、解説の印を番号にする"""
+    n_mark = n_write = 0
+    for sec in sections:
+        for g in sec["groups"]:
+            for q in g["questions"]:
+                if q["kind"] == "mark":
+                    n_mark += 1
+                    q["id"], q["no"] = f"m{n_mark}", n_mark
+                else:
+                    n_write += 1
+                    q["id"], q["no"] = f"w{n_write}", n_write
+    marks = [q for sec in sections for g in sec["groups"] for q in g["questions"] if q["kind"] == "mark"]
+    targets = ([1, 2, 3, 4] * (len(marks) // 4 + 1))[: len(marks)]
+    random.Random(seed).shuffle(targets)
+    order = {}
+    for q, t in zip(marks, targets):
+        a, ch = q["answer"], q["choices"]
+        o = list(range(1, len(ch) + 1))
+        ch[a - 1], ch[t - 1] = ch[t - 1], ch[a - 1]
+        o[a - 1], o[t - 1] = t, a
+        q["answer"], order[q["id"]] = t, o
+    for sec in sections:
+        for g in sec["groups"]:
+            paras = (g.get("passage") or sec.get("passage") or {}).get("paragraphs", [])
+            for q in g["questions"]:
+                where = f"{exam_id} 大問{sec['label']} {q['id']}"
+                q["explanation"] = fill_numbers(q["explanation"], paras, order.get(q["id"]), where)
+                if q.get("prompt"):
+                    q["prompt"] = fill_numbers(q["prompt"], paras, order.get(q["id"]), where, prompt=True)
+    return n_mark, n_write
 
 
 COVER_NOTES = [
@@ -202,29 +272,7 @@ def attach_translation(sections, exam_id):
 
 def finalize(sections, exam_id, edition, seed):
     """番号を振り、正解の位置を均等化して content/exams/<exam_id>.json に書き出す"""
-    n_mark = n_write = 0
-    for sec in sections:
-        for g in sec["groups"]:
-            for q in g["questions"]:
-                if q["kind"] == "mark":
-                    n_mark += 1
-                    q["id"], q["no"] = f"m{n_mark}", n_mark
-                else:
-                    n_write += 1
-                    q["id"], q["no"] = f"w{n_write}", n_write
-
-    # 正解の位置を 1〜4 に均等に散らす（作問時は正解を2番目に置きがちなため）。
-    # 正解の選択肢と、目標の位置にある選択肢を入れ替え、解説中の選択肢番号も入れ替える。
-    marks = [q for sec in sections for g in sec["groups"] for q in g["questions"] if q["kind"] == "mark"]
-    targets = ([1, 2, 3, 4] * (len(marks) // 4 + 1))[: len(marks)]
-    random.Random(seed).shuffle(targets)
-    for q, t in zip(marks, targets):
-        a = q["answer"]
-        if a != t:
-            ch = q["choices"]
-            ch[a - 1], ch[t - 1] = ch[t - 1], ch[a - 1]
-            q["answer"] = t
-            q["explanation"] = _swap_numbers(q["explanation"], a, t)
+    n_mark, n_write = _number_and_balance(sections, exam_id, seed)
 
     attach_translation(sections, exam_id)
     exam = {
@@ -261,26 +309,7 @@ PRACTICE_DISCLAIMER = "本演習は、過去の出題形式を参考に独自に
 def finalize_practice(sections, practice_id, title, practice_type, minutes, seed):
     """大問演習を content/practice/<practice_id>.json に書き出す。
     番号は 1 から振り直す（本文の {{b:N}} などは演習内の番号で書く）。正解の位置は模試と同じく均等化する"""
-    n_mark = n_write = 0
-    for sec in sections:
-        for g in sec["groups"]:
-            for q in g["questions"]:
-                if q["kind"] == "mark":
-                    n_mark += 1
-                    q["id"], q["no"] = f"m{n_mark}", n_mark
-                else:
-                    n_write += 1
-                    q["id"], q["no"] = f"w{n_write}", n_write
-    marks = [q for sec in sections for g in sec["groups"] for q in g["questions"] if q["kind"] == "mark"]
-    targets = ([1, 2, 3, 4] * (len(marks) // 4 + 1))[: len(marks)]
-    random.Random(seed).shuffle(targets)
-    for q, t in zip(marks, targets):
-        a = q["answer"]
-        if a != t:
-            ch = q["choices"]
-            ch[a - 1], ch[t - 1] = ch[t - 1], ch[a - 1]
-            q["answer"] = t
-            q["explanation"] = _swap_numbers(q["explanation"], a, t)
+    n_mark, n_write = _number_and_balance(sections, practice_id, seed)
     total = sum(q["points"] for s in sections for g in s["groups"] for q in g["questions"])
     attach_translation(sections, practice_id)
     exam = {

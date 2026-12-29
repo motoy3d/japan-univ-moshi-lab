@@ -67,6 +67,7 @@ CloudFront の URL（`*.cloudfront.net`）と接頭辞のログイン用ドメ�
 
 ```bash
 npm run build
+npm run pdf   # 印刷用の PDF（初回は npx playwright install chromium が必要）
 cd infra && npx cdk deploy --profile motoikataoka \
   -c domainPrefix=moshi-lab -c alertEmail=<通知先メール> \
   -c domainName=moshi-lab.com -c certificateArn=<us-east-1 の証明書の ARN>

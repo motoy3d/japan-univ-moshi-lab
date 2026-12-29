@@ -29,9 +29,12 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      - run: npm run content && git diff --exit-code -- content # 模試の JSON が原稿と同じか
       - run: npm run typecheck
       - run: npm test
       - run: npm run build # validate + web build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run pdf # 印刷用の PDF（iPhone のホーム画面のアプリで共有する）
       - uses: aws-actions/configure-aws-credentials@v5
         with:
           role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}

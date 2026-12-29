@@ -127,7 +127,7 @@ npm 12 以降は、依存パッケージのインストールスクリプトを�
 ```bash
 npm install
 cd infra && npx cdk bootstrap        # 初回のみ（アカウント・リージョンごと）
-cd .. && npm run build
+cd .. && npm run build && npm run pdf   # pdf は印刷用（初回は npx playwright install chromium）
 cd infra && npx cdk deploy -c domainPrefix=moshi-lab-<任意の英数字> -c alertEmail=<通知を受け取るメールアドレス>
 ```
 

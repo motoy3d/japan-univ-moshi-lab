@@ -1,4 +1,4 @@
-import { PrintButton } from "../components/PrintButton";
+import { isHomeScreenApp, PrintButton } from "../components/PrintButton";
 import { useSerifFont } from "../fonts";
 import { useState } from "react";
 import { useParams, useSearchParams, Link } from "react-router-dom";
@@ -120,7 +120,12 @@ function AnswerKeySheet({ exam, attempt: a, back }: { exam: ExamWithKey; attempt
         ) : (
           <b>解答・解説{a ? "" : "（自己採点用）"}</b>
         )}
-        <PrintButton />
+        <PrintButton key={translation ? "ja" : "key"} pdf={`${exam.id}${translation ? "-ja" : "-key"}`} />
+        {isHomeScreenApp() && (
+          <span className="small muted" style={{ width: "100%" }}>
+            共有の画面で「プリント」か「“ファイル”に保存」を選びます。{a && !translation && "この PDF には、あなたの解答と○×は入りません。"}
+          </span>
+        )}
       </div>
       <div className="print-stage">
         {translation ? <TranslationSheet exam={exam} title={title} /> : (

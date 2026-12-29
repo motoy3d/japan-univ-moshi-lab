@@ -1,6 +1,7 @@
+import * as fs from "node:fs";
 import * as path from "node:path";
 import { fileURLToPath } from "node:url";
-import { CfnOutput, Duration, RemovalPolicy, SecretValue, Stack, type StackProps } from "aws-cdk-lib";
+import { CfnOutput, Duration, RemovalPolicy, SecretValue, Size, Stack, type StackProps } from "aws-cdk-lib";
 import type { Construct } from "constructs";
 import * as cognito from "aws-cdk-lib/aws-cognito";
 import * as dynamodb from "aws-cdk-lib/aws-dynamodb";
@@ -401,7 +402,7 @@ export class MoshiLabStack extends Stack {
     const deploySite = new s3deploy.BucketDeployment(this, "DeploySite", {
       destinationBucket: siteBucket,
       sources: [
-        s3deploy.Source.asset(path.join(root, "web/dist"), { exclude: ["assets/**"] }),
+        s3deploy.Source.asset(path.join(root, "web/dist"), { exclude: ["assets/**", "pdf/**"] }),
         s3deploy.Source.jsonData("config.json", {
           authMode: "cognito",
           cognitoDomain: domain.baseUrl(),
@@ -418,6 +419,22 @@ export class MoshiLabStack extends Stack {
       distributionPaths: ["/*"],
       memoryLimit: 512,
     });
+    // 印刷用の PDF（npm run pdf）。問題を直したのに古い PDF が残ることがないよう、無いままのデプロイは止める
+    const pdfDir = path.join(root, "web/dist/pdf");
+    if (fs.existsSync(pdfDir)) {
+      const deployPdf = new s3deploy.BucketDeployment(this, "DeployPdf", {
+        destinationBucket: siteBucket,
+        sources: [s3deploy.Source.asset(pdfDir)],
+        destinationKeyPrefix: "pdf/",
+        cacheControl: [s3deploy.CacheControl.noCache()],
+        prune: true, // pdf/ の下だけが対象
+        memoryLimit: 1024,
+        ephemeralStorageSize: Size.gibibytes(1), // 合計 170MB ほどを展開する
+      });
+      deploySite.node.addDependency(deployPdf); // CloudFront のキャッシュの消去は deploySite が最後に行う
+    } else if (this.node.tryGetContext("withoutPdf") !== "true") {
+      throw new Error("web/dist/pdf がありません。npm run build のあとに npm run pdf を実行してください");
+    }
     deploySite.node.addDependency(deployAssets); // 新しい index.html より先に、それが読む assets/ を置く
 
     new CfnOutput(this, "SiteUrl", { value: siteUrl });

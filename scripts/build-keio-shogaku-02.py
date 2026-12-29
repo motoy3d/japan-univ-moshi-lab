@@ -33,40 +33,40 @@ q1 = [
         "the coalition had to tell merchants outside the community which agents could be trusted",
         "news of an agent's dishonesty had to spread before he could find new employers",
         "merchants had to report a dishonest agent to a judge before he left the region",
-    ], 3, "仕組みが機能するには、不正の情報が『ごまかした者が動くよりも速く』仲間に広まる必要がある。つまり、不正の知らせが次の雇い主に届くのが先でなければならない。1 は移動の速さの比較を取り違えている。2 は情報が共同体の『外』に伝わる話になっていて本文と違う。4 は「判事も警察もいらない」と矛盾。",
+    ], 3, "仕組みが機能するには、不正の情報が『ごまかした者が動くよりも速く』仲間に広まる必要がある。つまり、不正の知らせが次の雇い主に届くのが先でなければならない。{c1} は移動の速さの比較を取り違えている。{c2} は情報が共同体の『外』に伝わる話になっていて本文と違う。{c4} は「判事も警察もいらない」と矛盾。",
         "Which one of the following best explains what is meant by underlined (5)? The mechanism depended on the condition that ___."),
     uline(6, [
         "The account remains popular in textbooks even though critics have proved it false.",
         "The coalition explanation is widely taught partly because it is simple and persuasive.",
         "The account is admired mainly because it is based on records of courts and contracts.",
         "Historians agree that the coalition model is the final word on the subject.",
-    ], 2, "elegance（簡潔で美しいこと）のために教科書の定番（fixture）になった、という意味。2 が一致。直後に yet it has not gone unchallenged とあるので 4 は誤り。1 は「批判されている」を「誤りと証明された」に言い過ぎ。3 は、裁判や契約への言及はむしろ批判側の根拠。",
+    ], 2, "elegance（簡潔で美しいこと）のために教科書の定番（fixture）になった、という意味。{c2} が一致。直後に yet it has not gone unchallenged とあるので {c4} は誤り。{c1} は「批判されている」を「誤りと証明された」に言い過ぎ。{c3} は、裁判や契約への言及はむしろ批判側の根拠。",
         "What does the author mean by underlined (6)?"),
     uline(7, [
         "the question matters mainly to specialists in the history of the Mediterranean",
         "the issues raised by medieval trade remain relevant to commerce today",
         "online marketplaces have overcome the weaknesses of earlier reputation systems",
         "modern courts have solved the problems faced by medieval merchants",
-    ], 2, "antiquarian「骨董的・好古趣味の」。単なる昔話ではない、と述べたあとで、裁判所が頼りにならない現代の商取引やオンライン市場の評価制度に話を広げている。2 が一致。1 は antiquarian の否定を取り違えている。3 は「先行者の弱点を再現している」と矛盾、4 は「裁判所が遅く高く信頼できない地域が多い」と矛盾。",
+    ], 2, "antiquarian「骨董的・好古趣味の」。単なる昔話ではない、と述べたあとで、裁判所が頼りにならない現代の商取引やオンライン市場の評価制度に話を広げている。{c2} が一致。{c1} は antiquarian の否定を取り違えている。{c3} は「先行者の弱点を再現している」と矛盾、{c4} は「裁判所が遅く高く信頼できない地域が多い」と矛盾。",
         "Underlined (7) suggests that ___."),
     detail("According to the passage, which one of the following was a criticism of the coalition model?", [
         "The coalition was too large for information about agents to circulate quickly.",
         "Kinship turned out to matter more than reputation in medieval trade.",
         "Agents who cheated could still be hired by other members of the coalition.",
         "Agents appear to have been able to move fairly freely between networks.",
-    ], 4, "第3段落の二つ目の批判「排除された者に行き場がなければ機能しないが、代理人はネットワーク間をかなり自由に移っていた」と一致する 4。1・2 は批判として述べられていない。3 は、同盟の内部では再雇用されないという理論の前提と逆で、批判は『同盟の外』に行き場があったという点。"),
+    ], 4, "{p:agents moved fairly freely between networks}の二つ目の批判「排除された者に行き場がなければ機能しないが、代理人はネットワーク間をかなり自由に移っていた」と一致する {c4}。{c1}・{c2} は批判として述べられていない。{c3} は、同盟の内部では再雇用されないという理論の前提と逆で、批判は『同盟の外』に行き場があったという点。"),
     detail("Which one of the following is NOT mentioned in the passage as a weakness of online rating systems?", [
         "Reviews can be bought.",
         "Sellers who have been excluded can return under a different name.",
         "Ratings tend to favor sellers who have been in business the longest.",
         "Decisions to exclude sellers can seldom be challenged.",
-    ], 3, "第6段落で挙げられている弱点は、レビューの買収・評価の水増し・名前を変えての再登場・排除の決定に異議を申し立てにくいこと。営業年数の長い売り手が有利になるという点は述べられていないので 3。"),
+    ], 3, "{p:Reviews can be purchased}で挙げられている弱点は、レビューの買収・評価の水増し・名前を変えての再登場・排除の決定に異議を申し立てにくいこと。営業年数の長い売り手が有利になるという点は述べられていないので {c3}。"),
     title([
         "How Online Platforms Replaced Medieval Courts",
         "Reputation, Law, and the Foundations of Trust in Long-Distance Trade",
         "The Coalition Model: How Reputation Made Law Unnecessary",
         "Collective Punishment and the Medieval Merchant Guilds",
-    ], 2, "遠隔地交易での信用の問題、評判の仕組み（同盟）への批判、評判と法の補完関係、現代への示唆を経て「信用は単一の基盤に依らない」と結ぶ。2 が全体を表す。1 はオンライン市場の話に偏り、裁判所に取って代わったとも言っていない。3 は筆者が疑問視する『評判が法の代わりになった』という見方。4 は第5段落の一例だけ。"),
+    ], 2, "遠隔地交易での信用の問題、評判の仕組み（同盟）への批判、評判と法の補完関係、現代への示唆を経て「信用は単一の基盤に依らない」と結ぶ。{c2} が全体を表す。{c1} はオンライン市場の話に偏り、裁判所に取って代わったとも言っていない。{c3} は筆者が疑問視する『評判が法の代わりになった』という見方。{c4} は{p:Among the merchant guilds of medieval Europe}の一例だけ。"),
 ]
 sections.append(long_section("I", 1, 10, p1, ["abscond 持ち逃げする", "embargo 取引停止、禁輸", "antiquarian 好古趣味の、骨董的な"], q1))
 
@@ -93,40 +93,40 @@ q2 = [
         "circles would be easier for a machine to read than straight lines",
         "a pattern drawn in sand could be read by a machine from any direction",
         "information could be represented by lines of different widths",
-    ], 4, "モールス信号の点と線を『細い線と太い線』に引き延ばせば、情報を線の太さの違いで表せる、という着想。4 が一致。1 は砂に引いた線の本数を取り違えている。2・3 の円形・読む方向は後で出てくる設計の話で、下線部の内容ではない。",
+    ], 4, "モールス信号の点と線を『細い線と太い線』に引き延ばせば、情報を線の太さの違いで表せる、という着想。{c4} が一致。{c1} は砂に引いた線の本数を取り違えている。{c2}・{c3} の円形・読む方向は後で出てくる設計の話で、下線部の内容ではない。",
         "The idea described in underlined (14) was that ___."),
     uline(15, [
         "Lasers were still too expensive for most stores to buy.",
         "Retailers were unwilling to pay for printing codes on packaging.",
         "Businesses also had to agree on a single, shared code.",
         "Scanners could not yet read rectangular codes reliably.",
-    ], 3, "直後に「コードはみんなが同じものを使うと合意して初めて役に立つ」とあり、業界委員会で単一の規格を選ぶ話が続く。技術に加えて『共通規格への合意』が必要だったので 3。1 は前段落で安価になったと述べている。2 は印刷費を負担するのはメーカーで、立場が逆。4 は本文にない。",
+    ], 3, "直後に「コードはみんなが同じものを使うと合意して初めて役に立つ」とあり、業界委員会で単一の規格を選ぶ話が続く。技術に加えて『共通規格への合意』が必要だったので {c3}。{c1} は{p:the arrival of cheap lasers}で安価になったと述べている。{c2} は印刷費を負担するのはメーカーで、立場が逆。{c4} は本文にない。",
         "What does the author mean by underlined (15)?"),
     uline(16, [
         "barcodes changed who held information and power in the retail industry",
         "barcodes allowed manufacturers to learn more about customers than stores did",
         "manufacturers gained more control over what stores would sell",
         "the main benefit of barcodes was the speed of the checkout",
-    ], 1, "段落全体で、レジのデータにより小売店が商品の動きを把握し、力がメーカーから大手小売店に移ったと述べている。『レジの列を短くした以上のこと』とは 1。2・3 は力と情報の移動の向きが逆、4 は下線部が否定している内容。",
+    ], 1, "段落全体で、レジのデータにより小売店が商品の動きを把握し、力がメーカーから大手小売店に移ったと述べている。『レジの列を短くした以上のこと』とは {c1}。{c2}・{c3} は力と情報の移動の向きが逆、{c4} は下線部が否定している内容。",
         "Which one of the following best explains underlined (16)?"),
     detail("Why was the first design made of circles?", [
         "Because circles were less likely to smear during printing.",
         "Because the code could then be read from any direction.",
         "Because IBM had already patented the rectangular design.",
         "Because circles could be printed more cheaply than straight lines.",
-    ], 2, "第2段落末 so that the code could be read from any direction。1 は逆で、円形はにじみやすいことが後に長方形が選ばれた理由。3・4 は本文にない。"),
+    ], 2, "{p:so that the code could be read from any direction}末 so that the code could be read from any direction。{c1} は逆で、円形はにじみやすいことが後に長方形が選ばれた理由。{c3}・{c4} は本文にない。"),
     detail("Which one of the following is NOT given as a reason why the new system was adopted slowly at first?", [
         "Scanners cost a great deal of money.",
         "Only a small number of products carried codes.",
         "Some people worried that prices would no longer be marked on items.",
         "Stores feared that scanners would slow down the checkout at busy times.",
-    ], 4, "第5段落の理由は、スキャナーが高価・コード付き商品が少ない・個々の商品に価格が表示されなくなるという消費者団体の抗議の三つ。混雑時にレジが遅くなるという懸念は述べられていないので 4。"),
+    ], 4, "{p:Scanners were expensive, few products carried codes}の理由は、スキャナーが高価・コード付き商品が少ない・個々の商品に価格が表示されなくなるという消費者団体の抗議の三つ。混雑時にレジが遅くなるという懸念は述べられていないので {c4}。"),
     detail("Which one of the following is true according to the passage?", [
         "Silver earned a large sum when the patent was sold in 1952.",
         "The first item scanned was chosen because it was the most popular product in the store.",
         "In the early days, retailers stood to gain more directly from the system than manufacturers did.",
         "Woodland developed the rectangular design on his own after leaving IBM.",
-    ], 3, "第4段落「印刷の費用はメーカーが負担し、節約の恩恵は主に小売店に」と一致する 3。1 は最終段落・第3段落と矛盾。2 は「最も小さな商品でも」という象徴的な理由と矛盾。4 は IBM の社員としてプロジェクトに関わったという記述と矛盾。"),
+    ], 3, "{p:the savings would go mainly to retailers}「印刷の費用はメーカーが負担し、節約の恩恵は主に小売店に」と一致する {c3}。{c1} は{p:had seen almost none of the fortune}・{p:The patent was sold for a modest sum}と矛盾。{c2} は「最も小さな商品でも」という象徴的な理由と矛盾。{c4} は IBM の社員としてプロジェクトに関わったという記述と矛盾。"),
 ]
 sections.append(long_section("II", 11, 19, p2, ["absent-mindedly ぼんやりと", "smear （インクが）にじむ", "wristband リストバンド"], q2))
 
@@ -153,46 +153,46 @@ q3 = [
         "Consumers have chosen convenience over durability of their own accord.",
         "Safety rules have made repair work too costly for small shops.",
         "The difficulty of repair is often the result of deliberate decisions by manufacturers.",
-    ], 4, "『割に合わなくなった』のではなく『割に合わなくされた』。接着剤・密閉電池・部品や診断ソフトの囲い込みはメーカーの選択だという段落の主張なので 4。1 は筆者が「それだけではない」と言っている説明。2 は消費者の選択の話にすり替えている。3 は本文にない（安全はメーカーの言い分として出てくるだけ）。",
+    ], 4, "『割に合わなくなった』のではなく『割に合わなくされた』。接着剤・密閉電池・部品や診断ソフトの囲い込みはメーカーの選択だという段落の主張なので {c4}。{c1} は筆者が「それだけではない」と言っている説明。{c2} は消費者の選択の話にすり替えている。{c3} は本文にない（安全はメーカーの言い分として出てくるだけ）。",
         "What does the author mean by underlined (23)?"),
     uline(24, [
         "the price of a repair usually includes hidden charges",
         "the prices we compare ignore the environmental and social costs of throwing products away",
         "recycling has made new products cheaper than repairs",
         "repairs cost more than replacements only in poorer countries",
-    ], 2, "these costs は段落で述べた電子ごみ・危険な環境での金属回収・製造時のエネルギーと原材料。修理代と買い替え代の比較にはそれらが含まれていない、ということなので 2。1 は修理代の内訳の話にすり替えている。3 は「適切にリサイクルされるのはごく一部」と矛盾。4 は本文にない。",
+    ], 2, "these costs は段落で述べた電子ごみ・危険な環境での金属回収・製造時のエネルギーと原材料。修理代と買い替え代の比較にはそれらが含まれていない、ということなので {c2}。{c1} は修理代の内訳の話にすり替えている。{c3} は「適切にリサイクルされるのはごく一部」と矛盾。{c4} は本文にない。",
         "Underlined (24) suggests that ___."),
     uline(25, [
         "people who use products without being able to maintain them",
         "people who buy more things than they actually need",
         "people who care more about price than about quality",
         "people who prefer to repair everything themselves",
-    ], 1, "コロンの後で people who use things but cannot look after them と言い換えている。1 が一致。2 は本文にない（下線部の定義は「使えるが手入れできない」）。3 は本文にない。4 は逆。",
+    ], 1, "コロンの後で people who use things but cannot look after them と言い換えている。{c1} が一致。{c2} は本文にない（下線部の定義は「使えるが手入れできない」）。{c3} は本文にない。{c4} は逆。",
         "In underlined (25), the author refers to ___."),
-    detail("How does the author respond to the manufacturers' justifications described in the third paragraph?", [
+    detail("How does the author respond to the manufacturers' justifications described in the {nth:Manufacturers offer plausible-sounding justifications} paragraph?", [
         "The author rejects them as completely false.",
         "The author accepts them without reservation.",
         "The author admits they are partly true but doubts them in light of the companies' other practices.",
         "The author accepts only their point about safety and rejects the rest.",
-    ], 3, "There is some truth in these claims. と一部認めたうえで、正規修理の価格の高さや部品供給の打ち切りを挙げて説得力を疑っている。3 が一致。1・2 はどちらも極端。4 は安全の点だけを認めたとは書かれていない。"),
+    ], 3, "There is some truth in these claims. と一部認めたうえで、正規修理の価格の高さや部品供給の打ち切りを挙げて説得力を疑っている。{c3} が一致。{c1}・{c2} はどちらも極端。{c4} は安全の点だけを認めたとは書かれていない。"),
     detail("According to the passage, what is the main aim of repair cafés?", [
         "To replace professional repairers with volunteers.",
         "To repair goods free of charge for people who cannot afford professionals.",
         "To teach visitors how to become professional repairers.",
         "To change the way people think about the things they own.",
-    ], 4, "The organizers ... say that their aim is not to replace professional repairers but to change attitudes. 4 が一致。1 は明確に否定されている。2 は無料修理サービスとしての説明で、目的が違う。3 は本文にない。"),
+    ], 4, "The organizers ... say that their aim is not to replace professional repairers but to change attitudes. {c4} が一致。{c1} は明確に否定されている。{c2} は無料修理サービスとしての説明で、目的が違う。{c3} は本文にない。"),
     detail("Which one of the following does the author NOT claim?", [
         "Labor costs play no part at all in the decline of repair.",
         "Electronic waste is growing faster than most other kinds of rubbish.",
         "Some laws now require spare parts to be available for a certain period.",
         "A product that lasts longer can save consumers money even if it costs more.",
-    ], 1, "筆者は人件費の説明を though not wrong（間違いではない）と認めているので、1 は筆者の主張ではない。2 は第4段落、3・4 は第7段落の内容。"),
+    ], 1, "筆者は人件費の説明を though not wrong（間違いではない）と認めているので、{c1} は筆者の主張ではない。{c2} は{p:fastest-growing kinds of rubbish}、{c3}・{c4} は{p:available for a set number of years}の内容。"),
     title([
         "The Rising Cost of Labor in the Repair Industry",
         "Made to Be Replaced: Why Repair Deserves Protection",
         "The Hidden Environmental Cost of Electronic Waste",
         "Repair Cafés and the Revival of Neighborhood Skills",
-    ], 2, "製品の短命さはメーカーの選択の結果であり、修理を守る価値がある、というのが全体の主張。2 が一致。1 は筆者が不十分とする説明。3 は第4段落、4 は第6段落の一部だけを取り上げている。"),
+    ], 2, "製品の短命さはメーカーの選択の結果であり、修理を守る価値がある、というのが全体の主張。{c2} が一致。{c1} は筆者が不十分とする説明。{c3} は{p:Electronic waste is now one}、{c4} は{p:so-called repair cafés}の一部だけを取り上げている。"),
 ]
 sections.append(long_section("III", 20, 29, p3, ["landfill ごみ埋め立て地", "hazardous 危険な", "nostalgia 郷愁"], q3))
 
@@ -232,7 +232,7 @@ sections.append(cloze_section([
     cloze(["consent", "complain", "insist", "retire"], 1,
           "consent to ~「〜に同意する」。条件を理解していたら、その取引に同意するかは疑わしい。complain to は「（人）に苦情を言う」で取引が目的語にならず、insist（on が必要）・retire は意味が合わない。"),
     cloze(["virtue", "fashion", "fraud", "triumph"], 3,
-          "None of this means ...「だからといって〜というわけではない」の後で、直後に「常連客は本当に恩恵を受けている」と続く。批判の流れから当然出てくる極端な結論『詐欺だ』を打ち消している。virtue（美徳）・triumph（大成功）では前段落の批判とつながらず、fashion（流行）は打ち消す意味がない。"),
+          "None of this means ...「だからといって〜というわけではない」の後で、直後に「常連客は本当に恩恵を受けている」と続く。批判の流れから当然出てくる極端な結論『詐欺だ』を打ち消している。virtue（美徳）・triumph（大成功）では{p:it is far from clear that they would}の批判とつながらず、fashion（流行）は打ち消す意味がない。"),
 ]))
 
 # ───────────────────────── VI 短文の内容推測 ─────────────────────────
@@ -242,25 +242,25 @@ sections.append(short_section([
       "Participants who were skilled at assembly valued their work less than clumsy participants did.",
       "Finishing a task seems to be necessary for people to place extra value on their own work.",
       "Simple products are generally overvalued by the consumers who buy them."], 3,
-     "作った物を高く評価する効果は、完成前に分解させたり完成できないキットを渡したりすると消えた。そこから『完成させること』が必要だと推測できる 3。1 は「自分で作った人のほうが高い値をつけた」と逆。2・4 は本文から推測できない。"),
+     "作った物を高く評価する効果は、完成前に分解させたり完成できないキットを渡したりすると消えた。そこから『完成させること』が必要だと推測できる {c3}。{c1} は「自分で作った人のほうが高い値をつけた」と逆。{c2}・{c4} は本文から推測できない。"),
     ("Before the late nineteenth century, most towns kept their own local time, set by the position of the sun. Noon in one city might fall several minutes earlier or later than noon in another city a short distance to the east or west. This caused few problems when travel was slow, but the spread of railways made it a serious inconvenience: timetables had to list dozens of different local times, and travelers frequently missed their connections. In 1883, railway companies in the United States and Canada agreed to divide the continent into a small number of standard time zones. Many towns adopted railway time, though some resisted for years, and the system did not become federal law in the United States until 1918.",
      ["Neighboring towns once kept local times that differed by several hours.",
       "Standard time zones were introduced by private companies before they were required by law.",
       "Every town in North America adopted the standard time zones immediately in 1883.",
       "Railway companies opposed the creation of standard time zones."], 2,
-     "1883年に鉄道会社が標準時を取り決め、合衆国の連邦法になったのは1918年。民間企業が法律より先に導入したので 2。1 は「数分」と矛盾、3 は「何年も抵抗した町もあった」と矛盾、4 は逆。"),
+     "1883年に鉄道会社が標準時を取り決め、合衆国の連邦法になったのは1918年。民間企業が法律より先に導入したので {c2}。{c1} は「数分」と矛盾、{c3} は「何年も抵抗した町もあった」と矛盾、{c4} は逆。"),
     ("It has become fashionable to blame smartphones for the decline in reading among young people. The explanation is convenient, but it overlooks how little time many schools now devote to reading whole books. When students encounter literature mainly as short extracts accompanied by comprehension questions, they learn to read for answers rather than for pleasure, and it is hardly surprising that few of them choose to read once the questions stop. Phones compete for attention, certainly, but a habit that was never formed cannot be destroyed. If we want young people to read, we should give them the time and the freedom to finish books they have chosen themselves.",
      ["Smartphones are the main reason why young people have stopped reading.",
       "Comprehension questions are the most effective way to build a reading habit.",
       "Students should be required to read the same books as their classmates.",
       "Schools share responsibility for young people's lack of interest in reading."], 4,
-     "スマホのせいにするのは都合がよいが、学校が本を丸ごと読む時間をほとんど取らず、抜粋と設問で『答えのために読む』ことを教えている点を見落としている、という主張。4 に同意するはず。1 は筆者が退ける説明、2 は逆、3 は「自分で選んだ本」と矛盾。"),
+     "スマホのせいにするのは都合がよいが、学校が本を丸ごと読む時間をほとんど取らず、抜粋と設問で『答えのために読む』ことを教えている点を見落としている、という主張。{c4} に同意するはず。{c1} は筆者が退ける説明、{c2} は逆、{c3} は「自分で選んだ本」と矛盾。"),
     ("Cities that host the Olympic Games routinely promise that the event will bring lasting benefits through tourism, investment, and improved infrastructure. The record suggests otherwise. Studies of recent Games have found that costs almost always exceed the original estimates, often by a wide margin, while the expected rise in tourism is frequently offset by regular visitors who stay away to avoid crowds and high prices. Stadiums built for a few weeks of competition can become expensive to maintain and difficult to use afterward. This does not mean that hosting is never worthwhile, but cities would do better to judge proposals by realistic estimates than by the optimistic forecasts of those who stand to profit from them.",
      ["Cities should judge the costs and benefits of hosting the Games more realistically.",
       "Hosting the Olympic Games always causes a city lasting financial harm.",
       "Tourism is the most reliable source of profit for host cities.",
       "Stadiums should be designed to be used only during the Games."], 1,
-     "費用の超過や観光客の相殺などを挙げたうえで、最後に『利益を得る人々の楽観的な予測ではなく現実的な見積もりで判断すべきだ』と結論している。1 が主張。2 は This does not mean that hosting is never worthwhile と矛盾（言い過ぎ）、3 は逆、4 は本文にない。"),
+     "費用の超過や観光客の相殺などを挙げたうえで、最後に『利益を得る人々の楽観的な予測ではなく現実的な見積もりで判断すべきだ』と結論している。{c1} が主張。{c2} は This does not mean that hosting is never worthwhile と矛盾（言い過ぎ）、{c3} は逆、{c4} は本文にない。"),
 ]))
 
 # ───────────────────────── VII 記述：動詞の語形変化 ─────────────────────────
