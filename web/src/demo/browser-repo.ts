@@ -21,6 +21,8 @@ const empty = (): Data => ({ attempts: {}, firsts: {}, stats: {}, profiles: {} }
 
 export class BrowserRepo implements Repo {
   data: Data = empty();
+  /** まとめて書き込むあいだ、1件ごとの保存を止める */
+  paused = false;
   constructor() {
     try {
       const raw = localStorage.getItem(KEY);
@@ -30,6 +32,7 @@ export class BrowserRepo implements Repo {
     }
   }
   save() {
+    if (this.paused) return;
     try {
       localStorage.setItem(KEY, JSON.stringify(this.data));
     } catch {

@@ -20,6 +20,7 @@ const SEED_USERS = 40;
 async function seed() {
   if (repo.data.seeded === SEED_USERS) return;
   repo.reset();
+  repo.paused = true; // 1件ごとに全体を保存すると、問題が増えるほど起動が遅くなる
   let s = 7;
   const rnd = () => ((s = (s * 16807) % 2147483647) / 2147483647);
   for (const exam of EXAMS) {
@@ -34,7 +35,12 @@ async function seed() {
       await route(repo, "POST", "/api/attempts", `sample-${u}`, JSON.stringify({ examId: exam.id, answers, durationSec: 4500 + Math.floor(rnd() * 900), mode: "web" }));
     }
   }
+  // 偏差値に使うのは集計だけ。架空の答案まで残すと、端末の保存容量を超えて本人の結果が保存できなくなる
+  repo.data.attempts = {};
+  repo.data.firsts = {};
+  repo.data.hits = {};
   repo.data.seeded = SEED_USERS;
+  repo.paused = false;
   repo.save();
 }
 
