@@ -311,6 +311,7 @@ export class MoshiLabStack extends Stack {
     httpApi.addRoutes({ path: "/api/guest/attempts", methods: [apigw.HttpMethod.POST], integration });
     httpApi.addRoutes({ path: "/api/guest/answer-key", methods: [apigw.HttpMethod.POST], integration });
     httpApi.addRoutes({ path: "/api/feedback", methods: [apigw.HttpMethod.POST], integration });
+    httpApi.addRoutes({ path: "/api/contact", methods: [apigw.HttpMethod.POST], integration });
     httpApi.addRoutes({ path: "/api/{proxy+}", methods: [apigw.HttpMethod.GET, apigw.HttpMethod.POST, apigw.HttpMethod.PUT, apigw.HttpMethod.DELETE], integration, authorizer });
 
     // 濫用対策のスロットリング（デフォルトステージ）
@@ -337,6 +338,9 @@ export class MoshiLabStack extends Stack {
     // ---------- 監視・エラー通知 ----------
     const alarmTopic = new sns.Topic(this, "Alarms", { displayName: "模試ラボ アラート" });
     if (props.alertEmail) alarmTopic.addSubscription(new subs.EmailSubscription(props.alertEmail));
+    // お問い合わせの着信も同じ宛先に知らせる（内容は書かず、管理画面で読む）
+    alarmTopic.grantPublish(fn);
+    fn.addEnvironment("CONTACT_TOPIC_ARN", alarmTopic.topicArn);
     const notify = new cwActions.SnsAction(alarmTopic);
     const fiveMin = Duration.minutes(5);
     const alarms: [string, cloudwatch.IMetric, number, string][] = [

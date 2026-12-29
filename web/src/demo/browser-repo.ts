@@ -1,7 +1,7 @@
 // デモ版: API の永続化層をブラウザの localStorage に置き換える（端末内だけに保存）
 import type { AttemptDetail, PhotoJob, Profile } from "../../../shared/types";
 import type { RawStats } from "../../../shared/stats";
-import type { FeedbackRecord, Repo } from "../../../api/src/repo";
+import type { ContactRecord, FeedbackRecord, Repo } from "../../../api/src/repo";
 
 interface Data {
   attempts: Record<string, AttemptDetail[]>;
@@ -10,6 +10,7 @@ interface Data {
   profiles: Record<string, Profile>;
   guests?: { clientId: string; attempt: AttemptDetail }[];
   feedback?: FeedbackRecord[];
+  contacts?: ContactRecord[];
   photoJobs?: Record<string, PhotoJob[]>;
   hits?: Record<string, number>;
   keyViews?: Record<string, string>;
@@ -87,6 +88,13 @@ export class BrowserRepo implements Repo {
   async putFeedback(item: FeedbackRecord) {
     (this.data.feedback ??= []).push(item);
     this.save();
+  }
+  async putContact(item: ContactRecord) {
+    (this.data.contacts ??= []).push(item);
+    this.save();
+  }
+  async listContacts(since: string) {
+    return (this.data.contacts ?? []).filter((c) => c.createdAt >= since);
   }
   async putPhotoJob(userId: string, job: PhotoJob) {
     const list = ((this.data.photoJobs ??= {})[userId] ??= []);

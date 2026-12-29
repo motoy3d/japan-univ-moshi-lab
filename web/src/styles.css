@@ -682,6 +682,7 @@ input[type="date"] { font: inherit; min-height: 44px; padding: 8px 12px; border-
 .legal h2 { font-size: 17px; margin-top: 28px; }
 .legal ol, .legal ul { padding-left: 1.4em; }
 .legal li { margin: 4px 0; }
+.field textarea { width: 100%; font: inherit; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
 .demo-banner { background: var(--accent-soft); color: var(--fg, inherit); font-size: 12px; line-height: 1.5; padding: 6px max(16px, env(safe-area-inset-left, 0px)); text-align: center; }
 
 /* ---- 問題冊子: 大学の公開問題に合わせた書式 ---- */

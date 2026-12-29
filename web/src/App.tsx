@@ -19,6 +19,7 @@ import { ResultPage } from "./pages/ResultPage";
 import { HistoryPage } from "./pages/HistoryPage";
 import { AnswerKeyPrintPage, LocalAnswerKeyPrintPage, SelfGradeKeyPage } from "./pages/AnswerKeyPrintPage";
 import { SettingsPage } from "./pages/SettingsPage";
+import { ContactPage } from "./pages/ContactPage";
 import { PrivacyPage, TermsPage } from "./pages/LegalPages";
 import { AboutPage } from "./pages/AboutPage";
 
@@ -81,6 +82,7 @@ function Shell({ children }: { children: ReactNode }) {
         <Link to="/about">模試ラボについて</Link>
         <Link to="/terms">利用規約</Link>
         <Link to="/privacy">プライバシーポリシー</Link>
+        <Link to="/contact">お問い合わせ</Link>
         <span>© 模試ラボ</span>
       </footer>
       {user && (
@@ -161,6 +163,7 @@ export function App({ designPreview = false }: { designPreview?: boolean }) {
       <Route path="/login" element={<Shell><LoginPage /></Shell>} />
       <Route path="/callback" element={<Shell><CallbackPage /></Shell>} />
       <Route path="/about" element={<Shell><AboutPage /></Shell>} />
+      <Route path="/contact" element={<Shell><ContactPage /></Shell>} />
       <Route path="/terms" element={<Shell><TermsPage /></Shell>} />
       <Route path="/privacy" element={<Shell><PrivacyPage /></Shell>} />
       <Route path="/" element={open(<HomePage />)} />

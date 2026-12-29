@@ -1,6 +1,7 @@
 import type {
   AttemptReview,
   AttemptSummary,
+  ContactRequest,
   Exam,
   ExamListItem,
   ExamWithKey,
@@ -14,7 +15,7 @@ import type {
 } from "../../shared/types";
 import { getAccessToken } from "./auth";
 import type { AdminSummary, ItemStat } from "../../api/src/admin";
-import type { FeedbackRecord as AdminFeedback } from "../../api/src/repo";
+import type { ContactRecord, FeedbackRecord as AdminFeedback } from "../../api/src/repo";
 
 export class ApiError extends Error {
   constructor(public status: number, message: string) {
@@ -52,9 +53,11 @@ export const api = {
     call<ExamWithKey>("POST", loggedIn ? "/answer-key" : "/guest/answer-key", { examId, clientId }),
   guestSubmit: (req: GuestSubmitRequest) => call<AttemptReview>("POST", "/guest/attempts", req),
   feedback: (req: FeedbackRequest) => call<{ ok: true }>("POST", "/feedback", req),
+  contact: (req: ContactRequest) => call<{ ok: true }>("POST", "/contact", req),
   photoJob: (req: PhotoJobRequest) => call<PhotoJob>("POST", "/photo-jobs", req),
   photoJobStatus: (id: string) => call<PhotoJob>("GET", `/photo-jobs/${id}`),
   adminSummary: () => call<AdminSummary>("GET", "/admin/summary"),
   adminFeedback: () => call<AdminFeedback[]>("GET", "/admin/feedback"),
+  adminContacts: () => call<ContactRecord[]>("GET", "/admin/contacts"),
   adminItems: (examId: string) => call<ItemStat[]>("GET", `/admin/exams/${examId}/items`),
 };

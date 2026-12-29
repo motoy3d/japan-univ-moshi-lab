@@ -11,7 +11,7 @@ import {
 } from "@aws-sdk/lib-dynamodb";
 import type { AttemptDetail, PhotoJob, Profile } from "../../shared/types";
 import type { RawStats } from "../../shared/stats";
-import type { FeedbackRecord, Repo } from "./repo";
+import { CONTACT_KEEP_DAYS, type ContactRecord, type FeedbackRecord, type Repo } from "./repo";
 import { EXAMS } from "../../content/index";
 
 /**
@@ -23,6 +23,7 @@ import { EXAMS } from "../../content/index";
  *   PK=EXAM#<id>   SK=STATS                集計値（n, Σx, Σx², ヒストグラム, 大問別合計）
  *   PK=GUEST#<examId> SK=<attemptId>       登録なし受験の匿名記録（clientId 付き）
  *   PK=FEEDBACK#<examId> SK=<日時>#<乱数>  問題への意見・満足度
+ *   PK=CONTACT     SK=<日時>#<乱数>         お問い合わせ（ttl で1年後に自動削除）
  *   PK=USER#<sub>  SK=PHOTO#<jobId>        撮影採点のジョブ（jobId は時刻順）
  *   PK=RATE#<key>  SK=<時間枠>              回数制限のカウンタ（ttl で自動削除）
  * 初回の印と集計の加算は1トランザクションで行うので、途中で失敗しても数がずれない。
@@ -146,6 +147,12 @@ export class DynamoRepo implements Repo {
     await this.doc.send(new PutCommand({ TableName: this.table, Item: { PK: `FEEDBACK#${item.examId}`, SK: `${item.createdAt}#${rand}`, ...item } }));
   }
 
+  async putContact(item: ContactRecord) {
+    const rand = Math.random().toString(36).slice(2, 8);
+    const ttl = Math.floor(Date.parse(item.createdAt) / 1000) + CONTACT_KEEP_DAYS * 86400;
+    await this.doc.send(new PutCommand({ TableName: this.table, Item: { PK: "CONTACT", SK: `${item.createdAt}#${rand}`, ttl, ...item } }));
+  }
+
   async putPhotoJob(userId: string, job: PhotoJob) {
     await this.doc.send(new PutCommand({ TableName: this.table, Item: { PK: `USER#${userId}`, SK: `PHOTO#${job.jobId}`, ...job } }));
   }
@@ -213,6 +220,24 @@ export class DynamoRepo implements Repo {
   async listFeedback(since: string) {
     const items = await this.scan("begins_with(PK, :f) AND createdAt >= :since", { ":f": "FEEDBACK#", ":since": since });
     return items.map(({ PK: _p, SK: _s, ...rest }) => rest as unknown as FeedbackRecord);
+  }
+
+  async listContacts(since: string) {
+    const items: ContactRecord[] = [];
+    let ExclusiveStartKey: Record<string, unknown> | undefined;
+    do {
+      const r = await this.doc.send(
+        new QueryCommand({
+          TableName: this.table,
+          KeyConditionExpression: "PK = :pk AND SK >= :since",
+          ExpressionAttributeValues: { ":pk": "CONTACT", ":since": since },
+          ExclusiveStartKey,
+        }),
+      );
+      items.push(...(r.Items ?? []).map(({ PK: _p, SK: _s, ttl: _t, ...rest }) => rest as unknown as ContactRecord));
+      ExclusiveStartKey = r.LastEvaluatedKey;
+    } while (ExclusiveStartKey);
+    return items;
   }
 
   async listAllPhotoJobs(since: string) {
