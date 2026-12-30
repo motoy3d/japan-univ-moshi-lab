@@ -223,12 +223,12 @@
       "instruction": "次の英文を読み、（11）〜（19）の設問について最も適切なものを選択肢 1〜4 から選び、その番号を解答用紙A（マークシート）の解答欄（11）〜（19）にマークしなさい。",
       "passage": {
         "paragraphs": [
-          "In 1805, a young man from a well-to-do Boston family began to take seriously an idea that most of his acquaintances {{b:11}} as a joke. Frederic Tudor proposed to cut ice from the frozen ponds of New England, pack it into the holds of ships, and sell it in the Caribbean, where the heat lasted all year and ice was almost unknown. To the people of Boston, ice was a nuisance to be cleared from doorsteps, not a product that anyone would pay for. He was only in his early twenties and had little experience of business. Tudor saw it differently. Ice cost almost nothing to produce, and in the right place, he believed, it might be worth a great deal.",
+          "In 1805, a young man from a well-to-do Boston family began to take seriously an idea that most of his acquaintances {{b:11}} as a joke. Frederic Tudor proposed to cut ice from the frozen ponds of New England, pack it into the holds of ships, and sell it in the Caribbean, where the heat lasted all year and ice was almost unknown. To the people of Boston, ice was a nuisance to be cleared from doorsteps, not a product that anyone would pay for. Tudor, who was only in his early twenties and had little experience of business, saw it differently. Ice cost almost nothing to produce, and in the right place, he believed, it might be worth a great deal.",
           "His first voyage, in 1806, was a commercial disaster. A ship carrying his ice reached the island of Martinique, but Tudor had no place to store the cargo and no customers who knew what to do with it. Much of the ice melted while he tried to explain its uses, and the venture lost money. Years of further losses followed. Lenders refused to support him, and at one point his debts were so large that he was briefly held in a debtors' prison. {{u:14|Most of his contemporaries concluded that he had simply chosen the wrong thing to sell}}.",
           "Tudor, however, drew a different lesson. The problem, he decided, was not the product but everything around it. Ice could not be sold until buyers had somewhere to keep it, so he built insulated ice houses in the ports he supplied. It could not be sold until people wanted it, so he persuaded bartenders to serve cold drinks at the same price as warm ones, confident that customers who had tasted them would never want to go back. He experimented with ways of reducing melting at sea and eventually found that sawdust, a waste product that lumber mills were glad to give away, made a cheap and effective insulator. Each of these steps either lowered his costs or {{b:12}} his market, and by the 1820s the business had begun to show a profit.",
           "The supply side of the trade was transformed as well. Cutting ice by hand with saws and axes was slow, and it produced blocks of irregular size that were difficult to stack. In the mid-1820s, Nathaniel Wyeth, one of Tudor's suppliers, introduced a horse-drawn cutter that scored the frozen surface of a pond into a grid, allowing workers to split it into blocks of the same size. {{u:15|Uniform blocks could be packed tightly together, and tightly packed ice melted far more slowly}}. Within a few years the harvest had become something close to an industrial operation, employing large crews of seasonal workers on ponds across New England.",
           "The most remarkable demonstration of what the system could achieve came in 1833, when a ship loaded with New England ice sailed from Boston to Calcutta, a voyage of about four months that took it twice across the equator. A large part of the cargo survived the journey, and its arrival caused a sensation among residents of a city that had never had a reliable supply of ice. For decades afterward, ice from Massachusetts was a regular import in India.",
-          "By the middle of the century, ice had changed from a luxury into something close to a necessity in many American cities. Households kept perishable food in wooden iceboxes; brewers used ice to make beer in summer; and railroad cars cooled with ice allowed meat and fruit to travel hundreds of miles to market. Fishing fleets packed their catch in ice so that it could be sold far from the coast, and hotels and hospitals came to depend on regular deliveries. The writer Henry David Thoreau, living beside Walden Pond in the 1840s, watched teams of laborers harvest its ice and {{b:13}} on the thought that water from his pond might end up in the glasses of people in distant tropical cities.",
+          "By the middle of the century, ice had changed from a luxury into something close to a necessity in many American cities. Households kept perishable food in wooden iceboxes; brewers used ice to make beer in summer; and before long, railroad cars cooled with ice would allow meat and fruit to travel hundreds of miles to market. Fishing fleets packed their catch in ice so that it could be sold far from the coast, and hotels and hospitals came to depend on regular deliveries. The writer Henry David Thoreau, living beside Walden Pond in the 1840s, watched teams of laborers harvest its ice and {{b:13}} on the thought that water from his pond might end up in the glasses of people in distant tropical cities.",
           "The natural ice trade did not last. Mechanical refrigeration, developed during the second half of the nineteenth century, allowed ice to be manufactured anywhere and in any season, and growing concern about pollution made consumers suspicious of ice cut from ponds near expanding towns. Ice companies tried for a time to compete by stressing the purity of their product, but the expense of cutting, storing, and shipping natural ice could not match the convenience of a machine. By the early twentieth century, the great harvests had largely come to an end. {{u:16|Yet the habits that Tudor had worked so hard to create outlived the industry that created them}}: the expectation of cold drinks in hot weather, fresh food carried over long distances, and kitchens organized around keeping things cool."
         ],
         "notes": [
@@ -239,12 +239,12 @@
         ],
         "source": "[Original passage written for this mock exam]",
         "translation": [
-          "1805年、ボストンの裕福な家庭の若者が、知人のほとんどが冗談だと{{b:11|一蹴した}}アイデアを、本気で考え始めた。フレデリック・テューダーは、ニューイングランドの凍った池から氷を切り出し、船倉に詰めて、一年中暑さが続き、氷がほとんど知られていないカリブ海地域で売ろうと提案したのだ。ボストンの人々にとって、氷は玄関先から取り除くべき厄介物であって、誰かが金を払うような商品ではなかった。彼はまだ20代の初めで、商売の経験はほとんどなかった。だが、テューダーの見方は違った。氷は生産するのにほとんど費用がかからず、しかるべき場所でなら大きな価値を持つかもしれない、と彼は信じていた。",
+          "1805年、ボストンの裕福な家庭の若者が、知人のほとんどが冗談だと{{b:11|一蹴した}}アイデアを、本気で考え始めた。フレデリック・テューダーは、ニューイングランドの凍った池から氷を切り出し、船倉に詰めて、一年中暑さが続き、氷がほとんど知られていないカリブ海地域で売ろうと提案したのだ。ボストンの人々にとって、氷は玄関先から取り除くべき厄介物であって、誰かが金を払うような商品ではなかった。だが、まだ20代の初めで商売の経験もほとんどなかったテューダーの見方は違った。氷は生産するのにほとんど費用がかからず、しかるべき場所でなら大きな価値を持つかもしれない、と彼は信じていた。",
           "1806年の最初の航海は、商売としては大失敗だった。彼の氷を積んだ船はマルティニーク島に着いたが、テューダーには積み荷を保管する場所がなく、氷をどうすればよいかを知っている客もいなかった。彼が使い道を説明しようとしている間に氷の多くは溶け、この事業は損失を出した。その後も何年も損失が続いた。金の貸し手は彼への援助を断り、一時は借金があまりに膨らんで、債務者監獄に短期間入れられたこともあった。{{u:14|同時代の人々のほとんどは、彼は単に売る物の選択を誤ったのだと結論づけた}}。",
           "しかし、テューダーは別の教訓を引き出した。問題は商品ではなく、それを取り巻くすべてのものにある、と彼は判断したのだ。買い手に保管する場所がなければ氷は売れない。そこで彼は、氷を届ける港に断熱した氷室を建てた。人々が欲しがらなければ氷は売れない。そこで彼は、冷たい飲み物を温い飲み物と同じ値段で出すようバーテンダーを説得した。一度味わった客は決して元に戻りたがらないだろうという自信があったのだ。彼は、海上で氷が溶けるのを減らす方法を試し、やがて、製材所が喜んでただでくれる廃棄物であるおがくずが、安くて効果的な断熱材になることを発見した。こうした一つひとつの手立てが、費用を下げるか、市場を{{b:12|広げるか}}のどちらかの働きをし、1820年代までには、この事業は利益を出し始めていた。",
           "この商売の供給の側も一変した。のこぎりや斧を使って手作業で氷を切るのは時間がかかり、できる塊は大きさがふぞろいで、積み重ねにくかった。1820年代の半ば、テューダーに氷を供給していた一人であるナサニエル・ワイエスが、馬に引かせる切断機を導入した。これは、凍った池の表面に格子状の刻み目をつけるもので、作業員はそれに沿って、氷を同じ大きさの塊に割ることができた。{{u:15|形のそろった塊は互いにすき間なく詰めることができ、すき間なく詰めた氷は、はるかにゆっくりと溶けた}}。数年のうちに、氷の採取は工業的な事業に近いものになり、ニューイングランド各地の池で、季節労働者の大集団を雇うようになった。",
           "この仕組みに何ができるかを最も見事に示す出来事は、1833年に起きた。ニューイングランドの氷を積んだ船が、ボストンからカルカッタへ、赤道を二度越える約4か月の航海に出たのである。積み荷の大部分は航海を乗り切り、その到着は、氷が安定して手に入ったことの一度もない都市の住民の間に、大きな興奮を巻き起こした。その後何十年もの間、マサチューセッツの氷は、インドに定期的に輸入された。",
-          "19世紀の半ばまでに、氷は、アメリカの多くの都市で、ぜいたく品から必需品に近いものへと変わっていた。家庭では腐りやすい食品を木製の冷蔵箱に保存し、醸造業者は夏にビールを造るのに氷を使った。氷で冷やした鉄道車両のおかげで、肉や果物を何百マイルも離れた市場まで運ぶことができた。漁船団は、とれた魚を海岸から遠く離れた所でも売れるように氷詰めにし、ホテルや病院は、定期的な配達に頼るようになった。1840年代にウォールデン池のほとりに住んでいた作家ヘンリー・デイヴィッド・ソローは、作業員の集団がその池の氷を採取するのを眺め、自分の池の水が、遠い熱帯の都市の人々のグラスに入ることになるかもしれないという考えに{{b:13|思いをめぐらせた}}。",
+          "19世紀の半ばまでに、氷は、アメリカの多くの都市で、ぜいたく品から必需品に近いものへと変わっていた。家庭では腐りやすい食品を木製の冷蔵箱に保存し、醸造業者は夏にビールを造るのに氷を使った。まもなく、氷で冷やした鉄道車両のおかげで、肉や果物を何百マイルも離れた市場まで運べるようにもなる。漁船団は、とれた魚を海岸から遠く離れた所でも売れるように氷詰めにし、ホテルや病院は、定期的な配達に頼るようになった。1840年代にウォールデン池のほとりに住んでいた作家ヘンリー・デイヴィッド・ソローは、作業員の集団がその池の氷を採取するのを眺め、自分の池の水が、遠い熱帯の都市の人々のグラスに入ることになるかもしれないという考えに{{b:13|思いをめぐらせた}}。",
           "天然氷の商売は長くは続かなかった。19世紀の後半に発達した機械による冷却のおかげで、氷はどこでも、どの季節でも製造できるようになった。また、汚染への懸念が高まり、消費者は、拡大する町の近くの池から切り出された氷に疑いの目を向けるようになった。氷の会社はしばらくの間、自社の製品の純粋さを強調して対抗しようとしたが、天然氷を切り出し、保管し、輸送する費用をかけていては、機械の便利さにかなわなかった。20世紀の初めまでに、大規模な氷の採取はほぼ終わりを迎えていた。{{u:16|しかし、テューダーがあれほど苦労して作り出した習慣は、それを生み出した産業よりも長く生き延びた}}。暑い時期には冷たい飲み物があるという期待、長い距離を運ばれる新鮮な食品、そして、物を冷やしておくことを中心に整えられた台所である。"
         ]
       },
@@ -527,10 +527,10 @@
               "category": "paraphrase",
               "prompt": "Which one of the following best explains underlined (25)?",
               "choices": [
-                "employees should pay for the use of quiet rooms out of their own salaries",
-                "attention can be measured as precisely as the cost of office space",
-                "such designs recognize that the ability to concentrate is valuable enough to justify extra cost",
-                "expensive equipment deserves more protection than employees' concentration"
+                "Employees should pay for the use of quiet rooms out of their own salaries.",
+                "Attention can be measured as precisely as the cost of office space.",
+                "Such designs recognize that the ability to concentrate is valuable enough to justify extra cost.",
+                "Expensive equipment deserves more protection than employees' concentration."
               ],
               "points": 5,
               "answer": 3,
@@ -735,14 +735,14 @@
           "Crowdfunding platforms allow anyone with an idea to ask the public for money. A designer who has invented a new kind of backpack, for example, can post a video describing the product and invite strangers to {{b:37}} money in advance in exchange for an early copy. If enough people contribute, the project goes ahead; if not, the money is returned. Supporters of this model argue that it gives inventors access to capital that banks and investors would never provide.",
           "Yet the arrangement places most of the risk on the people least able to {{b:38}} it. Backers are not investors: they receive no share of the profits if the product succeeds, and they have little legal protection if it fails. Studies of completed campaigns have found that many projects deliver their rewards late, and that some never deliver at all. Because platforms usually take a percentage of the money raised regardless of the outcome, they have limited {{b:39}} to examine projects carefully before they are launched.",
           "Crowdfunding also changes the relationship between maker and customer. Backers often feel a personal {{b:40}} to the projects they support, offering suggestions, spreading the word, and forgiving delays that they would never accept from an ordinary shop. This loyalty is valuable, but it can also be exploited. Creators who {{b:41}} the difficulty of manufacturing may continue to collect money long after it has become clear that the promised product cannot be made at the promised price.",
-          "None of this makes crowdfunding {{b:42}}. For small creative projects, such as an album or a short film, the model works well, and the risks are modest. But backers of more ambitious products would do well to remember that they are not shopping. They are lending money, without interest, to strangers, on the strength of a video."
+          "None of this makes crowdfunding {{b:42}}. For small creative projects, such as an album or a short film, the model works well, and the risks are modest. But backers of more ambitious products would do well to remember that they are not shopping. They are handing over money in advance, with no guarantee of a return, to strangers, on the strength of a video."
         ],
         "source": "[Original passage written for this mock exam]",
         "translation": [
           "クラウドファンディングのサイトを使えば、アイデアのある人は誰でも、一般の人々に資金を求めることができる。たとえば、新しい種類のリュックサックを考案したデザイナーは、製品を説明する動画を投稿し、早期の製品と引き換えに前もってお金を{{b:37|出すと約束する}}よう、見知らぬ人々に呼びかけることができる。十分な人数が資金を出せば計画は進められ、そうでなければお金は返される。この方式を支持する人々は、これによって発明家が、銀行や投資家なら決して提供しないような資金を得られるようになると主張する。",
           "しかし、この仕組みは、リスクの大半を、それを{{b:38|評価する}}ことが最も難しい人々に負わせている。支援者は投資家ではない。製品が成功しても利益の分配は受けられず、失敗しても法的な保護はほとんどない。終了した企画の研究によれば、多くの計画で返礼品の提供が遅れ、中にはまったく提供されないものもある。サイトはふつう、結果にかかわらず、集まった金額の一定の割合を受け取るので、開始前に計画を注意深く審査する{{b:39|動機}}が乏しい。",
           "クラウドファンディングはまた、作り手と客の関係も変える。支援者は、自分が支援する計画に個人的な{{b:40|愛着}}を感じることが多く、提案をしたり、評判を広めたり、普通の店なら決して受け入れないような遅れを許したりする。この忠誠心は貴重だが、悪用されることもある。製造の難しさを{{b:41|過小評価する}}作り手は、約束した製品を約束した価格では作れないことが明らかになったずっと後も、お金を集め続けるかもしれない。",
-          "だからといって、クラウドファンディングが{{b:42|無価値}}だというわけではない。アルバムや短編映画のような小さな創作の計画では、この方式はうまく機能し、リスクもそれほど大きくない。しかし、もっと野心的な製品を支援する人々は、自分は買い物をしているのではないということを、覚えておいたほうがよいだろう。彼らは、動画だけを根拠に、見知らぬ人に無利子でお金を貸しているのである。"
+          "だからといって、クラウドファンディングが{{b:42|無価値}}だというわけではない。アルバムや短編映画のような小さな創作の計画では、この方式はうまく機能し、リスクもそれほど大きくない。しかし、もっと野心的な製品を支援する人々は、自分は買い物をしているのではないということを、覚えておいたほうがよいだろう。彼らは、動画だけを根拠に、何の見返りの保証もなく、見知らぬ人に前もってお金を渡しているのである。"
         ]
       },
       "groups": [
@@ -1198,9 +1198,10 @@
               "category": "noun-form",
               "points": 3,
               "answer": [
-                "deception"
+                "deception",
+                "deceit"
               ],
-              "explanation": "an act of + 名詞。deceive → deception「欺くこと」。明るい宣伝文句を『欺く行為』とは思わない。"
+              "explanation": "an act of + 名詞。deceive → deception「欺くこと」（deceit も可）。明るい宣伝文句を『欺く行為』とは思わない。"
             },
             {
               "id": "w9",

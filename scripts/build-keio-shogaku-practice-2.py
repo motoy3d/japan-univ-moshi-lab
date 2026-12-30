@@ -132,7 +132,7 @@ q = [
         "Dockworkers' unions welcomed the introduction of containers.",
     ], 1, "{p:a successful trucking company in North Carolina}「ノースカロライナでトラック会社を築いた」と一致する {c1}。{c2} は「古いタンカーを改造した」と矛盾。{c3} は「1960年代後半」と矛盾。{c4} は「変化に抵抗した」と矛盾。"),
 ]
-finalize_practice([long_section("II", 1, 9, p, ["hold 船倉", "chassis （トラックの）車台", "terminal （港の）ターミナル"], q)],
+finalize_practice([long_section("II", 1, 9, p, ["hold 船倉", "terminal （港の）ターミナル"], q)],
                   "keio-shogaku-eigo-p08", "大問演習8 長文（物語・歴史）コンテナが変えた港", "長文（物語・歴史）", 25, seed=108)
 
 # ───────────────────────── 演習9 文法・語法（7問）＋ 中文空所（6問） ─────────────────────────
@@ -175,7 +175,7 @@ finalize_practice([iv, v], "keio-shogaku-eigo-p09", "大問演習9 文法・語�
 
 # ───────────────────────── 演習10 短文の内容推測（4題） ─────────────────────────
 vi = short_section([
-    ("In the hot summer of 1858, the smell from the River Thames in London became so bad that the episode became known as the Great Stink. For years, much of the city's sewage had flowed into the river, which was also a source of drinking water for many residents. Members of Parliament, whose building stood beside the river, found the smell almost unbearable, and within weeks they approved funding for a new system of sewers designed by the engineer Joseph Bazalgette. The system carried waste away from the center of the city and took many years to complete. Outbreaks of cholera in London became far less frequent once it was in operation, although at the time many experts believed that the disease was spread by bad air rather than by contaminated water.",
+    ("In the hot summer of 1858, the smell from the River Thames in London became so bad that the episode became known as the Great Stink. For years, much of the city's sewage had flowed into the river, which had long been a source of drinking water for many residents. Members of Parliament, whose building stood beside the river, found the smell almost unbearable, and within weeks they approved funding for a new system of sewers designed by the engineer Joseph Bazalgette. The system carried waste away from the center of the city and took many years to complete. Outbreaks of cholera in London became far less frequent once it was in operation, although at the time many experts believed that the disease was spread by bad air rather than by contaminated water.",
      ["Experts in 1858 generally agreed that cholera was spread by contaminated water.",
       "The new sewers were completed within a few weeks.",
       "The discomfort of lawmakers helped to speed up a decision to improve the city's sewers.",
@@ -226,7 +226,7 @@ VIII_FORMS = {
     "explain": ["explanation", "explanations"],
     "fail": ["failure", "failures"],
     "maintain": ["maintenance"],
-    "persist": ["persistence"],
+    "persist": ["persistence", "persistency"],
     "pronounce": ["pronunciation", "pronunciations"],
 }
 viii = noun_section([
@@ -235,7 +235,7 @@ viii = noun_section([
 ], list(VIII_FORMS), VIII_FORMS, [
     write("a", ["pronunciation"], "a more native-like + 名詞。pronounce → pronunciation「発音」。つづりが pronounce から変わり o が落ちる点に注意。", category="noun-form"),
     write("b", ["explanation"], "a grammatical + 名詞。explain → explanation「説明」。つづりの i が落ちる点に注意。", category="noun-form"),
-    write("c", ["persistence"], "What matters most is + 名詞。persist → persistence「粘り強さ」。直後の「数か月であきらめる人が多い」と対比。", category="noun-form"),
+    write("c", ["persistence", "persistency"], "What matters most is + 名詞。persist → persistence「粘り強さ」。直後の「数か月であきらめる人が多い」と対比。", category="noun-form"),
     write("d", ["failure"], "their first + 名詞 + to do。fail → failure「（〜し）損なうこと」。初めて会話が分からなかったことを才能がない証拠と受け取る。", category="noun-form"),
     write("e", ["maintenance"], "requires + 名詞。maintain → maintenance「維持」。ai が e に変わる点に注意。使わない技能は衰える、とコロン以下で説明。", category="noun-form"),
 ], example="例： arrive → arrival")
@@ -243,7 +243,7 @@ finalize_practice([vii, viii], "keio-shogaku-eigo-p11", "大問演習11 記述�
 
 # ───────────────────────── 演習12 長文（学術）: 二つの側をもつ市場 ─────────────────────────
 p = [
-    "Many of the most valuable firms of recent decades share a peculiar structure. Rather than manufacturing commodities themselves, they operate platforms that bring together distinct groups of users who derive benefits from one another's participation: buyers and sellers in an online marketplace, drivers and passengers in a ride-hailing service, advertisers and readers in a search engine. Economists describe such arrangements as two-sided markets, and their analysis has {{b:1}} several long-standing assumptions about competition and pricing.",
+    "Many of the most valuable firms of recent decades share a peculiar structure. Rather than manufacturing commodities themselves, they operate platforms that bring together distinct groups of users who derive benefits from one another's participation: buyers and sellers in an online marketplace, drivers and passengers in a ride-hailing service, advertisers and searchers on a search engine. Economists describe such arrangements as two-sided markets, and their analysis has {{b:1}} several long-standing assumptions about competition and pricing.",
     "The defining feature of a two-sided market is the presence of indirect network effects. The utility of the platform to members of one group is contingent on the number of participants in the other: a marketplace with many sellers attracts buyers, and a marketplace with many buyers attracts sellers. {{b:2}}, a platform that gains an early advantage may find that its growth becomes self-sustaining, while a rival with a smaller network struggles to entice either side. Economists characterize such markets as exhibiting positive feedback, in which incremental advantages are amplified rather than dissipated. This dynamic illuminates why such markets are frequently dominated by one or two firms.",
     "The concept was formalized in the early 2000s, partly in response to puzzles in the payment card industry. A card network must induce consumers to carry its cards and merchants to accept them, and neither group has much reason to participate unless the other already does. The fees that merchants pay, which consumers rarely see, have long been a source of controversy, and economists found that the standard tools for assessing whether such fees were excessive did not adequately capture the interdependence of the two sides.",
     "The pricing strategies of platforms can appear irrational when viewed through the lens of conventional economics. Many platforms charge one side nothing at all, or even subsidize it, while recovering their costs from the other. Newspapers often sold copies at prices below the cost of printing them, relying on advertisers to offset the deficit; manufacturers of game consoles have sometimes sold consoles at a loss and earned their profits from fees paid by game developers. {{u:5|What looks like generosity toward one group is better understood as an investment in attracting the other}}. The side that is more sensitive to price, or whose presence is more valuable to the other side, is typically the one that receives preferential treatment.",

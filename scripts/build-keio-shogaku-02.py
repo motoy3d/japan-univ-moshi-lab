@@ -29,10 +29,10 @@ q1 = [
     blank(["as a result", "in addition", "for this reason", "on the other hand"], 4,
           "If reputation substitutes for law ... と If ... reputation and law complement each other ... の二つの可能性を対比している。on the other hand が適切。as a result・for this reason は因果、in addition は追加で、対立する仮定をつなげない。"),
     uline(5, [
-        "agents had to travel more quickly than the merchants who employed them",
-        "the coalition had to tell merchants outside the community which agents could be trusted",
-        "news of an agent's dishonesty had to spread before he could find new employers",
-        "merchants had to report a dishonest agent to a judge before he left the region",
+        "agents traveled more quickly than the merchants who employed them",
+        "the coalition told merchants outside the community which agents could be trusted",
+        "news of an agent's dishonesty spread before he could find new employers",
+        "merchants reported a dishonest agent to a judge before he left the region",
     ], 3, "仕組みが機能するには、不正の情報が『ごまかした者が動くよりも速く』仲間に広まる必要がある。つまり、不正の知らせが次の雇い主に届くのが先でなければならない。{c1} は移動の速さの比較を取り違えている。{c2} は情報が共同体の『外』に伝わる話になっていて本文と違う。{c4} は「判事も警察もいらない」と矛盾。",
         "Which one of the following best explains what is meant by underlined (5)? The mechanism depended on the condition that ___."),
     uline(6, [
@@ -74,12 +74,12 @@ sections.append(long_section("I", 1, 10, p1, ["abscond 持ち逃げする", "emb
 p2 = [
     "In 1948, a graduate student named Bernard Silver overheard the president of a local food chain asking a dean at his college to develop a system that would read product information automatically at the checkout. The dean declined, but Silver mentioned the conversation to his friend Norman Joseph Woodland, a fellow student with a talent for practical problems. Woodland became so {{b:11}} with the idea that he left school, moved into his grandfather's apartment in Florida, and spent the winter thinking of little else.",
     "The breakthrough, as Woodland later told the story, came on a beach. He had learned Morse code as a Boy Scout, and while sitting on the sand he absent-mindedly pushed his fingers into it and drew them toward himself, leaving four parallel lines. {{u:14|It occurred to him that the dots and dashes of Morse code could be stretched into thin and thick lines}}, and that a light shone across such a pattern would be reflected differently by each line. Woodland and Silver applied for a patent in 1949 for a design made of circles, one inside another, so that the code could be read from any direction.",
-    "The invention, however, was far ahead of the technology needed to use it. Reading the code required a powerful light source and a way of converting reflected light into electrical signals, and the machine the two men built was the size of a desk and so hot that it was dangerous to touch. No store could have afforded it, and even if one had, few products at the time carried anything that such a machine could read. The patent was sold for a modest sum in 1952, and Silver died young in 1963, having earned almost nothing from the idea. It was the arrival of cheap lasers and computer chips in the late 1960s that finally made automatic scanning {{b:12}}.",
+    "The invention, however, was far ahead of the technology needed to use it. Reading the code required a powerful light source and a way of converting reflected light into electrical signals, and the machine the two men built was the size of a desk and so hot that it was dangerous to touch. No store could have afforded it, and even if one had, few products at the time carried anything that such a machine could read. The patent, granted in 1952, was later sold for a modest sum, and Silver died young in 1963, having earned almost nothing from the idea. It was the arrival of cheap lasers and computer chips in the late 1960s that finally made automatic scanning {{b:12}}.",
     "{{u:15|Even then, technology alone was not enough}}. A code is useful only if everyone agrees to use the same one, and in the early 1970s American food manufacturers and retailers were deeply divided. Manufacturers would bear the cost of printing codes on their packaging, while the savings would go mainly to retailers, who could reduce the number of cashiers and keep more accurate records of their stock. An industry committee was formed to choose a single standard. After considering proposals from several companies, it selected a rectangular design developed at IBM, in part because it could be printed more reliably than circles, which tended to smear when the ink ran in the direction the printing press was moving. Woodland, by then an IBM employee, had worked on the project.",
     "On June 26, 1974, a cashier at a supermarket in Troy, Ohio, scanned a packet of chewing gum, the first product sold using the new Universal Product Code. The choice of item was partly symbolic: the organizers wanted to show that even the smallest packages could carry a code. Yet adoption was slow at first. Scanners were expensive, few products carried codes, and some consumer groups protested that stores would stop marking prices on individual items, making it harder for shoppers to compare costs. {{b:13}} the end of the decade, only a small fraction of American supermarkets had installed scanners.",
     "What eventually tipped the balance was not the checkout but the stockroom. Once codes became common, retailers discovered that the data collected at the register could tell them precisely which products sold, where, and when. Orders could be placed automatically, shelves restocked before they emptied, and slow-selling goods removed. Power within the industry shifted gradually from manufacturers, who had once largely decided what stores would sell, to large retailers, who now knew more about their customers than anyone else did. {{u:16|The humble stripes, in other words, did far more than shorten the line at the register}}.",
     "The same logic soon spread beyond groceries. Department stores, pharmacies, and booksellers adopted their own versions of the code, and manufacturers began printing it on almost everything they made. Warehouses used it to track pallets, and delivery companies attached it to parcels so that each one could be followed from sender to recipient. What had been designed to speed up the sale of a can of soup gradually became a common language for describing the movement of goods around the world.",
-    "Woodland received the National Medal of Technology in 1992. By then, codes descended from his drawing in the sand were being scanned billions of times a day, on everything from airline luggage to hospital wristbands. The two friends who had first imagined the system, however, had seen almost none of the fortune that it eventually helped others to make.",
+    "Woodland received the National Medal of Technology in 1992. Today, codes descended from his drawing in the sand are scanned billions of times a day, on everything from airline luggage to hospital wristbands. The two friends who had first imagined the system, however, had seen almost none of the fortune that it eventually helped others to make.",
 ]
 q2 = [
     blank(["acquainted", "obsessed", "disappointed", "familiar"], 2,
@@ -103,10 +103,10 @@ q2 = [
     ], 3, "直後に「コードはみんなが同じものを使うと合意して初めて役に立つ」とあり、業界委員会で単一の規格を選ぶ話が続く。技術に加えて『共通規格への合意』が必要だったので {c3}。{c1} は{p:the arrival of cheap lasers}で安価になったと述べている。{c2} は印刷費を負担するのはメーカーで、立場が逆。{c4} は本文にない。",
         "What does the author mean by underlined (15)?"),
     uline(16, [
-        "barcodes changed who held information and power in the retail industry",
-        "barcodes allowed manufacturers to learn more about customers than stores did",
-        "manufacturers gained more control over what stores would sell",
-        "the main benefit of barcodes was the speed of the checkout",
+        "Barcodes changed who held information and power in the retail industry.",
+        "Barcodes allowed manufacturers to learn more about customers than stores did.",
+        "Manufacturers gained more control over what stores would sell.",
+        "The main benefit of barcodes was the speed of the checkout.",
     ], 1, "段落全体で、レジのデータにより小売店が商品の動きを把握し、力がメーカーから大手小売店に移ったと述べている。『レジの列を短くした以上のこと』とは {c1}。{c2}・{c3} は力と情報の移動の向きが逆、{c4} は下線部が否定している内容。",
         "Which one of the following best explains underlined (16)?"),
     detail("Why was the first design made of circles?", [
@@ -122,11 +122,11 @@ q2 = [
         "Stores feared that scanners would slow down the checkout at busy times.",
     ], 4, "{p:Scanners were expensive, few products carried codes}の理由は、スキャナーが高価・コード付き商品が少ない・個々の商品に価格が表示されなくなるという消費者団体の抗議の三つ。混雑時にレジが遅くなるという懸念は述べられていないので {c4}。"),
     detail("Which one of the following is true according to the passage?", [
-        "Silver earned a large sum when the patent was sold in 1952.",
+        "Silver earned a large sum when the patent was sold.",
         "The first item scanned was chosen because it was the most popular product in the store.",
         "In the early days, retailers stood to gain more directly from the system than manufacturers did.",
         "Woodland developed the rectangular design on his own after leaving IBM.",
-    ], 3, "{p:the savings would go mainly to retailers}「印刷の費用はメーカーが負担し、節約の恩恵は主に小売店に」と一致する {c3}。{c1} は{p:had seen almost none of the fortune}・{p:The patent was sold for a modest sum}と矛盾。{c2} は「最も小さな商品でも」という象徴的な理由と矛盾。{c4} は IBM の社員としてプロジェクトに関わったという記述と矛盾。"),
+    ], 3, "{p:the savings would go mainly to retailers}「印刷の費用はメーカーが負担し、節約の恩恵は主に小売店に」と一致する {c3}。{c1} は{p:had seen almost none of the fortune}・{p:was later sold for a modest sum}と矛盾。{c2} は「最も小さな商品でも」という象徴的な理由と矛盾。{c4} は IBM の社員としてプロジェクトに関わったという記述と矛盾。"),
 ]
 sections.append(long_section("II", 11, 19, p2, ["absent-mindedly ぼんやりと", "smear （インクが）にじむ", "wristband リストバンド"], q2))
 
