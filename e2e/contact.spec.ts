@@ -17,3 +17,10 @@ test("プライバシーポリシーからお問い合わせを送り、運営�
   await expect(page.getByRole("cell", { name: "受験記録の削除をお願いします" })).toBeVisible();
   await expect(page.getByRole("link", { name: "student@example.com" })).toBeVisible();
 });
+
+test("登録なしの受験の前に、利用規約が適用されることを示す", async ({ page }) => {
+  for (const path of ["/exams/keio-shogaku-eigo-01", "/exams/keio-shogaku-eigo-p03/take", "/exams/keio-shogaku-eigo-01/take?mode=paper", "/exams/keio-shogaku-eigo-01/answer-key"]) {
+    await page.goto(path);
+    await expect(page.getByText("利用規約が適用されます")).toBeVisible();
+  }
+});

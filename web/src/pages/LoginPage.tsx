@@ -29,7 +29,7 @@ export function LoginPage() {
       </div>
       <div className="card grid" style={{ gap: 12 }}>
         <h2 style={{ margin: 0 }}>ログイン / 新規登録</h2>
-        <p className="muted small" style={{ margin: 0 }}>無料です。受験記録を保存するためだけに使います。</p>
+        <p className="muted small" style={{ margin: 0 }}>無料です。登録した情報の使い方はプライバシーポリシーをご覧ください。</p>
         <p className="muted small" style={{ margin: 0 }}>
           ログイン・新規登録により、<Link to="/terms">利用規約</Link>と<Link to="/privacy">プライバシーポリシー</Link>に同意したものとみなします。未成年の方は保護者の同意を得てご利用ください。
         </p>

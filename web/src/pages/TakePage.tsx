@@ -1,3 +1,4 @@
+import { TermsNote } from "../components/TermsNote";
 import { ExamCrumbs } from "../components/ExamNav";
 import { useSerifFont } from "../fonts";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -171,6 +172,7 @@ function WebExam({ exam }: { exam: Exam }) {
             <button className="btn btn-primary" onClick={() => { track("exam_start", { exam_id: exam.id, kind: exam.kind ?? "mock", mode: "web" }); setDraft((d) => ({ ...d, startedAt: Date.now() })); }}>試験を開始する</button>
             <Link className="btn" to={`/exams/${exam.id}`}>戻る</Link>
           </div>
+          <div style={{ marginTop: 12 }}><TermsNote /></div>
         </div>
       </div>
     );
@@ -520,6 +522,7 @@ function PaperEntry({ exam }: { exam: Exam }) {
             {canPhoto && <> 解答用紙を<Link to={`/exams/${exam.id}/photo`}>撮影して読み取る</Link>こともできます（ログインが必要）。</>}
           </p>
         )}
+        <TermsNote />
         {error && <p className="error">{error}</p>}
         <label className="row small" style={{ marginBottom: 16 }}>
           かかった時間
