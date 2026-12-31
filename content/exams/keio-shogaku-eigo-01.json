@@ -333,7 +333,7 @@
               ],
               "points": 5,
               "answer": 2,
-              "explanation": "前の文脈は箱の寸法の統一をめぐる交渉と、20フィートの箱が業界の単位になったこと。『技術的な細部に見えたもの』＝箱の正確な寸法という些細に思える問題＝2。4 は次の段落の内容。"
+              "explanation": "前の文脈は箱の寸法の統一をめぐる交渉と、20フィートの箱が業界の単位になったこと。『技術的な細部に見えたもの』＝箱の正確な寸法という些細に思える問題＝2。4 は第5段落の内容。"
             },
             {
               "id": "m16",
@@ -412,7 +412,7 @@
           "Behavioral economists offered an explanation. People tend to stick with whatever option requires no decision — what researchers call the \"default.\" When joining a retirement plan required filling out forms, most new employees put it off, often indefinitely. In one now-famous study, researchers examined a company that changed its rules so that new employees were enrolled automatically unless they chose to {{b:21}}. Participation in the plan jumped from under half of new workers to nearly ninety percent, even though nothing about the plan's benefits had changed.",
           "The power of defaults is not limited to money. Countries in which citizens are presumed to be organ donors unless they register an objection report far higher rates of consent than countries in which people must actively sign up, although the number of transplants actually carried out depends on many other factors, such as the number of hospitals equipped to perform them and the willingness of families to agree. Similar patterns have been found in choices as varied as energy suppliers, insurance plans, and the privacy settings of smartphones. In each case, the option that requires no effort tends to win, whatever its merits.",
           "Findings like this gave rise to the idea of the \"nudge,\" popularized by the economist Richard Thaler and the legal scholar Cass Sunstein. A nudge is any feature of the way choices are presented that predictably changes behavior without forbidding any option or significantly changing financial incentives. Placing fruit at eye level in a school cafeteria is a nudge; banning sweets is not. {{u:23|The appeal to policymakers was obvious}}: nudges were cheap, and they appeared to respect individual freedom while still improving outcomes. Within a few years, governments in Britain, the United States, and elsewhere had set up special teams to apply the idea to everything from tax collection to organ donation.",
-          "More recent research has added important qualifications. Automatic enrollment raises the number of people who save, but many of them remain at the low default contribution rate chosen by their employer, which may be {{b:22}} too small to provide a comfortable retirement. Some studies also suggest that workers who are enrolled automatically borrow more on credit cards, partly offsetting their new savings. And a large review of nudge experiments found that the effects reported in academic journals tended to be bigger than those observed when the same ideas were tested on a large scale by governments. Part of the gap, the reviewers suggested, arose because studies that found no effect were less likely to be published at all.",
+          "More recent research has added important qualifications. Automatic enrollment raises the number of people who save, but many of them remain at the low default contribution rate chosen by their employer, which may be {{b:22}} too small to provide a comfortable retirement. Some studies also suggest that workers who are enrolled automatically take on more debt over time, partly offsetting their new savings. And a large review of nudge experiments found that the effects reported in academic journals tended to be bigger than those observed when the same ideas were tested on a large scale by governments. Part of the gap, the reviewers suggested, arose because studies that found no effect were less likely to be published at all.",
           "Other critics have raised a more basic objection. If a nudge works precisely because people do not stop to think, they ask, how is it different from manipulation? A default that serves the saver is welcome, but the same techniques can be used to keep customers paying for subscriptions they no longer want, or to make cancelling a service deliberately confusing. Some researchers have begun to call such obstacles \"sludge,\" and they argue that removing {{u:24|sludge}} may do more good than adding new nudges. Filling out a twenty-page form to claim a benefit, for example, discourages exactly the people who need help most.",
           "Defenders of the approach reply that there is no neutral way to present a choice. A form must list its options in some order, and a plan must specify what happens to those who do nothing. {{u:25|Someone has to decide, whether or not they admit it}}. The real question, therefore, is not whether choices will be shaped but whether they will be shaped openly, for the benefit of the people making them, and in a way that allows anyone to choose differently at little cost.",
           "None of this means that nudges are useless. It means that the choice of a default is itself a decision with consequences, and that someone must take responsibility for making it well. A carefully designed plan might begin with a modest contribution and raise it automatically each time a worker receives a pay increase — an approach that takes advantage of people's tendency to accept the status quo while gradually moving them toward a more adequate level of saving. Such a plan does not force anyone to save more; workers remain free to leave or to lower their contributions at any time. But it recognizes that, for most people, the hardest step is not deciding what is right but actually getting around to doing it."
@@ -428,7 +428,7 @@
           "行動経済学者が、一つの説明を示した。人は、何も決めなくて済む選択肢なら、それが何であれ、そのままにしておく傾向がある。研究者が「デフォルト（初期設定）」と呼ぶものだ。退職年金制度に加入するのに書類の記入が必要だったとき、ほとんどの新入社員はそれを先延ばしにし、いつまでも手をつけないことも多かった。今ではよく知られているある研究で、研究者は、新入社員が{{b:21|加入しないことを}}自ら選ばない限り自動的に加入するように規則を変えた会社を調べた。制度の給付内容は何一つ変わっていないのに、加入率は新入社員の半数未満から90パーセント近くにまで跳ね上がった。",
           "デフォルトの力は、お金に関することに限らない。反対の意思を登録しない限り臓器提供者とみなされる国では、自分から登録しなければならない国に比べて、同意率がはるかに高いと報告されている。ただし、実際に行われる移植の件数は、移植を行う設備のある病院の数や、家族が同意する意思など、他の多くの要因に左右される。同じような傾向は、電力やガスの供給会社、保険のプラン、スマートフォンのプライバシー設定など、さまざまな選択で見つかっている。いずれの場合も、手間のかからない選択肢が、その良し悪しにかかわらず選ばれやすい。",
           "このような発見から、「ナッジ」という考え方が生まれ、経済学者リチャード・セイラーと法学者キャス・サンスティーンによって広められた。ナッジとは、選択肢の示し方の特徴のうち、どの選択肢も禁止せず、金銭的な誘因を大きく変えることもなしに、人の行動を予測できる形で変えるもののことである。学校の食堂で果物を目の高さに置くのはナッジだが、甘い物を禁止するのはナッジではない。{{u:23|政策立案者にとっての魅力は明らかだった}}。ナッジは安上がりで、個人の自由を尊重しながらも、成果を上げるように見えたからだ。数年のうちに、イギリスやアメリカなどの政府が、税の徴収から臓器提供まであらゆることにこの考え方を応用するための専門チームを立ち上げた。",
-          "より最近の研究は、重要な留保をつけ加えている。自動加入によって貯蓄する人の数は増えるが、その多くは、雇用主が選んだ低い初期設定の拠出率のままでいる。その率では、ゆとりある老後を送るには{{b:22|あまりにも}}低すぎるかもしれない。また、自動的に加入した労働者はクレジットカードでの借り入れが増え、新たな貯蓄の一部が相殺されていることを示す研究もある。さらに、多数のナッジの実験をまとめて検証した研究によれば、学術誌で報告された効果は、同じ考えを政府が大規模に試したときに見られた効果よりも大きい傾向があった。検証を行った研究者は、この差の一部は、効果が見つからなかった研究がそもそも発表されにくかったために生じたのではないかと述べている。",
+          "より最近の研究は、重要な留保をつけ加えている。自動加入によって貯蓄する人の数は増えるが、その多くは、雇用主が選んだ低い初期設定の拠出率のままでいる。その率では、ゆとりある老後を送るには{{b:22|あまりにも}}低すぎるかもしれない。また、自動的に加入した労働者は時がたつにつれて借金が増え、新たな貯蓄の一部が相殺されていることを示す研究もある。さらに、多数のナッジの実験をまとめて検証した研究によれば、学術誌で報告された効果は、同じ考えを政府が大規模に試したときに見られた効果よりも大きい傾向があった。検証を行った研究者は、この差の一部は、効果が見つからなかった研究がそもそも発表されにくかったために生じたのではないかと述べている。",
           "より根本的な異議を唱える批判者もいる。人が立ち止まって考えないからこそナッジが効くのなら、それは人を操ることとどう違うのか、と彼らは問う。貯蓄する人のためになる初期設定は歓迎されるが、同じ手法は、もう必要のない定額サービスの料金を客に払わせ続けたり、サービスの解約をわざと分かりにくくしたりするためにも使える。一部の研究者は、そのような障害を「スラッジ（汚泥）」と呼ぶようになり、新しいナッジを加えるよりも{{u:24|スラッジ}}を取り除くほうが役に立つかもしれないと主張している。たとえば、給付金を請求するために20ページもの書類に記入しなければならないとしたら、まさに最も助けを必要としている人々の意欲をくじいてしまう。",
           "この手法の擁護者は、選択肢を中立に示す方法など存在しないと答える。書類には何らかの順番で選択肢を並べなければならず、制度には、何もしない人をどう扱うかを定めておかなければならない。{{u:25|認めるかどうかにかかわらず、誰かが決めなければならないのである}}。したがって、本当の問題は、選択が方向づけられるかどうかではなく、それが公然と、選ぶ人自身の利益のために、そして誰もがわずかな負担で別の選択ができるような形で行われるかどうかなのだ。",
           "だからといって、ナッジが役に立たないというわけではない。何を初期設定にするかの選択は、それ自体が結果を伴う決定であり、それをきちんと行う責任を誰かが負わなければならないということだ。注意深く設計された制度なら、控えめな拠出額から始め、労働者の給料が上がるたびに自動的に引き上げるようにするかもしれない。これは、現状を受け入れやすい人間の傾向を利用しながら、より十分な水準の貯蓄へと少しずつ導いていく方法である。このような制度は、誰にも貯蓄を増やすことを強制しない。労働者は、いつでも自由に脱退したり、拠出額を下げたりできる。しかしこの制度は、ほとんどの人にとって最も難しいのは、何が正しいかを決めることではなく、実際にそれに手をつけることなのだと認めているのである。"
@@ -559,7 +559,7 @@
               "kind": "mark",
               "no": 27,
               "category": "detail",
-              "prompt": "According to the fourth paragraph, why did nudges appear to have smaller effects when governments tested them?",
+              "prompt": "According to the fifth paragraph, why did nudges appear to have smaller effects when governments tested them?",
               "choices": [
                 "Governments tended to choose nudges that were quite different from those studied by researchers.",
                 "By the time governments used them, workers had learned to recognize and ignore nudges.",
@@ -584,7 +584,7 @@
               ],
               "points": 5,
               "answer": 2,
-              "explanation": "第5段落: 同じ手法が、不要なサブスクを払い続けさせることなどに使われうると批判者は懸念している＝2。3 は前半は正しいが、第4段落「多くは雇用主が決めた低い拠出率のまま」に反する。4 は第6段落「選択肢を中立に示す方法はない」と逆。"
+              "explanation": "第6段落: 同じ手法が、不要なサブスクを払い続けさせることなどに使われうると批判者は懸念している＝2。3 は前半は正しいが、第5段落「多くは雇用主が決めた低い拠出率のまま」に反する。4 は第7段落「選択肢を中立に示す方法はない」と逆。"
             },
             {
               "id": "m29",
@@ -885,11 +885,11 @@
           "passage": {
             "label": "(44)",
             "paragraphs": [
-              "In a famous experiment, shoppers at a grocery store were offered free samples of jam. On some days the display contained six flavors; on others, twenty-four. The larger display attracted more visitors, but shoppers who saw only six flavors were far more likely to buy a jar. The researchers suggested that too many options can make choosing feel so difficult that people put off the decision altogether. Later studies, however, have found the effect only under certain conditions, such as when the options are hard to compare or when shoppers have no clear preference to begin with. When people already know what they like, a wide selection seems to do little harm."
+              "In a famous experiment, shoppers at a grocery store were offered free samples of jam. At some times the display contained six flavors; at others, twenty-four. The larger display attracted more visitors, but shoppers who saw only six flavors were far more likely to buy a jar. The researchers suggested that too many options can make choosing feel so difficult that people put off the decision altogether. Later studies, however, have found the effect only under certain conditions, such as when the options are hard to compare or when shoppers have no clear preference to begin with. When people already know what they like, a wide selection seems to do little harm."
             ],
             "source": "[Original passage written for this mock exam]",
             "translation": [
-              "ある有名な実験で、食料品店の買い物客にジャムの無料の試食が提供された。陳列するジャムは、ある日は6種類、別の日は24種類だった。種類の多い陳列のほうが多くの客を引きつけたが、6種類しか見なかった客のほうが、ジャムを一瓶買う割合ははるかに高かった。研究者は、選択肢が多すぎると、選ぶことがあまりに難しく感じられ、人は決定そのものを先延ばしにしてしまうのではないかと述べた。しかし、その後の研究では、この効果は、選択肢どうしの比較が難しいときや、買い物客にもともとはっきりした好みがないときなど、特定の条件のもとでしか見つかっていない。自分の好みがすでに分かっているときには、品ぞろえが豊富でもほとんど害はないようだ。"
+              "ある有名な実験で、食料品店の買い物客にジャムの無料の試食が提供された。陳列するジャムは、あるときは6種類、別のときは24種類だった。種類の多い陳列のほうが多くの客を引きつけたが、6種類しか見なかった客のほうが、ジャムを一瓶買う割合ははるかに高かった。研究者は、選択肢が多すぎると、選ぶことがあまりに難しく感じられ、人は決定そのものを先延ばしにしてしまうのではないかと述べた。しかし、その後の研究では、この効果は、選択肢どうしの比較が難しいときや、買い物客にもともとはっきりした好みがないときなど、特定の条件のもとでしか見つかっていない。自分の好みがすでに分かっているときには、品ぞろえが豊富でもほとんど害はないようだ。"
             ]
           },
           "questions": [
@@ -1160,7 +1160,8 @@
               "maintenance"
             ],
             "persist": [
-              "persistence"
+              "persistence",
+              "persistency"
             ],
             "revise": [
               "revision",
@@ -1200,7 +1201,8 @@
               "category": "noun-form",
               "points": 3,
               "answer": [
-                "persistence"
+                "persistence",
+                "persistency"
               ],
               "explanation": "their + 名詞。persist → persistence「粘り強さ」（-ance ではなく -ence）。直後の determination と対応。"
             },

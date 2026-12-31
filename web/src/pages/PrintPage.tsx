@@ -1,4 +1,4 @@
-import { printWhenFontsReady } from "../fonts";
+import { isHomeScreenApp, PrintButton } from "../components/PrintButton";
 import { useSerifFont } from "../fonts";
 import { useEffect, useState, type ReactNode } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
@@ -52,6 +52,8 @@ export function PrintPage() {
   if (exam.error) return <div className="container"><p className="error">{exam.error}</p></div>;
   if (!exam.data) return <div className="container"><p className="muted">読み込み中…</p></div>;
   const e = exam.data;
+  // ホーム画面のアプリでは、できあがった PDF を共有する。用紙や中身は選べない
+  const app = isHomeScreenApp();
   const toggle = (p: Part) =>
     setParts((s) => {
       const n = new Set(s);
@@ -65,26 +67,24 @@ export function PrintPage() {
       <style>{pageCss(paper, large)}</style>
       <div className="print-toolbar no-print">
         <Link to={`/exams/${id}`} className="btn" style={{ minHeight: 36 }}>←</Link>
-        <label>
+        {!app && <label>
           用紙
           <select value={paper} onChange={(ev) => setPaper(ev.target.value as Paper)}>
             <option value="A4">A4</option>
             <option value="B5">B5</option>
           </select>
-        </label>
+        </label>}
         <label>
           <input type="checkbox" checked={large} onChange={() => setLarge((v) => !v)} /> 文字を大きく
         </label>
-        {PARTS.map(([k, label]) => (
+        {!app && PARTS.map(([k, label]) => (
           <label key={k}>
             <input type="checkbox" checked={parts.has(k)} onChange={() => toggle(k)} /> {label}
           </label>
         ))}
-        <button className="btn btn-primary" onClick={printWhenFontsReady} style={{ marginLeft: "auto" }}>
-          印刷 / PDFで保存
-        </button>
+        <PrintButton pdf={`${id}${large ? "-large" : ""}`} />
         <span className="small muted" style={{ width: "100%" }}>
-          印刷ダイアログで送信先を「PDFに保存」にするとPDFになります。「ヘッダーとフッター」はオフ、倍率は100%を推奨（Chrome / Edge 推奨）。
+          {app ? "表紙・問題・解答用紙が入った A4 の PDF です。共有の画面で「プリント」か「“ファイル”に保存」を選びます。" : <>印刷ダイアログで送信先を「PDFに保存」にするとPDFになります。「ヘッダーとフッター」はオフ、倍率は100%を推奨（Chrome / Edge 推奨）。</>}
         </span>
       </div>
       <div className="print-stage" data-testid="print-stage">

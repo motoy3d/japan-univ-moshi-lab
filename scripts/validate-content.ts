@@ -7,6 +7,7 @@ import { allQuestions, normalizeWritten } from "../shared/scoring";
 import { CATEGORY_LABELS } from "../shared/types";
 import { ADMISSIONS } from "../content/admissions";
 import { findExam } from "../content/index";
+import { loadReviews, solvedCount, unreviewed } from "./review-lib";
 
 let errors = 0;
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -241,6 +242,11 @@ for (const exam of EXAMS) {
             fail(exam.id, `${q.id}: 本文に記述の空所 {{w:${q.label}}} が見つからない`);
         }
         if (!q.explanation) fail(exam.id, `${q.id}: 解説がない`);
+        // 解説で同じ選択肢番号を二度挙げている = 正解の位置を入れ替えたときの番号の直し漏れ（「3 に同意するはず。…3 は逆」）
+        if (q.kind === "mark" && choices?.length === 4) {
+          const cited = [...q.explanation.matchAll(/(?<![0-9０-９第年（(\-,.])([1-4])(?=(?:・[1-4])*(?: ?[はがのを]|。| に| と))/g)].map((m) => m[1]);
+          if (new Set(cited).size !== cited.length) fail(exam.id, `${q.id}: 解説の選択肢番号が重複している（${cited.join(",")}）`);
+        }
         if (q.figure && !fs.existsSync(path.join(here, "../web/public", q.figure.src))) fail(exam.id, `${q.id}: 図 ${q.figure.src} が web/public にない`);
         if (q.figure && !q.figure.alt) fail(exam.id, `${q.id}: 図の説明（alt）がない`);
         if (!(q.category in CATEGORY_LABELS)) fail(exam.id, `${q.id}: 未定義の分野 ${q.category}`);
@@ -279,6 +285,17 @@ for (const exam of EXAMS) {
   if (four.length >= 20 && counts.some((c) => c === 0 || c / four.length > 0.4))
     fail(exam.id, `正解の位置が偏っている（1〜4: ${counts.join(" / ")}）`);
   console.log(`✓ ${exam.id}: マーク ${qs.filter((q) => q.kind === "mark").length} 問 / 記述 ${qs.filter((q) => q.kind === "write").length} 問 / ${total} 点`);
+}
+// 確認の記録: 一問ずつ確かめた印がない設問、確かめたあとで中身が変わった設問があれば公開させない
+{
+  let n = 0, solved = 0;
+  for (const exam of EXAMS) {
+    const r = loadReviews(exam.id);
+    for (const { item, reason } of unreviewed(exam, r)) fail(exam.id, `${item.question.id}: ${reason}。npm run review -- show ${exam.id} で読んで確かめ、sign で印を付ける`);
+    n += allQuestions(exam).length;
+    solved += solvedCount(exam, r);
+  }
+  console.log(`  全${n}問のうち、正解を知らない解答者の答えと一致を確かめたもの: ${solved}問`);
 }
 // 模試と大問演習の重複: 同じ英文（本文・選択肢）が別の試験に出ていないか（演習で解いた英文が模試に再掲されると初見でなくなる）
 {

@@ -33,9 +33,10 @@
 
 1. 指摘が正しいか、`docs/authoring/README.md` の5章（曖昧さの点検）の観点で確かめる。
 2. 原稿（`scripts/build-keio-shogaku-NN.py` や `scripts/build-keio-shogaku-practice.py`）を直し、スクリプトを実行して JSON を作り直す。
-3. `npm run validate`、`npm test` を通し、コミットしてデプロイする（GitHub Actions の deploy）。
-4. 過去の受験の採点は、提出時点のままで自動では採点し直さない。正解そのものが誤っていた場合は、結果画面に注記を出すか、受験者数が少なければ個別に案内する。
-5. 誤りの内容と直し方を `docs/quality/` のその回のレポートに追記する（次の作問で同じ誤りを防ぐため）。
+3. 直した設問は未確認に戻り、そのままでは公開できない。`npm run review -- show <模試ID>` で読んで確かめ、`npm run review -- sign <模試ID> "確認者" <設問ID>` で印を付ける（[作問の手順書](authoring/README.md) 5章）。
+4. `npm run validate`、`npm test` を通し、コミットしてデプロイする（GitHub Actions の deploy）。
+5. 過去の受験の採点は、提出時点のままで自動では採点し直さない。正解そのものが誤っていた場合は、結果画面に注記を出すか、受験者数が少なければ個別に案内する。
+6. 誤りの内容と直し方を `docs/quality/` のその回のレポートに追記する（次の作問で同じ誤りを防ぐため）。
 
 ## 障害対応
 

@@ -33,51 +33,51 @@ q1 = [
         "The more completely people are protected, the less careful they tend to be, which makes protection more expensive.",
         "People who are protected by insurance are usually dishonest about the losses they report.",
         "Careful people cannot afford insurance because premiums are based on the average risk.",
-    ], 2, "保険で守られるほど、保険を手頃な価格に保つのに必要な『用心深さ』が損なわれる、という意味。2 が一致。1 は保険会社側の話にすり替えている。3 は直前の The insured need not be dishonest と矛盾。4 は第3段落の逆選択の説明で、下線部（モラルハザード）とは別の問題。",
+    ], 2, "保険で守られるほど、保険を手頃な価格に保つのに必要な『用心深さ』が損なわれる、という意味。{c2} が一致。{c1} は保険会社側の話にすり替えている。{c3} は直前の The insured need not be dishonest と矛盾。{c4} は{p:this process of adverse selection}の逆選択の説明で、下線部（モラルハザード）とは別の問題。",
           "Which one of the following best explains underlined (5)?"),
     uline(6, [
         "Insurers can now observe the behavior of their customers as completely as the customers themselves can.",
         "Deductibles are more effective than inspections in preventing careless behavior by policyholders.",
         "The tools used by insurers reduce the problems caused by unequal information without removing them.",
         "Customers find these devices so inconvenient that many of them refuse to buy insurance at all.",
-    ], 3, "asymmetry は保険会社と加入者の情報の差（非対称性）。どの工夫もその差をなくすのではなく『我慢できる程度にする』だけ、という意味なので 3。1 は eliminates を否定している下線部と矛盾。2 は工夫どうしの優劣で、本文にない。4 は本文にない。",
+    ], 3, "asymmetry は保険会社と加入者の情報の差（非対称性）。どの工夫もその差をなくすのではなく『我慢できる程度にする』だけ、という意味なので {c3}。{c1} は eliminates を否定している下線部と矛盾。{c2} は工夫どうしの優劣で、本文にない。{c4} は本文にない。",
           "What does the author mean by underlined (6)?"),
     uline(7, [
         "they have deliberately hidden information about their health from insurers",
         "detailed data now reveal their risks, even though they have done nothing careless",
         "insurers have punished them for driving too fast or for exercising too little",
         "they have failed to read the terms of their insurance policies carefully",
-    ], 2, "legible（読み取れる）は、遺伝・住む地域・職業などのデータによって危険が『見えるようになった』こと。不注意にふるまったからではない、と明言しているので 2。1 は隠しているのではなく逆に見えてしまう話。3 はふるまいによる値上げで、not because they have behaved imprudently と矛盾。4 は本文にない。",
+    ], 2, "legible（読み取れる）は、遺伝・住む地域・職業などのデータによって危険が『見えるようになった』こと。不注意にふるまったからではない、と明言しているので {c2}。{c1} は隠しているのではなく逆に見えてしまう話。{c3} はふるまいによる値上げで、not because they have behaved imprudently と矛盾。{c4} は本文にない。",
           "Underlined (7) suggests that some people may lose access to insurance because ___."),
     detail("According to the passage, how does adverse selection differ from moral hazard?", [
         "Adverse selection concerns what the insurer cannot know before a contract is made, while moral hazard concerns changes in behavior once a person is insured.",
         "Adverse selection affects only health insurance, whereas moral hazard affects every kind of insurance equally.",
         "Adverse selection results from the dishonesty of customers, while moral hazard results from the carelessness of insurers.",
         "Adverse selection can be solved by deductibles alone, whereas moral hazard can be solved only by compulsory insurance.",
-    ], 1, "第2段落は加入後にふるまいが変わる問題（モラルハザード）、第3段落は契約前に保険会社が知り得ない情報の問題（逆選択）。1 が一致。2 は本文にない。3 は「加入者は不正直である必要はない」と矛盾し、保険会社の不注意の話でもない。4 は、強制加入は逆選択への対策として述べられており、対応が逆。"),
+    ], 1, "{p:refer to this phenomenon as moral hazard}は加入後にふるまいが変わる問題（モラルハザード）、{p:this process of adverse selection}は契約前に保険会社が知り得ない情報の問題（逆選択）。{c1} が一致。{c2} は本文にない。{c3} は「加入者は不正直である必要はない」と矛盾し、保険会社の不注意の話でもない。{c4} は、強制加入は逆選択への対策として述べられており、対応が逆。"),
     detail("Which one of the following is NOT mentioned in the passage as a way in which insurers deal with hidden behavior or hidden risk?", [
         "Requiring policyholders to pay part of any loss themselves.",
         "Offering lower premiums to customers who have made no claims.",
         "Letting customers choose between policies with different deductibles.",
         "Refusing to insure anyone who has made a claim in the past.",
-    ], 4, "第4段落に、自己負担（deductibles, co-payments）、無事故の記録に報いる保険料、価格と補償の組み合わせの違う保険から選ばせること、が挙がっている。過去に保険金を請求した人を一切引き受けない、という方法は述べられていないので 4。"),
+    ], 4, "{p:Deductibles and co-payments oblige}に、自己負担（deductibles, co-payments）、無事故の記録に報いる保険料、価格と補償の組み合わせの違う保険から選ばせること、が挙がっている。過去に保険金を請求した人を一切引き受けない、という方法は述べられていないので {c4}。"),
     title([
         "The Ancient Origins of Maritime Insurance",
         "How Technology Will Make Insurance Unnecessary",
         "Hidden Information and the Limits of Insurance",
         "Why Compulsory Insurance Should Be Abolished",
-    ], 3, "保険が抱える二つの情報の問題（モラルハザード・逆選択）、その対策、強制加入、そして新しい技術で情報が増えると別の排除が生まれるという逆説まで、『見えない情報』と保険の限界を一貫して論じている。3 が全体を表す。1 は第1段落の一部。2 は技術が保険を不要にするとは言っておらず、むしろ『集めること』の意味が失われる懸念。4 は筆者の主張ではない（強制加入の是非は経済学だけでは決められないと述べている）。"),
+    ], 3, "保険が抱える二つの情報の問題（モラルハザード・逆選択）、その対策、強制加入、そして新しい技術で情報が増えると別の排除が生まれるという逆説まで、『見えない情報』と保険の限界を一貫して論じている。{c3} が全体を表す。{c1} は{p:merchants trading across the Mediterranean}の一部。{c2} は技術が保険を不要にするとは言っておらず、むしろ『集めること』の意味が失われる懸念。{c4} は筆者の主張ではない（強制加入の是非は経済学だけでは決められないと述べている）。"),
 ]
 sections.append(long_section("I", 1, 10, p1, ["deductible （保険の）免責額、自己負担額", "premium 保険料", "legible 読み取れる"], q1))
 
 # ───────────────────────── II 長文・物語／歴史（氷の交易） ─────────────────────────
 p2 = [
-    "In 1805, a young man from a well-to-do Boston family began to take seriously an idea that most of his acquaintances {{b:11}} as a joke. Frederic Tudor proposed to cut ice from the frozen ponds of New England, pack it into the holds of ships, and sell it in the Caribbean, where the heat lasted all year and ice was almost unknown. To the people of Boston, ice was a nuisance to be cleared from doorsteps, not a product that anyone would pay for. He was only in his early twenties and had little experience of business. Tudor saw it differently. Ice cost almost nothing to produce, and in the right place, he believed, it might be worth a great deal.",
+    "In 1805, a young man from a well-to-do Boston family began to take seriously an idea that most of his acquaintances {{b:11}} as a joke. Frederic Tudor proposed to cut ice from the frozen ponds of New England, pack it into the holds of ships, and sell it in the Caribbean, where the heat lasted all year and ice was almost unknown. To the people of Boston, ice was a nuisance to be cleared from doorsteps, not a product that anyone would pay for. Tudor, who was only in his early twenties and had little experience of business, saw it differently. Ice cost almost nothing to produce, and in the right place, he believed, it might be worth a great deal.",
     "His first voyage, in 1806, was a commercial disaster. A ship carrying his ice reached the island of Martinique, but Tudor had no place to store the cargo and no customers who knew what to do with it. Much of the ice melted while he tried to explain its uses, and the venture lost money. Years of further losses followed. Lenders refused to support him, and at one point his debts were so large that he was briefly held in a debtors' prison. {{u:14|Most of his contemporaries concluded that he had simply chosen the wrong thing to sell}}.",
     "Tudor, however, drew a different lesson. The problem, he decided, was not the product but everything around it. Ice could not be sold until buyers had somewhere to keep it, so he built insulated ice houses in the ports he supplied. It could not be sold until people wanted it, so he persuaded bartenders to serve cold drinks at the same price as warm ones, confident that customers who had tasted them would never want to go back. He experimented with ways of reducing melting at sea and eventually found that sawdust, a waste product that lumber mills were glad to give away, made a cheap and effective insulator. Each of these steps either lowered his costs or {{b:12}} his market, and by the 1820s the business had begun to show a profit.",
     "The supply side of the trade was transformed as well. Cutting ice by hand with saws and axes was slow, and it produced blocks of irregular size that were difficult to stack. In the mid-1820s, Nathaniel Wyeth, one of Tudor's suppliers, introduced a horse-drawn cutter that scored the frozen surface of a pond into a grid, allowing workers to split it into blocks of the same size. {{u:15|Uniform blocks could be packed tightly together, and tightly packed ice melted far more slowly}}. Within a few years the harvest had become something close to an industrial operation, employing large crews of seasonal workers on ponds across New England.",
     "The most remarkable demonstration of what the system could achieve came in 1833, when a ship loaded with New England ice sailed from Boston to Calcutta, a voyage of about four months that took it twice across the equator. A large part of the cargo survived the journey, and its arrival caused a sensation among residents of a city that had never had a reliable supply of ice. For decades afterward, ice from Massachusetts was a regular import in India.",
-    "By the middle of the century, ice had changed from a luxury into something close to a necessity in many American cities. Households kept perishable food in wooden iceboxes; brewers used ice to make beer in summer; and railroad cars cooled with ice allowed meat and fruit to travel hundreds of miles to market. Fishing fleets packed their catch in ice so that it could be sold far from the coast, and hotels and hospitals came to depend on regular deliveries. The writer Henry David Thoreau, living beside Walden Pond in the 1840s, watched teams of laborers harvest its ice and {{b:13}} on the thought that water from his pond might end up in the glasses of people in distant tropical cities.",
+    "By the middle of the century, ice had changed from a luxury into something close to a necessity in many American cities. Households kept perishable food in wooden iceboxes; brewers used ice to make beer in summer; and before long, railroad cars cooled with ice would allow meat and fruit to travel hundreds of miles to market. Fishing fleets packed their catch in ice so that it could be sold far from the coast, and hotels and hospitals came to depend on regular deliveries. The writer Henry David Thoreau, living beside Walden Pond in the 1840s, watched teams of laborers harvest its ice and {{b:13}} on the thought that water from his pond might end up in the glasses of people in distant tropical cities.",
     "The natural ice trade did not last. Mechanical refrigeration, developed during the second half of the nineteenth century, allowed ice to be manufactured anywhere and in any season, and growing concern about pollution made consumers suspicious of ice cut from ponds near expanding towns. Ice companies tried for a time to compete by stressing the purity of their product, but the expense of cutting, storing, and shipping natural ice could not match the convenience of a machine. By the early twentieth century, the great harvests had largely come to an end. {{u:16|Yet the habits that Tudor had worked so hard to create outlived the industry that created them}}: the expectation of cold drinks in hot weather, fresh food carried over long distances, and kitchens organized around keeping things cool.",
 ]
 q2 = [
@@ -92,40 +92,40 @@ q2 = [
         "People believed Tudor should have sold his ice in Boston rather than in the Caribbean.",
         "People blamed the failure on the poor quality of the ice from New England.",
         "People suspected that Tudor had been cheated by the merchants of Martinique.",
-    ], 1, "the wrong thing to sell は『売る物の選び方を誤った』、つまり氷はそもそも商売にならないと考えた、ということ。直後の段落でテューダーは「問題は商品ではなくその周り」と別の教訓を引き出しており、それと対比されている。1 が一致。2・3・4 は本文にない。",
+    ], 1, "the wrong thing to sell は『売る物の選び方を誤った』、つまり氷はそもそも商売にならないと考えた、ということ。{p:was not the product but everything around it}でテューダーは「問題は商品ではなくその周り」と別の教訓を引き出しており、それと対比されている。{c1} が一致。{c2}・{c3}・{c4} は本文にない。",
           "What does the author mean by underlined (14)?"),
     uline(15, [
         "Blocks of the same size made it easier for sellers to calculate prices.",
         "Regular blocks reduced the amount of ice lost during storage and transport.",
         "Horse-drawn cutters made it possible to harvest ice in summer as well as winter.",
         "Bartenders preferred uniform blocks because they fit easily into glasses.",
-    ], 2, "形のそろった塊はすき間なく積めて、すき間なく積んだ氷は溶けにくい。つまり保管・輸送中に失う氷が減ったので 2。1・4 は本文にない。3 は冬の池の氷を切る話と矛盾。",
+    ], 2, "形のそろった塊はすき間なく積めて、すき間なく積んだ氷は溶けにくい。つまり保管・輸送中に失う氷が減ったので {c2}。{c1}・{c4} は本文にない。{c3} は冬の池の氷を切る話と矛盾。",
           "Which one of the following best explains why the change described in underlined (15) was important?"),
     uline(16, [
         "the ice industry continued to grow even after mechanical refrigeration was invented",
         "consumers stopped wanting cold drinks once natural ice was no longer sold",
         "the demand that the ice trade had created continued after the trade itself disappeared",
         "Tudor's company later became one of the largest makers of refrigerators",
-    ], 3, "テューダーが苦心して作り出した習慣（暑いときの冷たい飲み物、遠くから運ぶ新鮮な食品など）は、天然氷の産業がなくなった後も残った、という意味。3 が一致。1 は「長くは続かなかった」と矛盾、2 は逆、4 は本文にない。",
+    ], 3, "テューダーが苦心して作り出した習慣（暑いときの冷たい飲み物、遠くから運ぶ新鮮な食品など）は、天然氷の産業がなくなった後も残った、という意味。{c3} が一致。{c1} は「長くは続かなかった」と矛盾、{c2} は逆、{c4} は本文にない。",
           "Underlined (16) suggests that ___."),
     detail("According to the passage, why did Tudor's first voyage fail?", [
         "The ice melted because the ship took much longer than expected to reach Martinique.",
         "There was nowhere to store the ice, and no one there knew how to use it.",
         "The authorities in Martinique did not allow ice to be brought onto the island.",
         "Bartenders refused to serve cold drinks at the same price as warm ones.",
-    ], 2, "第2段落 Tudor had no place to store the cargo and no customers who knew what to do with it と一致する 2。1・3 は本文にない。4 は後にテューダーが取った対策の話で、しかもバーテンダーが拒んだとは書かれていない。"),
+    ], 2, "{p:no place to store the cargo} Tudor had no place to store the cargo and no customers who knew what to do with it と一致する {c2}。{c1}・{c3} は本文にない。{c4} は後にテューダーが取った対策の話で、しかもバーテンダーが拒んだとは書かれていない。"),
     detail("Which one of the following is NOT mentioned in the passage as something Tudor did to develop his business?", [
         "He built insulated storage houses in the ports he supplied.",
         "He encouraged bartenders to offer cold drinks to their customers.",
         "He used sawdust to reduce the melting of ice at sea.",
         "He cut his prices below those of his competitors.",
-    ], 4, "第3段落に、断熱した氷室の建設、バーテンダーへの働きかけ、おがくずによる断熱が挙がっている。競争相手より安く売ったという記述はないので 4。"),
+    ], 4, "{p:persuaded bartenders to serve cold drinks}に、断熱した氷室の建設、バーテンダーへの働きかけ、おがくずによる断熱が挙がっている。競争相手より安く売ったという記述はないので {c4}。"),
     detail("Which one of the following is true according to the passage?", [
         "The voyage to Calcutta in 1833 crossed the equator twice.",
         "Wyeth discovered that sawdust could be used to keep ice from melting.",
         "Thoreau worked as one of the laborers who harvested ice at Walden Pond.",
         "Natural ice remained in common use in American cities until the late twentieth century.",
-    ], 1, "第5段落 a voyage of about four months that took it twice across the equator と一致する 1。2 のおがくずを見つけたのはテューダーで、ワイエスは馬で引く切断機。3 のソローは作業を『見ていた』のであって働いてはいない。4 は「20世紀初めまでに大規模な採氷はほぼ終わった」と矛盾。"),
+    ], 1, "{p:took it twice across the equator} a voyage of about four months that took it twice across the equator と一致する {c1}。{c2} のおがくずを見つけたのはテューダーで、ワイエスは馬で引く切断機。{c3} のソローは作業を『見ていた』のであって働いてはいない。{c4} は「20世紀初めまでに大規模な採氷はほぼ終わった」と矛盾。"),
 ]
 sections.append(long_section("II", 11, 19, p2, ["hold （船の）船倉", "debtors' prison 債務者監獄", "score 刻み目をつける", "perishable 腐りやすい"], q2))
 
@@ -151,46 +151,46 @@ q3 = [
         "People in enclosed offices had talked to each other far more often than they were willing to admit.",
         "Companies removed walls because their employees preferred to work alone in silence.",
         "Glass meeting rooms have made communication between departments easier than before.",
-    ], 1, "壁をなくしても会話は増えず、むしろ減った。人を隔てていたのは壁ではなかった、という意味なので 1。2 の『認めたがらない』は本文にない。3 は壁をなくした理由として述べられておらず、4 は本文にない。",
+    ], 1, "壁をなくしても会話は増えず、むしろ減った。人を隔てていたのは壁ではなかった、という意味なので {c1}。{c2} の『認めたがらない』は本文にない。{c3} は壁をなくした理由として述べられておらず、{c4} は本文にない。",
           "What does the author mean by underlined (23)?"),
     uline(24, [
         "employees spend most of their time at the office talking instead of working",
         "employees complete demanding tasks outside normal hours or away from the office",
         "managers now require employees to work longer hours than they did in the past",
         "employees prefer to work in cafés because the coffee is better than at the office",
-    ], 2, "直前の「難しい仕事を片づけたい日は、早く来る・遅く残る・在宅で働く」の言い換え。オフィスが想定していない時間と場所で本当の仕事をしている、ということなので 2。1 は言い過ぎ、3 は本文にない（社員が自分でそうしている）、4 は本文にない。",
+    ], 2, "直前の「難しい仕事を片づけたい日は、早く来る・遅く残る・在宅で働く」の言い換え。オフィスが想定していない時間と場所で本当の仕事をしている、ということなので {c2}。{c1} は言い過ぎ、{c3} は本文にない（社員が自分でそうしている）、{c4} は本文にない。",
           "Underlined (24) suggests that ___."),
     uline(25, [
-        "employees should pay for the use of quiet rooms out of their own salaries",
-        "attention can be measured as precisely as the cost of office space",
-        "such designs recognize that the ability to concentrate is valuable enough to justify extra cost",
-        "expensive equipment deserves more protection than employees' concentration",
-    ], 3, "割高でも集中を守る設計にするのは、『注意力はお金をかける価値のある資源だ』と扱っているから。3 が一致。1 は本文にない。2 は測定の話で本文にない。4 は直後の文が批判している考え方で、筆者の主張とは逆。",
+        "Employees should pay for the use of quiet rooms out of their own salaries.",
+        "Attention can be measured as precisely as the cost of office space.",
+        "Such designs recognize that the ability to concentrate is valuable enough to justify extra cost.",
+        "Expensive equipment deserves more protection than employees' concentration.",
+    ], 3, "割高でも集中を守る設計にするのは、『注意力はお金をかける価値のある資源だ』と扱っているから。{c3} が一致。{c1} は本文にない。{c2} は測定の話で本文にない。{c4} は直後の文が批判している考え方で、筆者の主張とは逆。",
           "Which one of the following best explains underlined (25)?"),
     detail("According to the author, what is the real reason why open-plan offices have become so common?", [
         "They encourage spontaneous conversations that produce new ideas.",
         "They remove the visible symbols of hierarchy within companies.",
         "They cost companies much less than private offices do.",
         "Employees prefer them to enclosed offices once they have tried them.",
-    ], 3, "第1段落末で「最後の利点（安さ）のほうが前の二つよりずっとよく人気を説明する」と述べ、最終段落でも If the real reason is cost と繰り返している。3 が一致。1・2 は筆者が疑っている表向きの理由。4 は本文にない。"),
+    ], 3, "{p:explains its popularity far better}末で「最後の利点（安さ）のほうが前の二つよりずっとよく人気を説明する」と述べ、{p:If the real reason is cost}でも If the real reason is cost と繰り返している。{c3} が一致。{c1}・{c2} は筆者が疑っている表向きの理由。{c4} は本文にない。"),
     detail("How does the author respond to the argument that open offices make workplaces more equal?", [
         "The author dismisses it entirely as a story invented by managers.",
         "The author admits there is something in it but argues that being visible affects junior and senior staff differently.",
         "The author agrees that open offices have removed hierarchy from the workplace.",
         "The author argues that equality matters less to employees than salary does.",
-    ], 2, "There is something to this argument. と一部認めたうえで、常に見られることは、個室を予約できる上級幹部と、できない若手とで経験がまったく違うと述べる。2 が一致。1 は極端。3 は「中身はそのまま残す」と矛盾。4 は本文にない。"),
+    ], 2, "There is something to this argument. と一部認めたうえで、常に見られることは、個室を予約できる上級幹部と、できない若手とで経験がまったく違うと述べる。{c2} が一致。{c1} は極端。{c3} は「中身はそのまま残す」と矛盾。{c4} は本文にない。"),
     detail("Which one of the following does the author NOT suggest?", [
         "Some teams benefit from working closely together.",
         "Companies can protect certain hours of the day from interruptions.",
         "Every company should return to giving employees private offices.",
         "An interruption can affect concentration for longer than the interruption itself lasts.",
-    ], 3, "第5段落冒頭 None of this means that every company should return to private offices. と明言しているので 3 は筆者の主張ではない。1 は第5段落、2 は第6段落、4 は第3段落の内容。"),
+    ], 3, "{p:every company should return to private offices}冒頭 None of this means that every company should return to private offices. と明言しているので {c3} は筆者の主張ではない。{c1} は{p:A small team racing to meet}、{c2} は{p:protect certain hours of the day}、{c4} は{p:a cost that outlasts the distraction itself}の内容。"),
     title([
         "A Short History of Office Architecture",
         "How Open Offices Encourage Collaboration",
         "Why Every Employee Should Work from Home",
         "The Open Office: A Saving That Costs More Than It Seems",
-    ], 4, "オープンオフィスの本当の理由は安さで、協働・平等という表向きの利点は疑わしく、集中が損なわれる見えない損失がある、という主張。4 が全体を表す。1 は歴史の話ではなく、2 は筆者が否定する考え方、3 は筆者の主張ではない（在宅は社員の対処の一例）。"),
+    ], 4, "オープンオフィスの本当の理由は安さで、協働・平等という表向きの利点は疑わしく、集中が損なわれる見えない損失がある、という主張。{c4} が全体を表す。{c1} は歴史の話ではなく、{c2} は筆者が否定する考え方、{c3} は筆者の主張ではない（在宅は社員の対処の一例）。"),
 ]
 sections.append(long_section("III", 20, 29, p3, ["cubicle （仕切られた）小部屋", "surveillance 監視"], q3))
 
@@ -217,7 +217,7 @@ sections.append(cloze_section([
     "Crowdfunding platforms allow anyone with an idea to ask the public for money. A designer who has invented a new kind of backpack, for example, can post a video describing the product and invite strangers to {{b:37}} money in advance in exchange for an early copy. If enough people contribute, the project goes ahead; if not, the money is returned. Supporters of this model argue that it gives inventors access to capital that banks and investors would never provide.",
     "Yet the arrangement places most of the risk on the people least able to {{b:38}} it. Backers are not investors: they receive no share of the profits if the product succeeds, and they have little legal protection if it fails. Studies of completed campaigns have found that many projects deliver their rewards late, and that some never deliver at all. Because platforms usually take a percentage of the money raised regardless of the outcome, they have limited {{b:39}} to examine projects carefully before they are launched.",
     "Crowdfunding also changes the relationship between maker and customer. Backers often feel a personal {{b:40}} to the projects they support, offering suggestions, spreading the word, and forgiving delays that they would never accept from an ordinary shop. This loyalty is valuable, but it can also be exploited. Creators who {{b:41}} the difficulty of manufacturing may continue to collect money long after it has become clear that the promised product cannot be made at the promised price.",
-    "None of this makes crowdfunding {{b:42}}. For small creative projects, such as an album or a short film, the model works well, and the risks are modest. But backers of more ambitious products would do well to remember that they are not shopping. They are lending money, without interest, to strangers, on the strength of a video.",
+    "None of this makes crowdfunding {{b:42}}. For small creative projects, such as an album or a short film, the model works well, and the risks are modest. But backers of more ambitious products would do well to remember that they are not shopping. They are handing over money in advance, with no guarantee of a return, to strangers, on the strength of a video.",
 ], [
     cloze(["plead", "pledge", "pluck", "please"], 2,
           "pledge money「お金（の拠出）を約束する」。完成前に、早期の製品と引き換えにお金を出すと約束してもらう。plead（嘆願する）・pluck（摘む）・please（喜ばせる）は money を目的語にとって意味が通らない。"),
@@ -230,7 +230,7 @@ sections.append(cloze_section([
     cloze(["undertake", "undermine", "underestimate", "underline"], 3,
           "underestimate the difficulty「困難さを過小評価する」。製造の難しさを甘く見た作り手が、約束の価格で作れないと分かった後もお金を集め続ける。undertake（引き受ける）・undermine（損なう）・underline（強調する）は the difficulty と組み合わせて文脈に合わない。"),
     cloze(["worthwhile", "worthless", "priceless", "invaluable"], 2,
-          "None of this makes crowdfunding worthless.「だからといって無価値になるわけではない」。直後に「小さな創作プロジェクトではうまく機能する」と続く。worthwhile・invaluable（非常に価値がある）・priceless では『価値がないわけではない』の否定にならず、前段落の批判ともつながらない。"),
+          "None of this makes crowdfunding worthless.「だからといって無価値になるわけではない」。直後に「小さな創作プロジェクトではうまく機能する」と続く。worthwhile・invaluable（非常に価値がある）・priceless では『価値がないわけではない』の否定にならず、{p:Creators who}の批判ともつながらない。"),
 ]))
 
 # ───────────────────────── VI 短文の内容推測 ─────────────────────────
@@ -240,25 +240,25 @@ sections.append(short_section([
       "The way a choice is set up can strongly affect what people end up doing.",
       "Most people in Europe are opposed to organ donation for religious reasons.",
       "Requiring people to sign up actively is the most effective way to increase donations."],
-     2, "考え方は似ているのに、何もしない人がどちらに数えられるか（初期設定）で登録率が大きく違う。選択の仕組み方が人の行動を大きく左右すると推測できる 2。1 は「意見は似ている」と矛盾。3 は本文にない。4 は自分で登録する方式の国のほうが率が低いので逆。"),
+     2, "考え方は似ているのに、何もしない人がどちらに数えられるか（初期設定）で登録率が大きく違う。選択の仕組み方が人の行動を大きく左右すると推測できる {c2}。{c1} は「意見は似ている」と矛盾。{c3} は本文にない。{c4} は自分で登録する方式の国のほうが率が低いので逆。"),
     ("In 1950, a New York businessman founded a company that allowed members to eat at participating restaurants without paying cash. Instead, members signed for their meals, and the company paid the restaurants and sent members a single bill at the end of each month, which had to be paid in full. The early cards were made of cardboard and were accepted by only a small number of restaurants in the city. Restaurants paid the company a percentage of each bill, accepting the charge because members tended to spend more freely when they did not have to hand over money at the table.",
      ["Members of the early program could repay their bills over several years.",
       "The cards were accepted by most restaurants in New York from the start.",
       "Restaurants were willing to pay a fee because the system encouraged customers to spend more.",
       "The company earned its income mainly by charging interest to its members."],
-     3, "店が手数料を払ったのは、会員がその場で現金を渡さないとより気前よく使う傾向があったから。3 と一致。1 は「毎月全額を支払う」と矛盾。2 は「ごく少数の店」と矛盾。4 は収入源として店の手数料が書かれており、利息の話はない。"),
+     3, "店が手数料を払ったのは、会員がその場で現金を渡さないとより気前よく使う傾向があったから。{c3} と一致。{c1} は「毎月全額を支払う」と矛盾。{c2} は「ごく少数の店」と矛盾。{c4} は収入源として店の手数料が書かれており、利息の話はない。"),
     ("Online reviews are often treated as a simple measure of quality, but the way they are collected distorts the picture. People who are extremely pleased or extremely angry are far more likely to write a review than those whose experience was merely adequate, so the average rating reflects the most emotional customers rather than the typical one. Platforms add to the problem by displaying products with many reviews more prominently, which makes popular products more popular regardless of their merits. A shopper who wants a reliable judgment would do better to read the content of a few moderate reviews than to trust a star rating.",
      ["Star ratings are a dependable guide to the typical customer's experience.",
       "Products with the most reviews are usually the best products available.",
       "Platforms should stop displaying reviews altogether.",
       "Moderate reviews may tell shoppers more than the average rating does."],
-     4, "評価の平均は最も感情的な客を反映し、プラットフォームは人気をさらに強める。だから星の数より、中程度のレビューの中身を読むほうがよいと述べる。4 に同意するはず。1・2 は筆者が否定する見方、3 は本文にない（言い過ぎ）。"),
+     4, "評価の平均は最も感情的な客を反映し、プラットフォームは人気をさらに強める。だから星の数より、中程度のレビューの中身を読むほうがよいと述べる。{c4} に同意するはず。{c1}・{c2} は筆者が否定する見方、{c3} は本文にない（言い過ぎ）。"),
     ("Self-service checkouts were introduced in supermarkets with the promise of shorter lines and lower costs. In practice, they have shifted work from paid staff to customers, who now scan, bag, and solve problems with the machines themselves. Stores have also found that errors and theft are more common at these checkouts, and many now employ attendants to watch over them, which reduces the expected savings. Some customers like the speed and privacy; others resent doing unpaid labor for a company that once did it for them. The machines are neither the triumph nor the disaster they are sometimes said to be; they are a trade-off that stores should evaluate honestly.",
      ["Self-service checkouts are a trade-off whose costs and benefits should be judged honestly.",
       "Self-service checkouts have failed and should be removed from supermarkets.",
       "Customers universally prefer self-service checkouts to staffed ones.",
       "Self-service checkouts have eliminated the need for supermarket staff."],
-     1, "最後の文で「大成功でも大失敗でもなく、正直に評価すべき trade-off（得失の交換）だ」とまとめている。1 が主張。2 は disaster と言い過ぎ、3 は好き嫌いが分かれると矛盾、4 は監視の係員を雇っていると矛盾。"),
+     1, "最後の文で「大成功でも大失敗でもなく、正直に評価すべき trade-off（得失の交換）だ」とまとめている。{c1} が主張。{c2} は disaster と言い過ぎ、{c3} は好き嫌いが分かれると矛盾、{c4} は監視の係員を雇っていると矛盾。"),
 ]))
 
 # ───────────────────────── VII 記述：動詞の語形変化 ─────────────────────────
@@ -295,7 +295,7 @@ sections.append(noun_section([
     "Problems arise, however, when the commercial {{w:c}} behind a message is hidden. Posts by online influencers, for example, may look like personal recommendations even when a company has paid for them, and followers who trust the person may not realize that they are reading an advertisement. Regulators in many countries now require such posts to be clearly labeled. The rules have met {{w:d}} from some creators, who argue that labeling every post interferes with the {{w:e}} of a legitimate livelihood. Yet the requirement asks very little: it does not forbid paid posts, but simply asks that readers be told what they are reading.",
 ], list(VIII_FORMS), VIII_FORMS, [
     write("a", ["persuasion"], "a degree of + 名詞。persuade → persuasion「説得」。情報を伝えるだけでなく考えを変えさせることが目的、というコロン以下の説明と一致。", category="noun-form"),
-    write("b", ["deception"], "an act of + 名詞。deceive → deception「欺くこと」。明るい宣伝文句を『欺く行為』とは思わない。", category="noun-form"),
+    write("b", ["deception", "deceit"], "an act of + 名詞。deceive → deception「欺くこと」（deceit も可）。明るい宣伝文句を『欺く行為』とは思わない。", category="noun-form"),
     write("c", ["intention", "intent"], "the commercial + 名詞 + behind a message。intend → intention「意図」（intent も可）。広告であるという商業的な意図が隠されると問題になる。", category="noun-form"),
     write("d", ["resistance"], "meet resistance from ~「〜からの抵抗に遭う」。resist → resistance。", category="noun-form"),
     write("e", ["pursuit"], "the + 名詞 + of a livelihood。pursue → pursuit「追求・従事」。正当な生計の手段を追うことの妨げになる、という作り手の言い分。", category="noun-form"),

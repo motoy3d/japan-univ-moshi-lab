@@ -1168,10 +1168,14 @@ main.container { min-height: 100dvh; } /* フッターを最初から画面の�
 .tr-fill small { font-family: var(--font-en); font-size: 0.75em; font-weight: 400; margin-right: 0.15em; }
 .tr .uline { text-underline-offset: 2px; text-decoration-thickness: 0.8pt; }
 .tr .uline-no { font-family: var(--font-en); font-size: 0.75em; }
-.tr-notes { font-size: 8.5pt; color: #444; margin: 0 0 3mm 12mm; }
+.tr-notes { break-before: avoid; font-size: 8.5pt; color: #444; margin: 0 0 3mm 12mm; }
 .large-print .tr-en { font-size: 13pt; }
 .large-print .tr-ja { font-size: 12.5pt; }
 .large-print .tr-guide, .large-print .tr-notes, .large-print .tr-no { font-size: 11pt; }
 .print-tabs { display: inline-flex; gap: 4px; }
 .print-tabs .btn { min-height: 36px; padding: 4px 12px; }
 .print-tabs .btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+
+/* 印刷画面が開かないときの案内 */
+.print-help { width: 100%; font-size: 14px; padding: 10px 12px; border: 1px solid var(--accent); border-radius: 8px; background: var(--accent-soft); color: var(--ink); }
+.print-help ul { margin: 4px 0 8px; padding-left: 1.3em; }
