@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { BOT_GUARD, PHOTO_DAILY_LIMIT, route } from "../api/src/app";
+import { BOT_GUARD, LIMITS, PHOTO_DAILY_LIMIT, route } from "../api/src/app";
 import { MemoryRepo } from "../api/src/repo-memory";
 import { findExam } from "../content/index";
 import { allQuestions, isCorrect, normalizeWritten, scoreExam, stripAnswers } from "../shared/scoring";
@@ -177,6 +177,26 @@ test("意見・満足度: 入力を検証して保存", async () => {
   const saved = (repo as unknown as { data: { feedback: { text?: string }[] } }).data.feedback;
   assert.equal(saved.length, 2);
   assert.equal(saved[1].text!.length, 500);
+});
+
+test("お問い合わせ: 入力を検証して保存し、通知に失敗しても受け付ける。一覧は運営者だけ", async () => {
+  const repo = new MemoryRepo();
+  let notified = 0;
+  const services = { notifyContact: async () => { notified++; throw new Error("通知の失敗（テスト）"); } };
+  const good = { topic: "privacy", email: " a@example.com ", text: " 削除してください " };
+  const post = (body: unknown, ip?: string) => route(repo, "POST", "/api/contact", undefined, JSON.stringify(body), services, { ip });
+  for (const bad of [null, {}, { ...good, topic: "toString" }, { ...good, email: "a@b" }, { ...good, text: "  " }, { ...good, text: "x".repeat(2001) }])
+    assert.equal((await post(bad)).status, 400);
+  assert.equal(notified, 0);
+  for (let i = 0; i < LIMITS.contactPerIpPerDay; i++) assert.equal((await post(good, "192.0.2.1")).status, 200);
+  assert.equal((await post(good, "192.0.2.1")).status, 429);
+  assert.equal(notified, LIMITS.contactPerIpPerDay);
+
+  assert.equal((await route(repo, "GET", "/api/admin/contacts", undefined, undefined)).status, 401);
+  assert.equal((await route(repo, "GET", "/api/admin/contacts", "u1", undefined)).status, 403);
+  const list = (await route(repo, "GET", "/api/admin/contacts", "u1", undefined, {}, { admin: true })).body as { email: string; text: string }[];
+  assert.equal(list.length, LIMITS.contactPerIpPerDay);
+  assert.deepEqual([list[0].email, list[0].text], ["a@example.com", "削除してください"]);
 });
 
 test("撮影採点: ログイン必須・回数制限・この環境で使えないときは 503", async () => {

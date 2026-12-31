@@ -214,6 +214,22 @@ export const FEEDBACK_REASONS: Record<FeedbackReason, string> = {
   other: "その他",
 };
 
+/** お問い合わせの種類 */
+export type ContactTopic = "service" | "account" | "privacy" | "other";
+export const CONTACT_TOPICS: Record<ContactTopic, string> = {
+  service: "使い方・不具合",
+  account: "アカウント・ログイン",
+  privacy: "個人情報の開示・訂正・削除など",
+  other: "その他",
+};
+export interface ContactRequest {
+  topic: ContactTopic;
+  /** 返信先 */
+  email: string;
+  text: string;
+}
+export const CONTACT_TEXT_MAX = 2000;
+
 /** 撮影採点 */
 export interface PhotoJobRequest {
   examId: string;

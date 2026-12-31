@@ -7,6 +7,8 @@ for (const [name, path] of [
   ["模試の案内", "/exams/keio-shogaku-eigo-01"],
   ["受験画面", "/exams/keio-shogaku-eigo-p03/take"],
   ["紙の答えの入力", "/exams/keio-shogaku-eigo-01/take?mode=paper"],
+  ["お問い合わせ", "/contact"],
+  ["プライバシーポリシー", "/privacy"],
 ] as const) {
   test(`アクセシビリティ: ${name}`, async ({ page }) => {
     await page.goto(path);

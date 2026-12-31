@@ -2,6 +2,7 @@ import type { APIGatewayProxyEventV2WithJWTAuthorizer, APIGatewayProxyResultV2 }
 import { S3Client, PutObjectCommand } from "@aws-sdk/client-s3";
 import { InvokeCommand, LambdaClient } from "@aws-sdk/client-lambda";
 import { AdminDeleteUserCommand, CognitoIdentityProviderClient } from "@aws-sdk/client-cognito-identity-provider";
+import { PublishCommand, SNSClient } from "@aws-sdk/client-sns";
 import { route, type Services } from "./app";
 import { DynamoRepo } from "./repo-dynamo";
 import { clientIp } from "./client-ip";
@@ -30,8 +31,16 @@ function photoService(): Services["photo"] {
   };
 }
 const userPoolId = process.env.USER_POOL_ID;
+const contactTopicArn = process.env.CONTACT_TOPIC_ARN;
 const services: Services = {
   photo: photoService(),
+  notifyContact: contactTopicArn
+    ? async () => {
+        await new SNSClient({}).send(
+          new PublishCommand({ TopicArn: contactTopicArn, Subject: "Moshi Lab: new contact", Message: "お問い合わせが届きました。管理画面の「お問い合わせ」で確認してください。" }),
+        );
+      }
+    : undefined,
   deleteAccount: userPoolId
     ? async (username) => {
         await new CognitoIdentityProviderClient({}).send(new AdminDeleteUserCommand({ UserPoolId: userPoolId, Username: username }));

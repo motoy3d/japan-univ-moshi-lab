@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { api } from "../api";
 import { fmtDate, useAsync } from "../hooks";
-import { CATEGORY_LABELS, FEEDBACK_REASONS, type Category, type FeedbackReason } from "../../../shared/types";
+import { CATEGORY_LABELS, CONTACT_TOPICS, FEEDBACK_REASONS, type Category, type FeedbackReason } from "../../../shared/types";
 import type { AdminSummary, ItemStat } from "../../../api/src/admin";
 
 const pct = (v: number | null | undefined, d = 0) => (v == null ? "—" : `${(v * 100).toFixed(d)}%`);
@@ -13,7 +13,7 @@ const num = (v: number | null | undefined, d = 1) => (v == null ? "—" : v.toFi
 /** 検証の合格ライン（事業企画書「検証方針」と同じ値） */
 const TARGET = { secondAttemptRate: 0.3, ratingAvg: 4.0 };
 
-type Tab = "summary" | "exams" | "feedback" | "items";
+type Tab = "summary" | "exams" | "feedback" | "contacts" | "items";
 
 export function AdminPage() {
   const [tab, setTab] = useState<Tab>("summary");
@@ -22,7 +22,7 @@ export function AdminPage() {
     <>
       <h1>運営</h1>
       <div className="row admin-tabs" role="tablist">
-        {([["summary", "概要"], ["exams", "模試・演習別"], ["feedback", "意見"], ["items", "設問分析"]] as const).map(([k, label]) => (
+        {([["summary", "概要"], ["exams", "模試・演習別"], ["feedback", "意見"], ["contacts", "お問い合わせ"], ["items", "設問分析"]] as const).map(([k, label]) => (
           <button key={k} role="tab" aria-selected={tab === k} className={`chip ${tab === k ? "on" : ""}`} onClick={() => setTab(k)}>{label}</button>
         ))}
       </div>
@@ -30,6 +30,7 @@ export function AdminPage() {
       {tab === "summary" && summary.data && <Summary s={summary.data} />}
       {tab === "exams" && summary.data && <Exams s={summary.data} />}
       {tab === "feedback" && <Feedback />}
+      {tab === "contacts" && <Contacts />}
       {tab === "items" && summary.data && <Items s={summary.data} />}
       {!summary.data && !summary.error && <p className="muted">読み込み中…</p>}
     </>
@@ -127,6 +128,33 @@ function Feedback() {
         </table>
       </div>
       <p className="small muted">コメントは受験生が書いた文章です。個人情報が含まれていたら、外部に出さないでください。</p>
+    </>
+  );
+}
+
+function Contacts() {
+  const list = useAsync(() => api.adminContacts(), []);
+  if (list.error) return <p className="error">{list.error}</p>;
+  if (!list.data) return <p className="muted">読み込み中…</p>;
+  return (
+    <>
+      <div className="table-wrap">
+        <table className="table">
+          <thead><tr><th>日時</th><th>種類</th><th>返信先</th><th>内容</th></tr></thead>
+          <tbody>
+            {list.data.map((c, i) => (
+              <tr key={i}>
+                <td className="nowrap">{fmtDate(c.createdAt)}</td>
+                <td>{CONTACT_TOPICS[c.topic]}</td>
+                <td><a href={`mailto:${encodeURIComponent(c.email)}`}>{c.email}</a></td>
+                <td className="admin-text">{c.text}</td>
+              </tr>
+            ))}
+            {!list.data.length && <tr><td colSpan={4} className="muted">ありません</td></tr>}
+          </tbody>
+        </table>
+      </div>
+      <p className="small muted">返信はメールで行います。1年たつと自動で削除されます。</p>
     </>
   );
 }
