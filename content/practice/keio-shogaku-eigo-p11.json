@@ -190,7 +190,8 @@
               "maintenance"
             ],
             "persist": [
-              "persistence"
+              "persistence",
+              "persistency"
             ],
             "pronounce": [
               "pronunciation",
@@ -230,7 +231,8 @@
               "category": "noun-form",
               "points": 3,
               "answer": [
-                "persistence"
+                "persistence",
+                "persistency"
               ],
               "explanation": "What matters most is + 名詞。persist → persistence「粘り強さ」。直後の「数か月であきらめる人が多い」と対比。"
             },

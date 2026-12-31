@@ -37,7 +37,17 @@
           "endowment （生まれつきの）資質、資源",
           "congestion 混雑"
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "経済活動は、空間の中に目立って不均等に分布している。金融サービスは一握りの世界都市に、映画製作はロサンゼルスとムンバイのいくつかの地区に、半導体の設計はサンフランシスコの南の細長い一帯に集まっている。このような集中は、一見したところ不可解である。混雑した場所で事業を営む費用はかなりのものだからだ。土地は高く、賃金も高く、混雑のせいで移動のたびに遅れが生じる。こうした不利{{b:1|にもかかわらず}}、企業はかたくなに互いの近くに立地することを選び続けており、経済学者は、その理由を説明することにかなりの努力を注いできた。",
+          "古典的な答えは、アルフレッド・マーシャルが、1890年に初版が出た『経済学原理』の中で示した。マーシャルは、同じ産業の企業が近くにいることから得る三つの利点を挙げた。第一に、企業が集中すると、専門技能を持つ労働者の共通の市場が生まれる。雇用主は必要な労働力をすぐに見つけることができ、労働者は引っ越さずに勤め先を変えることができる。第二に、集まった企業は、一社だけでは支えることのできない、専門の供給業者の密なネットワークを支えている。第三に、これが最もとらえにくいのだが、知識は、近くにいる者どうしの間でより容易に広まる。マーシャルの印象的な言葉によれば、ある業界の秘訣は「もはや秘訣ではなくなり、{{u:5|いわば空気の中に漂っている}}」のである。",
+          "この三つの仕組みのうち、三つ目は、研究者の注目を最も集め、また、測定するのが最も難しいことが分かっている。アイデアは、ある人の頭から別の人の頭へと移るときにほとんど痕跡を残さないため、経済学者は間接的な証拠に頼らざるをえなかった。ある巧みな手法は、特許の引用を調べるものだ。発明者が先行する特許を引用するとき、その引用は、関連する研究がもともと集中していることを考慮に入れてもなお、近くで生まれた特許に不釣り合いに偏っている。{{b:2|総合すると}}、こうした発見は、知識は、今や見たところ容易に伝えられるにもかかわらず、かたくなに地域にとどまり続けていることを示唆している。",
+          "それに対して、最初の二つの仕組みは、もっと測定しやすい。労働市場の研究によれば、密な集積の中にいる労働者は、より頻繁に勤め先を変え、工場が閉鎖された後に長い失業に耐えることになる可能性が低い。それはまさに、代わりの雇用主がすぐ近くにいるからである。製造業の集まる地区についての研究も同じように、精密工具の製作者から試験所まで、専門の供給業者が、自分たちを支えられるだけの数の顧客がいるところならどこにでも集まってくることを、詳しく記録している。そうした供給業者は、今度は、新しい企業を設立する費用を引き下げる。起業家が、そうでなければ社内でまかなわなければならないサービスを、買うことができるからだ。言い換えれば、近くにいることの利点は互いに強め合い、それらが合わさった効果は、個々の部分の合計を大きく上回るかもしれないのである。",
+          "しかし、集積は、単に個々の企業が切り離された状態で比較検討する費用と利益の問題ではない。一つの企業が集積に立地すると決めるたびに、その集積は他の企業にとってより魅力的になるので、この過程は自らを強めていく。そして、歴史上のささいな偶然が、大きく長続きする結果をもたらすことがある。たまたまある産業で早くに一歩先んじた地域は、さらなる企業、労働者、供給業者を引きつけ、{{u:6|ついには、その優位が、生まれつきのどんな資質よりも、それ自体の規模によるところが大きくなる}}かもしれない。逆に、基礎的な条件に非常に恵まれた地域でも、最初の数社を引きつけることができなければ、集積がまったく育たないこともある。",
+          "この論理は、政府が、計画的に集積を作り出そうとするのを後押ししてきた。自らを強めていく過程を動き出させようと、補助金を出し、研究団地を建設し、有力な企業を誘致するのである。そのような取り組みの成績は、明らかにまちまちだ。計画的な集積の中には栄えたものもある{{b:3|が}}、多くは、よそでも成功していたはずの企業や、補助金が切れたとたんに出て行った企業が入居する、高価な建物以上のものをほとんど生み出していない。こうした政策を研究している経済学者は、熟練した労働者が十分にいることや、企業間に交流の文化があることなど、集積が成功する条件を上から作り出すのは難しいと警告している。",
+          "在宅勤務が増えたことで、集積は弱まると予測する人もいる。画面を通じて共同作業のできる労働者は、もはや雇用主の近くに住む必要がないからだ。今のところ、証拠はどちらともとれる。決まりきった情報処理のように、確かに分散した活動もある。しかし、最も革新的な産業は集中を続けており、主要都市の労働者に雇用主が支払う賃金の上乗せ分もなくなってはいない。通信が安くなって{{b:4|いるまさにその一方で}}、気軽な、予定外のやり取りの価値は、実は高まったのかもしれない。それは、技術が再現することに成功していない、唯一の交流の形だからである。",
+          "集積はまた、市場が十分に反映していない費用も伴う。集積が大きくなるにつれて、住宅は多くの住民にとって手の届かない値段になり、通勤時間は長くなり、豊かな地域とその国の他の地域との格差は広がる。{{u:7|集積を生産的にする力は、同時に、集積を人を締め出すものにもする}}のだ。この両面のどちらかを無視する政策は、おそらく期待外れに終わるだろう。成功している都市の成長を制限すれば、生産性が犠牲になるかもしれない。一方、住宅や交通に投資せずに成長を認めれば、その恩恵が、すでに不動産を所有している人々に移るだけかもしれない。"
+        ]
       },
       "groups": [
         {
@@ -215,7 +225,7 @@
       "instruction": "次の英文を読み、（11）〜（19）の設問について最も適切なものを選択肢 1〜4 から選び、その番号を解答用紙A（マークシート）の解答欄（11）〜（19）にマークしなさい。",
       "passage": {
         "paragraphs": [
-          "In the 1910s, a young American named Clarence Birdseye spent several years in Labrador, on the cold northeastern coast of Canada. Winter temperatures there could fall far below zero, and fresh food was scarce for months at a time. He had gone there to trade in furs, but he paid close attention to the way local people preserved their food through the long winters. When fish were pulled from holes in the ice, they froze almost {{b:11}} in the bitter air, and when they were thawed and cooked months later, they tasted nearly as fresh as on the day they were caught.",
+          "In the 1910s, a young American named Clarence Birdseye spent several years in Labrador, on the cold northeastern coast of what is now Canada. Winter temperatures there could fall far below zero, and fresh food was scarce for months at a time. He had gone there to trade in furs, but he paid close attention to the way local people preserved their food through the long winters. When fish were pulled from holes in the ice, they froze almost {{b:11}} in the bitter air, and when they were thawed and cooked months later, they tasted nearly as fresh as on the day they were caught.",
           "The observation mattered because frozen food at the time had a poor reputation. Commercial freezing was slow, and slow freezing allowed large ice crystals to form inside the food, damaging its structure so that it became soft and watery when thawed. Most people regarded frozen meat and fish as distinctly inferior, to be eaten only when nothing better was available. Birdseye realized that the difference lay in speed: {{u:14|food frozen very quickly formed only tiny crystals}}, which did far less damage.",
           "After returning to the United States, Birdseye began experimenting with machines that could reproduce the effect of the Arctic air. His first company failed, but in the mid-1920s he developed a method that {{b:12}} the process. Food was packed into cartons and pressed between metal plates cooled to very low temperatures, the plates drawing heat out of the food far faster than the cold air of an ordinary storehouse could. This froze it rapidly and in convenient flat blocks that could be stacked and shipped efficiently. In 1929 his business was bought by a large food company for a sum that made him wealthy.",
           "Producing frozen food, however, was only half the problem. Shops had no freezers in which to display it, and customers had no reason to trust it. When the new frozen foods were first offered for sale in 1930, in a group of stores in Springfield, Massachusetts, the company had to supply special display cabinets, and it {{b:13}} heavily in advertising to persuade shoppers that frozen peas and fish could be as good as fresh ones. Sales grew slowly at first. Few homes had refrigerators with space for frozen food, and the cabinets in the shops were expensive to buy and to run. {{u:15|The product, in other words, had arrived before the equipment needed to use it}}.",
@@ -229,7 +239,17 @@
           "harpoon 銛（もり）",
           "concentrate 濃縮物"
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "1910年代、クラレンス・バーズアイという若いアメリカ人が、現在のカナダの寒い北東の海岸にあるラブラドールで数年を過ごした。そこの冬の気温は零度をはるかに下回ることがあり、新鮮な食べ物は一度に何か月も乏しかった。彼は毛皮の取引をするためにそこへ行ったのだが、地元の人々が長い冬の間、食べ物を保存する方法に細かく注意を払った。氷に開けた穴から魚を引き上げると、魚は刺すように冷たい空気の中でほとんど{{b:11|瞬時に}}凍り、何か月も後に解凍して料理すると、とれたその日とほとんど変わらないほど新鮮な味がした。",
+          "この観察が重要だったのは、当時の冷凍食品が不評だったからである。商業的な冷凍は時間がかかり、ゆっくり凍らせると、食品の中に大きな氷の結晶ができて組織を傷め、解凍すると柔らかく水っぽくなった。ほとんどの人は、冷凍の肉や魚を明らかに劣ったもので、もっと良いものが手に入らないときにだけ食べるものだとみなしていた。バーズアイは、違いは速さにあるのだと気づいた。{{u:14|非常に速く凍らせた食品には、ごく小さな結晶しかできず}}、傷みがはるかに少なかったのだ。",
+          "アメリカに戻った後、バーズアイは、北極の空気の効果を再現できる機械の実験を始めた。最初の会社は失敗したが、1920年代の半ば、彼は冷凍の工程を{{b:12|一変させる}}方法を開発した。食品を厚紙の箱に詰め、非常に低い温度に冷やした金属板の間に挟んで押しつける。金属板は、普通の倉庫の冷たい空気よりもはるかに速く、食品から熱を奪った。これによって食品は急速に、しかも、効率よく積み重ねて出荷できる扱いやすい平たい塊の形で凍った。1929年、彼の事業は大手の食品会社に、彼を裕福にするほどの金額で買い取られた。",
+          "しかし、冷凍食品を生産することは、問題の半分にすぎなかった。店には、それを陳列する冷凍庫がなく、客には、それを信用する理由がなかった。1930年、この新しい冷凍食品がマサチューセッツ州スプリングフィールドのいくつかの店で初めて売り出されたとき、会社は専用の陳列ケースを提供しなければならず、また、冷凍のエンドウ豆や魚も生のものと同じくらい良いものでありうると買い物客に納得させるため、広告に多額の{{b:13|投資をした}}。売り上げは、最初はゆっくりとしか伸びなかった。冷凍食品を入れる場所のある冷蔵庫を持つ家庭はほとんどなく、店の陳列ケースは、買うのにも動かすのにも費用がかかった。{{u:15|言い換えれば、この製品は、それを使うのに必要な設備よりも先に世に出てしまったのだ}}。",
+          "第二次世界大戦が状況を変えた。軍事目的に金属が必要とされたため、缶詰食品は手に入りにくくなったが、冷凍食品は厚紙に詰めることができた。缶詰が配給制になったので、冷凍野菜のことなど考えたこともなかった多くの家庭が、初めてそれを試した。同時に、小さな冷凍室のついた冷蔵庫を手に入れる家庭が増え、戦後は、家庭用冷凍庫と大型スーパーマーケットの普及が、大衆市場を生み出した。1940年代に開発された冷凍の濃縮オレンジジュースは、戦後の商業的な大成功の一つとなり、まもなく冷凍の食事がそれに続いた。",
+          "バーズアイ自身は、とうの昔に別の計画に移っていた。彼は最終的に、電球から銛まで、さまざまなものについておよそ300の特許を持ち、1956年に亡くなるまで実験を続けた。しかし、自分が冷凍を発明したと主張したことは一度もなかった。寒い土地の人々は、何世紀も前からそれを行ってきたからである。{{u:16|彼の貢献は、普通の家庭が食べるものを変えられるほど速く、そして安く、それを行う方法だった}}。",
+          "技術史の研究者は、もっと広い論点を説明するために、彼の物語を使うことがある。発明が、それだけで成功することはめったにない。それは、支えとなる設備と習慣からなる仕組み全体に依存しており、その仕組みが発達するには何十年もかかることがある。冷凍食品に必要だったのは、急速な冷凍だけではない。冷蔵のトラックや鉄道車両、店の冷凍ケース、家庭の冷凍庫、そして、料理のしかたを変える意思のある客も必要だった。功績を認められるのはふつう、中心となる技術を考え出した個人だが、それを取り巻く仕組みを築くという、長く費用のかかる仕事は、すぐに名前を忘れられてしまう多くの人々によって行われるのである。",
+          "今日、冷凍用の野菜は、収穫されてから数時間以内に凍らせることが多く、輸送と保管に何日もかけた生の農産物よりも、特定のビタミンを多く保っているかもしれないと指摘する栄養学者もいる。バーズアイが思い描いた便利さは、日常生活の形も変え、家庭が買い物の回数を減らし、季節外れの食べ物を食べることを可能にした。ラブラドールの冬の教訓は、機械と販売の工夫によって姿を変え、今では先進国のほとんどすべての台所に届いている。"
+        ]
       },
       "groups": [
         {
@@ -249,7 +269,7 @@
               ],
               "points": 3,
               "answer": 2,
-              "explanation": "厳しい寒気の中で魚は『ほとんど瞬時に』凍り、数か月後でも新鮮な味がした。後の段落の「速く凍らせると結晶が小さい」という発見の伏線でもある。gradually（徐々に）は逆、reluctantly（しぶしぶ）は意味が通らず、partially（部分的に）では新鮮さが保たれた理由にならない。"
+              "explanation": "厳しい寒気の中で魚は『ほとんど瞬時に』凍り、数か月後でも新鮮な味がした。第2段落の「速く凍らせると結晶が小さい」という発見の伏線でもある。gradually（徐々に）は逆、reluctantly（しぶしぶ）は意味が通らず、partially（部分的に）では新鮮さが保たれた理由にならない。"
             },
             {
               "id": "m12",
@@ -258,13 +278,13 @@
               "category": "vocab",
               "choices": [
                 "transformed",
-                "imitated",
+                "complicated",
                 "postponed",
                 "prohibited"
               ],
               "points": 3,
               "answer": 1,
-              "explanation": "金属板で急速に凍らせ、扱いやすい平たい塊にする方法が、冷凍の工程を『一変させた』。transformed。postponed（延期した）・prohibited（禁止した）は逆、imitated（まねた）では新しい方法を開発したことと矛盾する。"
+              "explanation": "金属板で急速に凍らせ、扱いやすい平たい塊にする方法が、冷凍の工程を『一変させた』。transformed。postponed（延期した）・prohibited（禁止した）は合わず、complicated（複雑にした）は「すばやく、扱いやすい形に凍らせた」という内容と逆。"
             },
             {
               "id": "m13",
@@ -396,16 +416,26 @@
           "The problem is obvious once it is stated. Working without pay is possible only for people who can afford it: those whose parents can support them, those who already live in the city where the internship takes place, or those who have savings to spend. Even a modest placement can entail substantial expenditure on accommodation, transport, and suitable clothing. A talented student from a poor family in a distant town may have to {{b:21}} an internship that would have opened doors, simply because she cannot pay rent in an expensive city for three months without earning anything. {{u:23|The opportunity is formally open to everyone, but in practice it is open to those who are already advantaged}}.",
           "This matters because, in many industries, internships have become the principal route into a career. Employers who hire graduates increasingly look for candidates who have already worked in the field, and unpaid positions are often the only way to acquire that experience. In fields such as journalism, publishing, fashion, and politics, which influence public life far beyond their size, the result is a workforce drawn disproportionately from comfortable backgrounds. Such professions then describe and govern a society whose circumstances many of their members have never experienced. {{u:24|The narrowing happens quietly, at the very first step}}, long before anyone is judged on the quality of their work.",
           "Defenders of unpaid internships make several arguments. Small organizations, they say, cannot afford to pay interns, and if they were required to do so, they would simply offer fewer positions. Interns, moreover, often demand more supervision than they repay in useful work, so that the organization is in effect providing a free education. Some also contend that interns enter the arrangement freely, and that prohibiting it would be paternalistic, depriving young people of a choice they are entitled to make. {{b:22}} these points have some force, they do not explain why large and profitable firms, which could easily afford a modest wage, so often choose not to pay one.",
-          "Nor is it clear that the work is merely educational. Many interns perform tasks that would otherwise be done by paid employees: answering telephones, managing social media accounts, and researching reports. When an organization depends on a steady supply of unpaid labor in order to function, the claim that it is offering training rather than employment begins to look {{u:25|like a convenient fiction}}. Several countries have laws that limit unpaid work of this kind, but enforcement is often weak, partly because interns are reluctant to complain about the organizations they hope will one day hire them.",
+          "Nor is it clear that the work is merely educational. Many interns perform tasks that would otherwise be done by paid employees: answering telephones, managing social media accounts, and gathering information for reports. When an organization depends on a steady supply of unpaid labor in order to function, the claim that it is offering training rather than employment begins to look {{u:25|like a convenient fiction}}. Several countries have laws that limit unpaid work of this kind, but enforcement is often weak, partly because interns are reluctant to complain about the organizations they hope will one day hire them.",
           "There are practical remedies. Organizations that genuinely cannot afford to pay could offer shorter placements, help with travel and housing, or flexible schedules that allow interns to keep a part-time job. Universities could fund placements for students who would otherwise be excluded. Governments could enforce existing laws more strictly and require firms above a certain size to pay at least the minimum wage. None of these measures would eliminate the advantages of wealth, but each would lower the price of entry for those without it.",
           "Some employers have already discovered that paying interns brings benefits of its own. A modest stipend widens the pool of applicants, allowing recruiters to select from candidates whose aptitude might otherwise have gone unnoticed, and it tends to attract interns who are more committed to the work. Paid positions also impose a healthy discipline on the employer: an organization that must budget for its interns is more likely to plan meaningful assignments and to provide genuine supervision, rather than treating them as a reservoir of free labor to be summoned whenever a tedious task arises.",
           "The deeper point is that opportunity is not merely a matter of what is permitted but of what is affordable. A door that anyone may walk through, but that only some can reach, is not really open. If we believe that careers should be determined by talent and effort rather than by family resources, we cannot be indifferent to the first rung of the ladder, where so many careers now begin and where so many others quietly end before they have started."
         ],
         "notes": [
-          "placement 実習の受け入れ先",
+          "placement （職場での）実習",
           "rung （はしごの）段"
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "毎年夏になると、何千人もの若者が、企業や政治家の事務所、文化施設で、何か月も無給で働く。この取り決めはふつう、公正な交換だと説明される。インターンは、将来の職業に役立つ経験と人脈を得て、組織は、費用をかけずに熱心な助手を得る、というわけだ。この交換が参加する人々にとって公正で{{b:20|あろうとなかろうと}}、参加できない人々にとってはひどく不公正である、と私は主張したい。",
+          "問題は、言葉にしてみればすぐに明らかになる。無給で働くことができるのは、その余裕のある人だけなのだ。親が生活を支えてくれる人、インターンシップが行われる都市にすでに住んでいる人、あるいは使える貯金のある人である。ささやかな実習でさえ、住居、交通費、ふさわしい服装に、かなりの出費を伴うことがある。遠くの町の貧しい家庭の才能ある学生は、何の収入もないまま物価の高い都市で3か月間家賃を払うことができないというだけの理由で、扉を開いてくれたはずのインターンシップを{{b:21|辞退し}}なければならないかもしれない。{{u:23|この機会は、形式上は誰にでも開かれているが、実際には、すでに恵まれている人々に開かれているのだ}}。",
+          "これが重要なのは、多くの業界で、インターンシップが就職への主要な道筋になっているからである。大学を卒業した人を雇う雇用主は、すでにその分野で働いたことのある候補者をますます求めるようになっており、無給の職は、その経験を得る唯一の方法であることが多い。報道、出版、ファッション、政治など、その規模をはるかに超えて社会生活に影響を与える分野では、その結果、働き手が、恵まれた家庭の出身者に不釣り合いに偏ることになる。そして、そうした職業の人々が、その多くが一度も経験したことのない境遇にある社会を、描き、治めるのである。{{u:24|この狭まりは、まさに最初の一歩で、静かに起こる}}。誰かが仕事の質で評価されるよりも、ずっと前のことだ。",
+          "無給のインターンシップを擁護する人々は、いくつかの論拠を挙げる。小さな組織にはインターンに給料を払う余裕がなく、もし支払いを義務づけられれば、単に受け入れる人数を減らすだけだろう、と彼らは言う。そのうえ、インターンは、役に立つ仕事で返してくれる以上に指導の手間がかかることが多いので、組織は事実上、無料の教育を提供しているのだ、と。また、インターンは自由な意思でこの取り決めに加わるのであり、それを禁じるのは余計なお節介で、若者が当然持っている選択の権利を奪うことになると主張する人もいる。こうした論拠には一理ある{{b:22|ものの}}、ささやかな賃金なら簡単に払えるはずの、利益の出ている大企業が、なぜこれほど頻繁に払わないことを選ぶのかは、説明していない。",
+          "その仕事が単に教育のためのものだということも、明らかではない。多くのインターンが、そうでなければ有給の社員がするはずの仕事をしている。電話に出たり、SNSのアカウントを管理したり、報告書のための情報を集めたりするのだ。組織が、機能するために無給の労働力の安定した供給に頼っているとき、自分たちが提供しているのは雇用ではなく研修だという主張は、{{u:25|都合のよい作り話のように}}見え始める。いくつかの国には、この種の無給労働を制限する法律があるが、その取り締まりは弱いことが多い。その理由の一つは、インターンが、いつか自分を雇ってほしいと思っている組織について、苦情を言いたがらないからである。",
+          "現実的な改善策はある。本当に支払う余裕のない組織は、期間の短い実習にしたり、交通費や住居の援助をしたり、インターンがアルバイトを続けられるように勤務時間に融通をきかせたりすることができるだろう。大学は、そうでなければ締め出されてしまう学生のために、実習の費用を出すことができるだろう。政府は、既存の法律をもっと厳しく適用し、一定以上の規模の企業に、少なくとも最低賃金を支払うよう義務づけることができるだろう。こうした対策のどれも、裕福であることの有利さをなくすわけではないが、どれもが、裕福でない人々にとっての参加の代価を下げることになるだろう。",
+          "インターンに給料を払うことは、それ自体が利益をもたらすということに、すでに気づいた雇用主もいる。ささやかな手当は応募者の幅を広げ、採用担当者は、そうでなければ素質に気づかれなかったかもしれない候補者の中から選べるようになる。また、仕事により熱心に取り組むインターンが集まりやすくなる。有給の職はまた、雇用主にも健全な規律を課す。インターンのために予算を組まなければならない組織は、退屈な仕事が生じるたびに呼び出せる無料の労働力の貯えとして彼らを扱うのではなく、意味のある課題を計画し、本物の指導を与える可能性が高くなるのだ。",
+          "もっと深い論点は、機会とは、単に何が許されているかの問題ではなく、何が金銭的に可能かの問題だということである。誰が通り抜けてもよいが、一部の人しかたどり着けない扉は、本当に開いているとは言えない。職業は、家庭の財力ではなく、才能と努力によって決まるべきだと信じるのなら、私たちは、はしごの最初の一段に無関心でいることはできない。今、非常に多くの人の職業人生がそこから始まり、また、ほかの非常に多くの人の職業人生が、始まる前にそこで静かに終わっているのだから。"
+        ]
       },
       "groups": [
         {
@@ -712,7 +742,13 @@
           "There is also the question of quality. Cheap garments made to be worn a few times rarely survive long enough to have a second owner, and the resale market is {{b:40}} by brands whose clothes are built to last. Those who buy the cheapest clothes, in other words, are the least likely to benefit from resale at either end.",
           "Resale platforms, for their part, earn a commission on each sale and therefore benefit from a high volume of transactions, whatever their environmental effect. That does not make them {{b:41}}, but it does mean that their marketing should be read with care. The most sustainable garment, as many environmental groups point out, is still the one that is already in the closet and is worn until it wears out. Resale is a useful {{b:42}} to buying new, but not a substitute for buying less."
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "古着を買うことは、かつては、選択よりも必要に迫られてのことと結びつけられていた。今日では、転売アプリのおかげでそれがおしゃれなことになり、多くの若い買い物客が、お金を節約し、ごみを減らす方法として、この習慣を{{b:37|喜んで取り入れている}}。支持者は、古着を1着買うたびに、製造する必要のある服が1着減り、その生産に{{b:38|必要な}}水、エネルギー、化学物質もすべてその分だけ減ると主張する。",
+          "現実は、もっと複雑である。転売は、人々がより多くの新品の服を買うのを促すことがある、と示唆する研究もある。後で売って値段の一部を取り戻せると見込むからだ。このように、転売できるということは、そうでなければ決してされなかったはずの買い物を{{b:39|正当化する}}かもしれず、生産される服の総数は、まったく減らないかもしれない。",
+          "質の問題もある。数回着るだけのために作られた安い服は、二人目の持ち主を得るまでもつことはめったになく、転売市場は、長持ちするように作られた服のブランドに{{b:40|占められている}}。言い換えれば、最も安い服を買う人々は、売る側としても買う側としても、転売から利益を得る可能性が最も低いのである。",
+          "転売サイトの側は、売買のたびに手数料を得るため、環境への影響がどうであれ、取引の量が多いほど得をする。だからといってサイトが{{b:41|不誠実}}だということにはならないが、その宣伝は注意して読むべきだということにはなる。多くの環境団体が指摘するように、最も環境に優しい服は、やはり、すでにクローゼットの中にあり、すり切れるまで着られる服である。転売は、新品を買うことに{{b:42|代わる手段}}としては役に立つが、買う量を減らすことの代わりにはならない。"
+        ]
       },
       "groups": [
         {
@@ -824,7 +860,10 @@
             "paragraphs": [
               "In a classic experiment, researchers gave coffee mugs to half of the students in a class at random. Those who received a mug were then asked how much money they would accept to sell it, while those without one were asked how much they would pay to buy one. Although the two groups had been chosen by chance and the mugs were identical, the owners typically demanded about twice as much as the buyers were willing to pay. Very few mugs changed hands as a result, even though economic theory predicted that roughly half of them would be traded between students who valued them differently."
             ],
-            "source": "[Original passage written for this mock exam]"
+            "source": "[Original passage written for this mock exam]",
+            "translation": [
+              "ある古典的な実験で、研究者は、クラスの学生の半数に、無作為にマグカップを与えた。次に、カップをもらった学生は、いくらもらえればそれを売るかを尋ねられ、もらっていない学生は、いくら払ってそれを買うかを尋ねられた。二つの集団は偶然によって選ばれ、カップはまったく同じものだったにもかかわらず、持ち主はふつう、買い手が払ってもよいと考える額の約2倍を要求した。その結果、持ち主の変わったカップはごくわずかだった。経済理論では、カップに異なる価値を認める学生の間で、およそ半数が取引されると予測されていたにもかかわらず、である。"
+            ]
           },
           "questions": [
             {
@@ -853,7 +892,10 @@
             "paragraphs": [
               "In 1916, a grocer in Memphis, Tennessee, opened a store that worked differently from any of its competitors. In an ordinary grocery of the time, customers handed a list to a clerk, who collected the goods from shelves behind the counter. In the new store, customers took a basket, walked through the aisles, chose items from open shelves, and paid at the exit. Each item on the shelves had its price clearly marked, so that customers could compare products for themselves before deciding what to buy. The owner argued that the system would reduce labor costs and allow lower prices, and it proved so popular that he patented the layout and soon had imitators across the country."
             ],
-            "source": "[Original passage written for this mock exam]"
+            "source": "[Original passage written for this mock exam]",
+            "translation": [
+              "1916年、テネシー州メンフィスのある食料品商が、どの競争相手とも違うやり方の店を開いた。当時の普通の食料品店では、客が店員に買い物のリストを渡し、店員がカウンターの奥の棚から品物を集めてきた。新しい店では、客がかごを取り、通路を歩き、自由に手に取れる棚から品物を選び、出口で代金を払った。棚の一つひとつの品物には値段がはっきりと表示されていたので、客は、何を買うかを決める前に、自分で商品を比べることができた。店主は、この仕組みによって人件費が減り、値段を下げられると主張した。これは大変な人気を呼んだので、店主はその店の配置の特許を取り、まもなく全国に模倣者が現れた。"
+            ]
           },
           "questions": [
             {
@@ -882,7 +924,10 @@
             "paragraphs": [
               "Employers often complain that young workers change jobs too frequently, and they describe this behavior as a lack of loyalty. Yet loyalty is a relationship, not a personal virtue that one side owes the other. Many of the same employers have reduced training, replaced permanent positions with short contracts, and made it clear that jobs will be cut whenever profits fall. Workers who respond by keeping their options open are not being disloyal; they are reading the situation accurately. If companies want employees to stay, they will have to offer the kind of security and development that make staying worthwhile."
             ],
-            "source": "[Original passage written for this mock exam]"
+            "source": "[Original passage written for this mock exam]",
+            "translation": [
+              "雇用主は、若い労働者があまりに頻繁に仕事を変えるとよく不満を言い、この行動を忠誠心の欠如だと説明する。しかし、忠誠とは関係であって、一方が他方に対して負っている個人の美徳ではない。その同じ雇用主の多くが、研修を減らし、正規の職を短期の契約に置き換え、利益が落ちればいつでも人員を削減することを明らかにしてきた。それに対して、ほかの選択肢を残しておくことで応じる労働者は、不忠なのではない。状況を正確に読んでいるのだ。企業が、従業員にとどまってほしいと望むなら、とどまる価値があると思わせるような安定と成長の機会を提供しなければならないだろう。"
+            ]
           },
           "questions": [
             {
@@ -899,7 +944,7 @@
               ],
               "points": 4,
               "answer": 4,
-              "explanation": "忠誠は関係であり、訓練を減らし短期契約に切り替え、利益が落ちれば人員を削る雇い主に対して、選択肢を残しておくのは状況を正確に読んだ合理的な対応だ、という主張。3 に同意するはず。1 は筆者が退ける見方、2 は逆、3 は本文と逆。"
+              "explanation": "忠誠は関係であり、訓練を減らし短期契約に切り替え、利益が落ちれば人員を削る雇い主に対して、選択肢を残しておくのは状況を正確に読んだ合理的な対応だ、という主張。4 に同意するはず。1 は筆者が退ける見方、2 は逆、3 は本文と逆。"
             }
           ]
         },
@@ -911,7 +956,10 @@
             "paragraphs": [
               "When cities propose closing central streets to cars, shopkeepers often protest that they will lose customers. The fear is understandable, since many owners believe that most of their customers arrive by car. Studies in several cities, however, have found that shop owners tend to overestimate how many of their customers drive, and that people who walk or cycle visit more often and spend as much or more over a month. Pedestrian streets do not suit every place, and they work best when public transport is good. But the evidence suggests that cities should not abandon such plans simply because shopkeepers fear the worst."
             ],
-            "source": "[Original passage written for this mock exam]"
+            "source": "[Original passage written for this mock exam]",
+            "translation": [
+              "都市が、中心部の通りを車に対して閉鎖することを提案すると、店主はしばしば、客を失うと言って抗議する。その不安は理解できる。多くの店主が、客のほとんどは車で来ると信じているからだ。しかし、いくつかの都市の研究によれば、店主は、客のうちどれだけが車で来るかを多く見積もりすぎる傾向があり、また、歩きや自転車で来る人々は、より頻繁に訪れ、1か月では同じかそれ以上の額を使っている。歩行者専用の通りは、どんな場所にも合うわけではなく、公共交通が充実しているときに最もうまくいく。しかし証拠が示唆しているのは、店主が最悪の事態を恐れているというだけの理由で、都市がそのような計画を断念すべきではない、ということである。"
+            ]
           },
           "questions": [
             {
@@ -943,7 +991,11 @@
           "Even before construction of the Brooklyn Bridge began in 1870, many people doubted that a suspension bridge of such length could {{w:a}} the winds and currents of the East River. Its designer, John Roebling, died in 1869 after an accident while surveying the site, and responsibility for the project passed to his son, Washington, who had {{w:b}} for years to master every detail of his father's plans. Washington was soon {{w:c}} by illness after working in the deep chambers dug beneath the riverbed, and for much of the project he directed the work from a window, while his wife, Emily, carried his instructions to the engineers.",
           "The main cables were made of thousands of steel wires {{w:d}} tightly together. A supplier delivered some faulty wire, but the engineers added extra strength to compensate. The bridge opened in 1883. Only a week later, a crowd of holiday visitors, {{w:e}} by a rumor that the bridge was about to collapse, rushed toward the exits, and twelve people died in the crush. Yet the structure itself was sound, and in the many years since then its reputation for strength has never been seriously {{w:f}}."
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "1870年にブルックリン橋の建設が始まる前でさえ、多くの人は、これほど長い吊り橋がイースト川の風や流れに{{w:a|耐え}}られるのかを疑っていた。設計者のジョン・ローブリングは、現地を測量しているときの事故の後、1869年に亡くなり、計画の責任は息子のワシントンに引き継がれた。ワシントンは、父の計画のあらゆる細部を身につけようと、何年も{{w:b|努力してきた}}人物だった。ワシントンはまもなく、川床の下に掘られた深い作業室で働いた後、病に{{w:c|倒れ}}、計画の期間の大半は窓から工事を指揮し、その間、妻のエミリーが、彼の指示を技師たちに伝えた。",
+          "主ケーブルは、固く{{w:d|束ねられた}}何千本もの鋼の針金で作られていた。ある納入業者が欠陥のある針金を納めたが、技師たちは、それを補うために強度を上乗せした。橋は1883年に開通した。そのわずか1週間後、橋が今にも崩れるといううわさに{{w:e|惑わされた}}休日の見物客の群衆が出口に殺到し、押しつぶされて12人が亡くなった。しかし、構造そのものはしっかりしており、それから長い年月の間、その強さの評判が大きく{{w:f|揺らいだ}}ことは一度もない。"
+        ]
       },
       "groups": [
         {
@@ -1084,7 +1136,11 @@
           "Our {{w:a}} of whether a price is fair depends heavily on what we compare it with. A coat reduced from three hundred dollars to one hundred and fifty feels like a bargain, even if one hundred and fifty dollars is more than the shopper meant to spend, and the {{w:b}} of two similar products side by side can make the cheaper one seem better value than it really is.",
           "Retailers understand these effects well. Some advertise \"original\" prices at which almost nothing was ever sold, so that the discount appears larger than it is. In many countries, this practice has led to {{w:c}} by regulators, who require that the original price must have been charged for a reasonable period. Firms caught breaking the rules seldom make any {{w:d}} of wrongdoing, preferring to pay a fine quietly. Yet the long-term cost may be the {{w:e}} of the very trust on which a discount depends: once customers suspect that every sale is a trick, no reduction will persuade them."
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "値段が公正かどうかについての私たちの{{w:a|受け止め方}}は、それを何と比べるかに大きく左右される。300ドルから150ドルに値下げされたコートは、たとえ150ドルが、買い物客が使うつもりだった額より多くても、お買い得に感じられる。また、二つの似た商品を並べて{{w:b|比較}}すると、安いほうが実際よりもお得に見えることがある。",
+          "小売業者は、こうした効果をよく理解している。中には、値引きが実際よりも大きく見えるように、ほとんど何もその値段で売れたことのない「元の」価格を宣伝する業者もいる。多くの国で、このやり方は規制当局による{{w:c|介入}}を招いており、当局は、元の価格が、妥当な期間にわたって実際につけられていたものであることを義務づけている。規則違反を見つかった企業が、不正を{{w:d|認めること}}はめったになく、黙って罰金を払うほうを選ぶ。しかし長期的な代償は、値引きの頼みの綱である信頼そのものの{{w:e|破壊}}かもしれない。客がいったん、どのセールもごまかしではないかと疑うようになれば、どんな値引きも客を納得させることはできないだろう。"
+        ]
       },
       "groups": [
         {
@@ -1163,7 +1219,8 @@
               "category": "noun-form",
               "points": 3,
               "answer": [
-                "admission"
+                "admission",
+                "admissions"
               ],
               "explanation": "make an admission of ~「〜を認める」。admit → admission「（罪などを）認めること」。規則違反を見つかっても、非を認めることはめったにない。"
             },

@@ -125,10 +125,10 @@
               "category": "paraphrase",
               "prompt": "Which one of the following best explains what is meant by underlined (5)? The mechanism depended on the condition that ___.",
               "choices": [
-                "agents had to travel more quickly than the merchants who employed them",
-                "news of an agent's dishonesty had to spread before he could find new employers",
-                "the coalition had to tell merchants outside the community which agents could be trusted",
-                "merchants had to report a dishonest agent to a judge before he left the region"
+                "agents traveled more quickly than the merchants who employed them",
+                "news of an agent's dishonesty spread before he could find new employers",
+                "the coalition told merchants outside the community which agents could be trusted",
+                "merchants reported a dishonest agent to a judge before he left the region"
               ],
               "points": 5,
               "answer": 2,
@@ -225,12 +225,12 @@
         "paragraphs": [
           "In 1948, a graduate student named Bernard Silver overheard the president of a local food chain asking a dean at his college to develop a system that would read product information automatically at the checkout. The dean declined, but Silver mentioned the conversation to his friend Norman Joseph Woodland, a fellow student with a talent for practical problems. Woodland became so {{b:11}} with the idea that he left school, moved into his grandfather's apartment in Florida, and spent the winter thinking of little else.",
           "The breakthrough, as Woodland later told the story, came on a beach. He had learned Morse code as a Boy Scout, and while sitting on the sand he absent-mindedly pushed his fingers into it and drew them toward himself, leaving four parallel lines. {{u:14|It occurred to him that the dots and dashes of Morse code could be stretched into thin and thick lines}}, and that a light shone across such a pattern would be reflected differently by each line. Woodland and Silver applied for a patent in 1949 for a design made of circles, one inside another, so that the code could be read from any direction.",
-          "The invention, however, was far ahead of the technology needed to use it. Reading the code required a powerful light source and a way of converting reflected light into electrical signals, and the machine the two men built was the size of a desk and so hot that it was dangerous to touch. No store could have afforded it, and even if one had, few products at the time carried anything that such a machine could read. The patent was sold for a modest sum in 1952, and Silver died young in 1963, having earned almost nothing from the idea. It was the arrival of cheap lasers and computer chips in the late 1960s that finally made automatic scanning {{b:12}}.",
+          "The invention, however, was far ahead of the technology needed to use it. Reading the code required a powerful light source and a way of converting reflected light into electrical signals, and the machine the two men built was the size of a desk and so hot that it was dangerous to touch. No store could have afforded it, and even if one had, few products at the time carried anything that such a machine could read. The patent, granted in 1952, was later sold for a modest sum, and Silver died young in 1963, having earned almost nothing from the idea. It was the arrival of cheap lasers and computer chips in the late 1960s that finally made automatic scanning {{b:12}}.",
           "{{u:15|Even then, technology alone was not enough}}. A code is useful only if everyone agrees to use the same one, and in the early 1970s American food manufacturers and retailers were deeply divided. Manufacturers would bear the cost of printing codes on their packaging, while the savings would go mainly to retailers, who could reduce the number of cashiers and keep more accurate records of their stock. An industry committee was formed to choose a single standard. After considering proposals from several companies, it selected a rectangular design developed at IBM, in part because it could be printed more reliably than circles, which tended to smear when the ink ran in the direction the printing press was moving. Woodland, by then an IBM employee, had worked on the project.",
           "On June 26, 1974, a cashier at a supermarket in Troy, Ohio, scanned a packet of chewing gum, the first product sold using the new Universal Product Code. The choice of item was partly symbolic: the organizers wanted to show that even the smallest packages could carry a code. Yet adoption was slow at first. Scanners were expensive, few products carried codes, and some consumer groups protested that stores would stop marking prices on individual items, making it harder for shoppers to compare costs. {{b:13}} the end of the decade, only a small fraction of American supermarkets had installed scanners.",
           "What eventually tipped the balance was not the checkout but the stockroom. Once codes became common, retailers discovered that the data collected at the register could tell them precisely which products sold, where, and when. Orders could be placed automatically, shelves restocked before they emptied, and slow-selling goods removed. Power within the industry shifted gradually from manufacturers, who had once largely decided what stores would sell, to large retailers, who now knew more about their customers than anyone else did. {{u:16|The humble stripes, in other words, did far more than shorten the line at the register}}.",
           "The same logic soon spread beyond groceries. Department stores, pharmacies, and booksellers adopted their own versions of the code, and manufacturers began printing it on almost everything they made. Warehouses used it to track pallets, and delivery companies attached it to parcels so that each one could be followed from sender to recipient. What had been designed to speed up the sale of a can of soup gradually became a common language for describing the movement of goods around the world.",
-          "Woodland received the National Medal of Technology in 1992. By then, codes descended from his drawing in the sand were being scanned billions of times a day, on everything from airline luggage to hospital wristbands. The two friends who had first imagined the system, however, had seen almost none of the fortune that it eventually helped others to make."
+          "Woodland received the National Medal of Technology in 1992. Today, codes descended from his drawing in the sand are scanned billions of times a day, on everything from airline luggage to hospital wristbands. The two friends who had first imagined the system, however, had seen almost none of the fortune that it eventually helped others to make."
         ],
         "notes": [
           "absent-mindedly ぼんやりと",
@@ -241,12 +241,12 @@
         "translation": [
           "1948年、バーナード・シルバーという大学院生が、地元の食品チェーンの社長が大学の学部長に、レジで商品の情報を自動的に読み取る仕組みを開発してほしいと頼んでいるのを偶然耳にした。学部長は断ったが、シルバーは、実用的な問題を解く才能のあった学生仲間で、友人のノーマン・ジョセフ・ウッドランドに、その会話のことを話した。ウッドランドはこのアイデアにすっかり{{b:11|取りつかれ}}、大学を辞めてフロリダにある祖父のアパートに移り住み、その冬はほかのことをほとんど考えずに過ごした。",
           "ウッドランドが後に語ったところによれば、突破口は砂浜で開けた。彼はボーイスカウトのときにモールス信号を覚えていたのだが、砂の上に座っているとき、ぼんやりと砂に指を差し込んで手前に引き寄せ、4本の平行な線を残した。{{u:14|そのとき、モールス信号の点と線を引き延ばせば、細い線と太い線になると思いついたのだ}}。そして、そのような模様に光を当てれば、線ごとに光の反射のしかたが違うはずだということにも思い至った。ウッドランドとシルバーは1949年、どの方向からでもコードを読み取れるように、円の中に円を重ねたデザインの特許を出願した。",
-          "しかし、この発明は、それを使うのに必要な技術のはるか先を行っていた。コードを読み取るには、強力な光源と、反射した光を電気信号に変える手段が必要だった。二人が作った機械は机ほどの大きさがあり、触ると危険なほど熱くなった。それを買う余裕のある店などなかっただろうし、仮にあったとしても、当時、そのような機械が読み取れるものが付いている商品はほとんどなかった。特許は1952年にわずかな金額で売却され、シルバーは、このアイデアからほとんど何も得ないまま、1963年に若くして亡くなった。自動読み取りをようやく{{b:12|実用的な}}ものにしたのは、1960年代の終わりの、安価なレーザーとコンピューターチップの登場だった。",
+          "しかし、この発明は、それを使うのに必要な技術のはるか先を行っていた。コードを読み取るには、強力な光源と、反射した光を電気信号に変える手段が必要だった。二人が作った機械は机ほどの大きさがあり、触ると危険なほど熱くなった。それを買う余裕のある店などなかっただろうし、仮にあったとしても、当時、そのような機械が読み取れるものが付いている商品はほとんどなかった。1952年に認められた特許は、のちにわずかな金額で売却され、シルバーは、このアイデアからほとんど何も得ないまま、1963年に若くして亡くなった。自動読み取りをようやく{{b:12|実用的な}}ものにしたのは、1960年代の終わりの、安価なレーザーとコンピューターチップの登場だった。",
           "{{u:15|それでもなお、技術だけでは十分ではなかった}}。コードは、全員が同じものを使うと合意して初めて役に立つ。そして1970年代の初め、アメリカの食品メーカーと小売業者は激しく対立していた。包装にコードを印刷する費用を負担するのはメーカーである一方、節約の恩恵を受けるのは主に小売業者で、レジ係の数を減らし、在庫をより正確に記録できるようになるからだった。単一の規格を選ぶために、業界の委員会が作られた。委員会は、数社からの提案を検討した末に、IBMで開発された長方形のデザインを選んだ。円よりも確実に印刷できることが、その理由の一つだった。円は、印刷機の動く方向にインクが流れると、にじみやすかったのである。その頃にはIBMの社員になっていたウッドランドも、この計画に携わっていた。",
           "1974年6月26日、オハイオ州トロイのスーパーマーケットで、レジ係がチューインガムの包みを読み取らせた。これが、新しい統一商品コード（UPC）を使って売られた最初の商品である。この商品が選ばれたのには、象徴的な意味合いもあった。主催者は、最も小さな包みにもコードを付けられることを示したかったのだ。しかし、初めのうち普及は遅かった。スキャナーは高価で、コードの付いた商品は少なく、また、店が個々の商品に値段を表示しなくなり、買い物客が値段を比べにくくなると抗議する消費者団体もあった。その10年の終わり{{b:13|までに}}スキャナーを導入していたのは、アメリカのスーパーマーケットのごく一部にすぎなかった。",
           "最終的に流れを決めたのは、レジではなく、商品の保管室だった。いったんコードが普及すると、小売業者は、レジで集めたデータから、どの商品が、どこで、いつ売れたのかを正確に知ることができると気づいた。自動的に発注し、棚が空になる前に商品を補充し、売れ行きの悪い商品を取り除くことができた。業界内の力は、かつては店が何を売るかを大部分決めていたメーカーから、今や誰よりも客のことを知っている大手小売業者へと、しだいに移っていった。{{u:16|言い換えれば、この地味な縞模様は、レジの列を短くするよりもはるかに多くのことを成し遂げたのである}}。",
           "同じ理屈は、まもなく食料品以外にも広がった。百貨店、薬局、書店がそれぞれ独自の形のコードを採用し、メーカーは、自社で作るほとんどすべてのものにコードを印刷し始めた。倉庫は荷物を載せるパレットの動きを追うためにコードを使い、配送会社は、一つひとつの荷物を差出人から受取人まで追跡できるように、小包にコードを付けた。スープの缶詰の販売を速めるために設計されたものが、しだいに、世界中の物の動きを記述するための共通言語になっていったのである。",
-          "ウッドランドは1992年にアメリカ国家技術賞を受賞した。その頃には、彼が砂に描いた線から生まれたコードが、航空機の手荷物から病院のリストバンドまで、あらゆるもので1日に何十億回も読み取られていた。しかし、この仕組みを最初に思い描いた二人の友人は、それがやがて他の人々にもたらすことになった富を、ほとんど目にすることがなかった。"
+          "ウッドランドは1992年にアメリカ国家技術賞を受賞した。今日では、彼が砂に描いた線から生まれたコードが、航空機の手荷物から病院のリストバンドまで、あらゆるもので1日に何十億回も読み取られている。しかし、この仕組みを最初に思い描いた二人の友人は、それがやがて他の人々にもたらすことになった富を、ほとんど目にすることがなかった。"
         ]
       },
       "groups": [
@@ -335,7 +335,7 @@
               ],
               "points": 5,
               "answer": 3,
-              "explanation": "直後に「コードはみんなが同じものを使うと合意して初めて役に立つ」とあり、業界委員会で単一の規格を選ぶ話が続く。技術に加えて『共通規格への合意』が必要だったので 3。1 は前段落で安価になったと述べている。2 は印刷費を負担するのはメーカーで、立場が逆。4 は本文にない。"
+              "explanation": "直後に「コードはみんなが同じものを使うと合意して初めて役に立つ」とあり、業界委員会で単一の規格を選ぶ話が続く。技術に加えて『共通規格への合意』が必要だったので 3。1 は第3段落で安価になったと述べている。2 は印刷費を負担するのはメーカーで、立場が逆。4 は本文にない。"
             },
             {
               "id": "m16",
@@ -344,10 +344,10 @@
               "category": "paraphrase",
               "prompt": "Which one of the following best explains underlined (16)?",
               "choices": [
-                "barcodes allowed manufacturers to learn more about customers than stores did",
-                "barcodes changed who held information and power in the retail industry",
-                "manufacturers gained more control over what stores would sell",
-                "the main benefit of barcodes was the speed of the checkout"
+                "Barcodes allowed manufacturers to learn more about customers than stores did.",
+                "Barcodes changed who held information and power in the retail industry.",
+                "Manufacturers gained more control over what stores would sell.",
+                "The main benefit of barcodes was the speed of the checkout."
               ],
               "points": 5,
               "answer": 2,
@@ -392,14 +392,14 @@
               "category": "detail",
               "prompt": "Which one of the following is true according to the passage?",
               "choices": [
-                "Silver earned a large sum when the patent was sold in 1952.",
+                "Silver earned a large sum when the patent was sold.",
                 "The first item scanned was chosen because it was the most popular product in the store.",
                 "In the early days, retailers stood to gain more directly from the system than manufacturers did.",
                 "Woodland developed the rectangular design on his own after leaving IBM."
               ],
               "points": 5,
               "answer": 3,
-              "explanation": "第4段落「印刷の費用はメーカーが負担し、節約の恩恵は主に小売店に」と一致する 3。1 は最終段落・第3段落と矛盾。2 は「最も小さな商品でも」という象徴的な理由と矛盾。4 は IBM の社員としてプロジェクトに関わったという記述と矛盾。"
+              "explanation": "第4段落「印刷の費用はメーカーが負担し、節約の恩恵は主に小売店に」と一致する 3。1 は第8段落・第3段落と矛盾。2 は「最も小さな商品でも」という象徴的な理由と矛盾。4 は IBM の社員としてプロジェクトに関わったという記述と矛盾。"
             }
           ]
         }
@@ -841,7 +841,7 @@
               ],
               "points": 2,
               "answer": 3,
-              "explanation": "None of this means ...「だからといって〜というわけではない」の後で、直後に「常連客は本当に恩恵を受けている」と続く。批判の流れから当然出てくる極端な結論『詐欺だ』を打ち消している。virtue（美徳）・triumph（大成功）では前段落の批判とつながらず、fashion（流行）は打ち消す意味がない。"
+              "explanation": "None of this means ...「だからといって〜というわけではない」の後で、直後に「常連客は本当に恩恵を受けている」と続く。批判の流れから当然出てくる極端な結論『詐欺だ』を打ち消している。virtue（美徳）・triumph（大成功）では第3段落の批判とつながらず、fashion（流行）は打ち消す意味がない。"
             }
           ]
         }

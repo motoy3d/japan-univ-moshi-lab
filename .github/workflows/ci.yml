@@ -16,12 +16,14 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      - name: 模試の JSON が原稿から作ったものと同じか（手で書き換えない）
+        run: npm run content && git diff --exit-code -- content
       - run: npm run typecheck
       - run: npm test
       - run: npm run build # 模試データの検証（validate）を含む
       - name: CDK の合成（AWS には接続しない）
         working-directory: infra
-        run: npx cdk synth -q -c domainPrefix=ci-check -c photoGrading=true
+        run: npx cdk synth -q -c domainPrefix=ci-check -c photoGrading=true -c withoutPdf=true
       - name: 依存関係の脆弱性（high 以上で失敗）
         run: npm audit --audit-level=high --omit=dev
   e2e:
@@ -35,6 +37,7 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: npm run e2e
+      - run: npm run build && npm run pdf # 印刷用の PDF が作れるか
       - uses: actions/upload-artifact@v7
         if: failure()
         with:

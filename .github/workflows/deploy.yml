@@ -23,15 +23,30 @@ jobs:
     runs-on: ubuntu-latest
     environment: production
     steps:
+      # 本番は独自ドメインで動いている。引数を渡さずにデプロイするとドメインやログインの設定が外れるので、変数がそろうまで動かさない
+      - name: 独自ドメインと Google ログインの変数があるか
+        env:
+          DOMAIN_NAME: ${{ vars.DOMAIN_NAME }}
+          CERTIFICATE_ARN: ${{ vars.CERTIFICATE_ARN }}
+          GOOGLE_CLIENT_ID: ${{ vars.GOOGLE_CLIENT_ID }}
+          GOOGLE_SECRET_VERSION_ID: ${{ vars.GOOGLE_SECRET_VERSION_ID }}
+          GA_ID: ${{ vars.GA_ID }}
+        run: |
+          for v in DOMAIN_NAME CERTIFICATE_ARN GOOGLE_CLIENT_ID GOOGLE_SECRET_VERSION_ID GA_ID; do
+            [ -n "${!v}" ] || { echo "::error::変数 $v がない。docs/deploy.md 7章を参照"; exit 1; }
+          done
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      - run: npm run content && git diff --exit-code -- content # 模試の JSON が原稿と同じか
       - run: npm run typecheck
       - run: npm test
       - run: npm run build # validate + web build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run pdf # 印刷用の PDF（iPhone のホーム画面のアプリで共有する）
       - uses: aws-actions/configure-aws-credentials@v5
         with:
           role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
@@ -44,8 +59,12 @@ jobs:
           GA_ID: ${{ vars.GA_ID }}
           ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
           PHOTO_GRADING: ${{ inputs.photo_grading }}
+          DOMAIN_NAME: ${{ vars.DOMAIN_NAME }}
+          CERTIFICATE_ARN: ${{ vars.CERTIFICATE_ARN }}
+          GOOGLE_SECRET_VERSION_ID: ${{ vars.GOOGLE_SECRET_VERSION_ID }}
         run: |
           args=(-c "domainPrefix=$DOMAIN_PREFIX" -c "photoGrading=$PHOTO_GRADING")
+          args+=(-c "domainName=$DOMAIN_NAME" -c "certificateArn=$CERTIFICATE_ARN" -c "googleSecretVersionId=$GOOGLE_SECRET_VERSION_ID")
           [ -n "$GOOGLE_CLIENT_ID" ] && args+=(-c "googleClientId=$GOOGLE_CLIENT_ID")
           [ -n "$GA_ID" ] && args+=(-c "gaId=$GA_ID")
           [ -n "$ALERT_EMAIL" ] && args+=(-c "alertEmail=$ALERT_EMAIL")
