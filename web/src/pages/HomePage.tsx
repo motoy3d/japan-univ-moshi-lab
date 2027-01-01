@@ -43,6 +43,7 @@ function ExamLists({ exams, list, best, error }: { exams?: ExamListItem[]; list:
   const shown = (exams ?? []).filter((e) => subject === "all" || e.subject === subject);
   const mocks = shown.filter((e) => e.kind !== "practice");
   const practice = shown.filter((e) => e.kind === "practice");
+  const schools = [...new Set(mocks.map((e) => `${e.university}${e.faculty}`))];
   const bySubject = (xs: ExamListItem[]) => subjects.map((sub) => [sub, xs.filter((e) => e.subject === sub)] as const).filter(([, l]) => l.length > 0);
   const showSubjectHeads = subject === "all" && subjects.length > 1;
   const got = practice.filter((e) => best[e.id]).length;
@@ -99,8 +100,9 @@ function ExamLists({ exams, list, best, error }: { exams?: ExamListItem[]; list:
       <section className="home-sec" id="mocks" aria-labelledby="mocks-h">
         <header className="home-sec-head">
           <h2 id="mocks-h">模試</h2>
-          <p className="home-sec-meta">本番と同じ時間・形式{exams ? `、全${mocks.length}回` : ""}</p>
+          {exams && <p className="home-sec-meta">全{mocks.length}回</p>}
         </header>
+        {schools.map((s) => <p key={s} className="home-sec-claim">{s}の<span>本番と同じ時間・形式</span></p>)}
         <p className="home-sec-lead">本番どおりに受けるなら、印刷して紙で解くのがおすすめです。{getConfig().photoGrading ? "解答用紙は撮影して採点できます。" : "解き終えた答えを入力すると採点できます。"}</p>
         {!exams && !error && <div className="grid-mocks"><Skeletons n={5} cls="mock-skel" /></div>}
         {bySubject(mocks).map(([sub, items]) => (
@@ -161,9 +163,9 @@ function GuestHome() {
     <>
       <section className="hero hero-guest">
         <div className="hero-main">
-          <p className="hero-greet">慶應義塾大学 商学部　英語・世界史</p>
+          <p className="hero-greet">慶應義塾大学 商学部の</p>
           <h1 className="hero-title">本番と同じ形の予想模試</h1>
-          <p className="hero-sub">大問の並びも、設問の数も、本番に合わせて作っています。<b>無料・登録なし</b>で、すぐ受けられます。</p>
+          <p className="hero-sub">英語も世界史も、大問の並びと設問の数を本番に合わせて作っています。<b>無料・登録なし</b>で、すぐ受けられます。</p>
           <div className="row" style={{ marginTop: 14 }}>
             {firstPractice && <a className="btn btn-hero" href="#practice">大問演習（15〜25分）</a>}
             {firstMock && <a className="btn btn-ghost" href="#mocks">模試（本番と同じ時間）</a>}

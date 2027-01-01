@@ -32,6 +32,13 @@
 
 .result-hero p { text-wrap: balance; }
 
+/* トップ: 大学・学部名から題名まで、ひと続きで読ませる */
+.hero-guest .hero-greet { font-size: 17px; font-weight: 700; }
+
+/* 模試の見出しの下: どの大学・学部の本番と同じかを強調する */
+.home-sec-claim { margin: 6px 0 2px; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.home-sec-claim span { display: inline-block; background: linear-gradient(transparent 62%, color-mix(in srgb, #ffcf33 65%, transparent) 62%); }
+
 /* 模試の記念ステッカー（丸） */
 .grid-mocks { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 14px; max-width: 640px; }
 .mock-card { aspect-ratio: 1; max-width: 116px; padding: 0; gap: 0; border-radius: 50%; border: 2px dashed var(--muted); background: var(--surface-2); box-shadow: none; color: var(--ink); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.25; text-decoration: none; font-size: 13px; font-weight: 700; }
