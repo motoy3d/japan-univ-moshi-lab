@@ -6,10 +6,13 @@ const MAX_TARGETS = 3;
 import { allQuestions, scoreExam, stripAnswers, usesTwoDigitMarks } from "../../shared/scoring";
 import { bucketOf, deviationScore, toExamStats, topPercent } from "../../shared/stats";
 import {
+  CONTACT_TEXT_MAX,
+  CONTACT_TOPICS,
   FEEDBACK_REASONS,
   type AttemptDetail,
   type AttemptReview,
   type AttemptSummary,
+  type ContactRequest,
   type ExamListItem,
   type ExamWithKey,
   type FeedbackRequest,
@@ -19,7 +22,7 @@ import {
   type Profile,
   type SubmitAttemptRequest,
 } from "../../shared/types";
-import { newAttemptId, type FeedbackRecord, type Repo } from "./repo";
+import { CONTACT_KEEP_DAYS, newAttemptId, type FeedbackRecord, type Repo } from "./repo";
 import { itemStats, summarize } from "./admin";
 
 export interface ApiResponse {
@@ -50,6 +53,9 @@ export const LIMITS = {
   guestPerClientPerDay: 30,
   guestPerIpPerDay: 300,
   feedbackPerIpPerDay: 100,
+  contactPerIpPerDay: 10,
+  /** お問い合わせのサービス全体の1日の上限（通知メールの大量送信を防ぐ） */
+  contactTotalPerDay: 200,
   /** 撮影採点のサービス全体の1日の上限（API 費用の上限になる） */
   photoTotalPerDay: 300,
 };
@@ -67,6 +73,8 @@ export interface RequestContext {
 /** 環境ごとに差し替える外部処理（本番: S3 + 読み取り用 Lambda。ローカル・デモ: なし） */
 export interface Services {
   photo?: { start(userId: string, job: PhotoJob, images: string[]): Promise<void> };
+  /** お問い合わせが届いたことを運営者に知らせる（内容と返信先は渡さない） */
+  notifyContact?: () => Promise<void>;
   /** 退会時にログイン用のアカウント（Cognito）を削除する */
   deleteAccount?: (username: string) => Promise<void>;
 }
@@ -248,6 +256,27 @@ export async function route(
     return ok({ ok: true });
   }
 
+  // POST /contact （お問い合わせ。返信先のメールアドレスを含むので、ログには出さない）
+  if (method === "POST" && p === "/contact") {
+    const req = parse<ContactRequest>(rawBody);
+    if (!req || typeof req !== "object") return err(400, "リクエストが不正です");
+    if (typeof req.topic !== "string" || !Object.hasOwn(CONTACT_TOPICS, req.topic)) return err(400, "お問い合わせの種類を選んでください");
+    const email = typeof req.email === "string" ? req.email.trim() : "";
+    if (email.length > 254 || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return err(400, "メールアドレスの形式を確認してください");
+    const text = typeof req.text === "string" ? req.text.trim() : "";
+    if (!text) return err(400, "お問い合わせの内容を入力してください");
+    if (text.length > CONTACT_TEXT_MAX) return err(400, `内容は${CONTACT_TEXT_MAX}字以内で入力してください`);
+    if (ctx.ip && (await over(`contact:${ctx.ip}`, LIMITS.contactPerIpPerDay))) return err(429, "本日の送信回数の上限に達しました。明日またお試しください");
+    if (await over("contact:all", LIMITS.contactTotalPerDay)) return err(503, "本日の受付を終了しました。明日またお試しください");
+    await repo.putContact({ topic: req.topic, email, text, createdAt: new Date().toISOString() });
+    try {
+      await services.notifyContact?.();
+    } catch (e) {
+      console.error(e); // 保存はできているので、送信者には成功を返す（エラーログのアラームで運営者に届く）
+    }
+    return ok({ ok: true });
+  }
+
   // ---------- ここからログインが必要 ----------
   if (!userId) return err(401, "ログインが必要です");
 
@@ -327,6 +356,11 @@ export async function route(
     if (method === "GET" && p === "/admin/feedback") {
       const list = await repo.listFeedback(since);
       return ok(list.sort((a, b) => b.createdAt.localeCompare(a.createdAt)).slice(0, 500));
+    }
+    if (method === "GET" && p === "/admin/contacts") {
+      // 保存している全期間（1年）を返す
+      const list = await repo.listContacts(new Date(Date.now() - CONTACT_KEEP_DAYS * 86400 * 1000).toISOString());
+      return ok(list.sort((a, b) => b.createdAt.localeCompare(a.createdAt)));
     }
     m = p.match(/^\/admin\/exams\/([\w-]+)\/items$/);
     if (method === "GET" && m) {

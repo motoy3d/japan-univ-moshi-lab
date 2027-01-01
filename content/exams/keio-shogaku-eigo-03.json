@@ -36,7 +36,16 @@
           "premium 保険料",
           "legible 読み取れる"
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "保険は、単純に見える前提の上に成り立っている。大勢の個人がそれぞれ、起こる確率は低いが費用のかさむ災難の可能性を抱えているなら、わずかな額を共同の基金に出し合い、そこから少数の運の悪い人に補償を支払うことに合意できる、というものだ。計算に誤りはなく、この慣行の歴史も古い。地中海をまたいで交易する商人は、誰かが確率を計算できるようになるはるか前から、海上交易の危険を多くの出資者の間で分散させていた。{{b:1|しかし}}、この取り決めには、その計算が覆い隠している難点が含まれており、保険の歴史は、それを抑え込もうとする長い努力として読むことができる。",
+          "この難点が生じるのは、保険をかけるという行為が、保険をかけた人の行動を変えるからである。船に全額の保険がかかっている船主は、有能な船員や丈夫な船体に金をかける理由が少なくなる。火災の補償を受けられる家の主は、ろうそくの火を消すことに前ほど注意を払わなくなるかもしれない。経済学者はこの現象をモラルハザードと呼ぶ。これは、学術用語になるはるか前から保険業者が使っていた言葉で、人格の欠陥という元の意味は、しだいに、動機づけに重点を置いた、より中立的な意味に取って代わられた。加入者が不正直である必要はない。用心するのに費用がかかり、その利益の一部が他人のものになるというだけで十分なのだ。{{u:5|言い換えれば、保護は、それを手頃な価格に保つために欠かせない用心深さそのものを、損なう傾向があるのである}}。",
+          "二つ目の難点は、一つ目とは概念の上では別のものだが、しばしば混同される。それは、契約が結ばれる前に保険会社が何を確かめられるかに関わるものである。個人はふつう、自分自身のリスクについて、どの保険会社が得られるよりも良い情報を持っている。保険料が集団の平均的なリスクの水準に合わせて設定されると、その保険は、自分が用心深いと知っている人には高く見え、自分が無謀だと知っている人には安く見える。前者は加入を断るかもしれず、後者は喜んで加入するだろう。すると、加入し続ける人々の平均的なリスクは上がり、保険料のさらなる引き上げを招く。極端な場合には、この逆選択の過程によって市場が完全に{{b:2|崩壊し}}、買いたい人と売りたい人がいるのに、どのような取引の条件でも合意できなくなることがある。",
+          "保険会社は、こうした問題を減らすためにさまざまな手段を考え出してきたが、その工夫は示唆に富んでいる。免責額や一部負担金は、加入者に損失の一部を負担させ、それによって用心する動機をいくらか取り戻させる。検査や安全上の要件、保険金を請求していない実績に報いる保険料は、保険会社が、直接観察できない行動を監視することを可能にする。価格と補償をさまざまな割合で組み合わせた保険は、選ぶものを通じて自らのリスクを明かすよう、客に促す。保険料が安くなるのと引き換えに、高い免責額を進んで受け入れる運転者は、意図して{{b:3|いようといまいと}}、自分の慎重さへの自信を示しているのだ。{{u:6|こうした工夫のどれも、根底にある非対称性をなくすわけではない。それぞれが、それを我慢できる程度のものにしているだけである}}。",
+          "強制保険は、逆選択に対するより思い切った対策である。すべての運転者が賠償責任保険に入ることを、あるいはすべての住民が医療保険に加入することを法律で義務づけられれば、用心深い人はもはや集団から抜けることができず、保険料が上がり続ける悪循環は食い止められる。この解決策の代償は、選択の自由が失われることであり、それを正当化する根拠はふつう、保険に入っていない人が他人に負担をかけるという主張にある。その負担とは、賠償できない事故を起こすことであったり、費用を払えない救急治療を必要とすることであったりする。そのような負担が、強制を正当化するほど大きなものかどうかは、情報の経済学が光を当てることはできても、解決することはできない問題である。それは結局のところ、自由と公平さについての判断にかかっているからだ。",
+          "現代の技術は、こうした仕組みを一変させることを約束している。あるいは、一変させると脅かしている。車に取り付けられた装置は、契約者がどれほどの速さで、どれほど頻繁に運転するかを記録でき、身につける計測機器は、病気に備えて保険に入っている人の運動習慣を報告できる。そのような情報が手に入る{{b:4|につれて、その分だけ}}、モラルハザードと逆選択の両方を生み出していた保険会社の無知は、小さくなり始める。そうなれば、保険料は、一人ひとりの行動や特徴に合わせて、かつてない精度で決めることができる。",
+          "しかし、このような精度は逆説を生む。保険に価値があるのは、まさに、個人の間にどう分布しているかが前もって分からないリスクを、出し合って分かち合うからである。すべての構成員が、自分自身の災難にかかると予想される費用をちょうどその額だけ支払う集団は、もはや、意味のある形で分かち合う集団ではない。単なる個人の預金口座の寄せ集めにすぎない。遺伝、住んでいる地域、あるいは職業のために危険が高いと見なされる人々は、保険料が手の届かない額になっていることに気づくかもしれない。{{u:7|それは、彼らが不用意にふるまったからではなく、読み取れる存在になったからなのだ}}。このように、ある市場の失敗を正す情報が、それとは別の、おそらくもっと憂慮すべき形の排除を生み出すかもしれない。そして社会は、保険会社がどのような種類の知識を使うことを許されるべきかを、決めなければならなくなるだろう。"
+        ]
       },
       "groups": [
         {
@@ -214,12 +223,12 @@
       "instruction": "次の英文を読み、（11）〜（19）の設問について最も適切なものを選択肢 1〜4 から選び、その番号を解答用紙A（マークシート）の解答欄（11）〜（19）にマークしなさい。",
       "passage": {
         "paragraphs": [
-          "In 1805, a young man from a well-to-do Boston family began to take seriously an idea that most of his acquaintances {{b:11}} as a joke. Frederic Tudor proposed to cut ice from the frozen ponds of New England, pack it into the holds of ships, and sell it in the Caribbean, where the heat lasted all year and ice was almost unknown. To the people of Boston, ice was a nuisance to be cleared from doorsteps, not a product that anyone would pay for. He was only in his early twenties and had little experience of business. Tudor saw it differently. Ice cost almost nothing to produce, and in the right place, he believed, it might be worth a great deal.",
+          "In 1805, a young man from a well-to-do Boston family began to take seriously an idea that most of his acquaintances {{b:11}} as a joke. Frederic Tudor proposed to cut ice from the frozen ponds of New England, pack it into the holds of ships, and sell it in the Caribbean, where the heat lasted all year and ice was almost unknown. To the people of Boston, ice was a nuisance to be cleared from doorsteps, not a product that anyone would pay for. Tudor, who was only in his early twenties and had little experience of business, saw it differently. Ice cost almost nothing to produce, and in the right place, he believed, it might be worth a great deal.",
           "His first voyage, in 1806, was a commercial disaster. A ship carrying his ice reached the island of Martinique, but Tudor had no place to store the cargo and no customers who knew what to do with it. Much of the ice melted while he tried to explain its uses, and the venture lost money. Years of further losses followed. Lenders refused to support him, and at one point his debts were so large that he was briefly held in a debtors' prison. {{u:14|Most of his contemporaries concluded that he had simply chosen the wrong thing to sell}}.",
           "Tudor, however, drew a different lesson. The problem, he decided, was not the product but everything around it. Ice could not be sold until buyers had somewhere to keep it, so he built insulated ice houses in the ports he supplied. It could not be sold until people wanted it, so he persuaded bartenders to serve cold drinks at the same price as warm ones, confident that customers who had tasted them would never want to go back. He experimented with ways of reducing melting at sea and eventually found that sawdust, a waste product that lumber mills were glad to give away, made a cheap and effective insulator. Each of these steps either lowered his costs or {{b:12}} his market, and by the 1820s the business had begun to show a profit.",
           "The supply side of the trade was transformed as well. Cutting ice by hand with saws and axes was slow, and it produced blocks of irregular size that were difficult to stack. In the mid-1820s, Nathaniel Wyeth, one of Tudor's suppliers, introduced a horse-drawn cutter that scored the frozen surface of a pond into a grid, allowing workers to split it into blocks of the same size. {{u:15|Uniform blocks could be packed tightly together, and tightly packed ice melted far more slowly}}. Within a few years the harvest had become something close to an industrial operation, employing large crews of seasonal workers on ponds across New England.",
           "The most remarkable demonstration of what the system could achieve came in 1833, when a ship loaded with New England ice sailed from Boston to Calcutta, a voyage of about four months that took it twice across the equator. A large part of the cargo survived the journey, and its arrival caused a sensation among residents of a city that had never had a reliable supply of ice. For decades afterward, ice from Massachusetts was a regular import in India.",
-          "By the middle of the century, ice had changed from a luxury into something close to a necessity in many American cities. Households kept perishable food in wooden iceboxes; brewers used ice to make beer in summer; and railroad cars cooled with ice allowed meat and fruit to travel hundreds of miles to market. Fishing fleets packed their catch in ice so that it could be sold far from the coast, and hotels and hospitals came to depend on regular deliveries. The writer Henry David Thoreau, living beside Walden Pond in the 1840s, watched teams of laborers harvest its ice and {{b:13}} on the thought that water from his pond might end up in the glasses of people in distant tropical cities.",
+          "By the middle of the century, ice had changed from a luxury into something close to a necessity in many American cities. Households kept perishable food in wooden iceboxes; brewers used ice to make beer in summer; and before long, railroad cars cooled with ice would allow meat and fruit to travel hundreds of miles to market. Fishing fleets packed their catch in ice so that it could be sold far from the coast, and hotels and hospitals came to depend on regular deliveries. The writer Henry David Thoreau, living beside Walden Pond in the 1840s, watched teams of laborers harvest its ice and {{b:13}} on the thought that water from his pond might end up in the glasses of people in distant tropical cities.",
           "The natural ice trade did not last. Mechanical refrigeration, developed during the second half of the nineteenth century, allowed ice to be manufactured anywhere and in any season, and growing concern about pollution made consumers suspicious of ice cut from ponds near expanding towns. Ice companies tried for a time to compete by stressing the purity of their product, but the expense of cutting, storing, and shipping natural ice could not match the convenience of a machine. By the early twentieth century, the great harvests had largely come to an end. {{u:16|Yet the habits that Tudor had worked so hard to create outlived the industry that created them}}: the expectation of cold drinks in hot weather, fresh food carried over long distances, and kitchens organized around keeping things cool."
         ],
         "notes": [
@@ -228,7 +237,16 @@
           "score 刻み目をつける",
           "perishable 腐りやすい"
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "1805年、ボストンの裕福な家庭の若者が、知人のほとんどが冗談だと{{b:11|一蹴した}}アイデアを、本気で考え始めた。フレデリック・テューダーは、ニューイングランドの凍った池から氷を切り出し、船倉に詰めて、一年中暑さが続き、氷がほとんど知られていないカリブ海地域で売ろうと提案したのだ。ボストンの人々にとって、氷は玄関先から取り除くべき厄介物であって、誰かが金を払うような商品ではなかった。だが、まだ20代の初めで商売の経験もほとんどなかったテューダーの見方は違った。氷は生産するのにほとんど費用がかからず、しかるべき場所でなら大きな価値を持つかもしれない、と彼は信じていた。",
+          "1806年の最初の航海は、商売としては大失敗だった。彼の氷を積んだ船はマルティニーク島に着いたが、テューダーには積み荷を保管する場所がなく、氷をどうすればよいかを知っている客もいなかった。彼が使い道を説明しようとしている間に氷の多くは溶け、この事業は損失を出した。その後も何年も損失が続いた。金の貸し手は彼への援助を断り、一時は借金があまりに膨らんで、債務者監獄に短期間入れられたこともあった。{{u:14|同時代の人々のほとんどは、彼は単に売る物の選択を誤ったのだと結論づけた}}。",
+          "しかし、テューダーは別の教訓を引き出した。問題は商品ではなく、それを取り巻くすべてのものにある、と彼は判断したのだ。買い手に保管する場所がなければ氷は売れない。そこで彼は、氷を届ける港に断熱した氷室を建てた。人々が欲しがらなければ氷は売れない。そこで彼は、冷たい飲み物を温い飲み物と同じ値段で出すようバーテンダーを説得した。一度味わった客は決して元に戻りたがらないだろうという自信があったのだ。彼は、海上で氷が溶けるのを減らす方法を試し、やがて、製材所が喜んでただでくれる廃棄物であるおがくずが、安くて効果的な断熱材になることを発見した。こうした一つひとつの手立てが、費用を下げるか、市場を{{b:12|広げるか}}のどちらかの働きをし、1820年代までには、この事業は利益を出し始めていた。",
+          "この商売の供給の側も一変した。のこぎりや斧を使って手作業で氷を切るのは時間がかかり、できる塊は大きさがふぞろいで、積み重ねにくかった。1820年代の半ば、テューダーに氷を供給していた一人であるナサニエル・ワイエスが、馬に引かせる切断機を導入した。これは、凍った池の表面に格子状の刻み目をつけるもので、作業員はそれに沿って、氷を同じ大きさの塊に割ることができた。{{u:15|形のそろった塊は互いにすき間なく詰めることができ、すき間なく詰めた氷は、はるかにゆっくりと溶けた}}。数年のうちに、氷の採取は工業的な事業に近いものになり、ニューイングランド各地の池で、季節労働者の大集団を雇うようになった。",
+          "この仕組みに何ができるかを最も見事に示す出来事は、1833年に起きた。ニューイングランドの氷を積んだ船が、ボストンからカルカッタへ、赤道を二度越える約4か月の航海に出たのである。積み荷の大部分は航海を乗り切り、その到着は、氷が安定して手に入ったことの一度もない都市の住民の間に、大きな興奮を巻き起こした。その後何十年もの間、マサチューセッツの氷は、インドに定期的に輸入された。",
+          "19世紀の半ばまでに、氷は、アメリカの多くの都市で、ぜいたく品から必需品に近いものへと変わっていた。家庭では腐りやすい食品を木製の冷蔵箱に保存し、醸造業者は夏にビールを造るのに氷を使った。まもなく、氷で冷やした鉄道車両のおかげで、肉や果物を何百マイルも離れた市場まで運べるようにもなる。漁船団は、とれた魚を海岸から遠く離れた所でも売れるように氷詰めにし、ホテルや病院は、定期的な配達に頼るようになった。1840年代にウォールデン池のほとりに住んでいた作家ヘンリー・デイヴィッド・ソローは、作業員の集団がその池の氷を採取するのを眺め、自分の池の水が、遠い熱帯の都市の人々のグラスに入ることになるかもしれないという考えに{{b:13|思いをめぐらせた}}。",
+          "天然氷の商売は長くは続かなかった。19世紀の後半に発達した機械による冷却のおかげで、氷はどこでも、どの季節でも製造できるようになった。また、汚染への懸念が高まり、消費者は、拡大する町の近くの池から切り出された氷に疑いの目を向けるようになった。氷の会社はしばらくの間、自社の製品の純粋さを強調して対抗しようとしたが、天然氷を切り出し、保管し、輸送する費用をかけていては、機械の便利さにかなわなかった。20世紀の初めまでに、大規模な氷の採取はほぼ終わりを迎えていた。{{u:16|しかし、テューダーがあれほど苦労して作り出した習慣は、それを生み出した産業よりも長く生き延びた}}。暑い時期には冷たい飲み物があるという期待、長い距離を運ばれる新鮮な食品、そして、物を冷やしておくことを中心に整えられた台所である。"
+        ]
       },
       "groups": [
         {
@@ -300,7 +318,7 @@
               ],
               "points": 5,
               "answer": 2,
-              "explanation": "the wrong thing to sell は『売る物の選び方を誤った』、つまり氷はそもそも商売にならないと考えた、ということ。直後の段落でテューダーは「問題は商品ではなくその周り」と別の教訓を引き出しており、それと対比されている。2 が一致。1・3・4 は本文にない。"
+              "explanation": "the wrong thing to sell は『売る物の選び方を誤った』、つまり氷はそもそも商売にならないと考えた、ということ。第3段落でテューダーは「問題は商品ではなくその周り」と別の教訓を引き出しており、それと対比されている。2 が一致。1・3・4 は本文にない。"
             },
             {
               "id": "m15",
@@ -403,7 +421,16 @@
           "cubicle （仕切られた）小部屋",
           "surveillance 監視"
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "新しいオフィスビルに入ってみれば、ほとんどどこでも同じ配置を目にするだろう。壁のない長い机の列、正面がガラス張りのいくつかの会議室、そしておそらく、カフェのように見えるよう設計された台所。オープンプランのオフィスは、社員には、現代的で平等な職場の象徴として、経営者には、新しいアイデアが生まれるとされる即興の会話を促す方法として、売り込まれている。また、{{b:20|偶然ではなく}}、全員に個室を与えるよりもかなり安い。私は、これらの利点のうち最後のものが、最初の二つよりもはるかによくその人気を説明している、と言いたい。",
+          "自然に生まれる協働への期待は、壁を取り払うことを支持する最も魅力的な論拠であり、また、証拠による裏づけが最も乏しい論拠でもある。企業が仕切りのあるオフィスから開放的なオフィスに移った後に実際に何が起こるかを研究者が測定すると、対面での会話は増えるどころか減っていることが多かった。一言一句が人に聞こえると分かっている社員は、ヘッドホンとメッセージに引きこもる傾向があり、机越しの誰にでも聞こえるやり取りよりも、画面上の私的なやり取りを好む。人に聞かれずに普通の会話をするためだけに、会議室を予約する人さえいる。{{u:23|結局のところ、人々を隔てていたのは壁ではなかったのだ}}。",
+          "オープンオフィスが確実に生み出すのは、中断である。集中について研究している心理学者は、ほんの一瞬気を散らされただけでも、それ自体よりも長く続く損失が生じうることを示している。同僚の質問に答えた後、途切れた思考の流れを取り戻すのに、数分かかることもあるのだ。そうした質問が、電話や会話、通り過ぎる同僚の動きとともに絶えずやって来る環境では、持続的な集中は、日常的なものではなく{{b:21|例外的な}}ものになる。多くの社員は、難しい仕事を終わらせる必要のある日には、早く来たり、遅くまで残ったり、在宅で働いたりして対処する。つまり彼らは、{{u:24|オフィスが想定していない時間と場所で、本当の仕事をしている}}のである。",
+          "オープンプランを擁護する人々は、こうした損失は、透明性を得るための妥当な代価だと答える。壁のない部屋では、誰も身を隠すことができず、管理職は目につきやすく話しかけやすくなり、役員には角部屋、その他の全員には狭い仕切りの小部屋という、昔ながらの階層は消える、というのだ。この主張には一理ある。しかし、見えることは平等であることと同じではない。常に人から見られているということは、いつでも個室を予約できる上級幹部と、それができない若手社員とでは、まったく違う経験である。この配置は階層の象徴を取り除く{{b:22|ものの}}、多くの場合、その実質はそのまま残し、しかも、より目立たない形の監視を持ち込んでいる。",
+          "だからといって、すべての企業が個室のオフィスに戻るべきだというわけではない。仕事の種類によっては、互いに近くにいることが確かに役に立つ。目前に迫った締め切りに間に合わせようと急ぐ小さなチームや、速報に対応する記者の集団は、騒音によって失うものよりも、絶え間ない接触から得るもののほうが多いかもしれない。間違いは、そのようなチームに合うものが誰にでも合うと思い込み、一部の活動の必要に合わせて建物全体を設計してしまうことである。執筆、分析、プログラミングなど、持続的な注意力を必要とする仕事は、現代のオフィスが生み出すべきものの大きな割合を占めており、オープンプランが最も苦手とするのは、まさにこの種の仕事なのだ。にぎやかな部屋の活気を楽しんでいる社員でさえ、最も骨の折れる仕事はもっと静かな場所のために取っておくと認めることが多い。",
+          "より良いやり方は、社員が日中に実際に何をしているのかを問うことから始め、それに合う空間を設計することだろう。静かな部屋、共用のテーブル、仕切られた会議用の空間を組み合わせることを試み、社員が仕事の変化に応じてその間を移動できるようにした企業もある。また、一日のうちの特定の時間帯を中断から守る規則を取り入れた企業もある。こうした解決策は、同じ形の机を並べるより費用がかかるが、{{u:25|注意力を、お金をかける価値のある資源として扱っている}}。自社の高価な設備を雨ざらしにすることなど決してない会社が、社員の集中力を絶え間ない騒音にさらすことは、何とも思っていないのだ。",
+          "オープンプランのオフィスは、すぐにはなくならないだろう。節約できる額があまりに大きく、開放的だというイメージがあまりに魅力的だからだ。しかし企業は、少なくとも、なぜそれを選ぶのかについて率直であるべきだ。本当の理由が費用なら、そう言うべきであり、その節約を、考えることのできない社員の生産性の低下と比べて検討すべきである。企業は、最も安いオフィスとは、1平方メートル当たりの費用が最も低いオフィスではなく、人々が、そのために雇われた仕事をすることのできるオフィスだということに、気づくかもしれない。"
+        ]
       },
       "groups": [
         {
@@ -500,10 +527,10 @@
               "category": "paraphrase",
               "prompt": "Which one of the following best explains underlined (25)?",
               "choices": [
-                "employees should pay for the use of quiet rooms out of their own salaries",
-                "attention can be measured as precisely as the cost of office space",
-                "such designs recognize that the ability to concentrate is valuable enough to justify extra cost",
-                "expensive equipment deserves more protection than employees' concentration"
+                "Employees should pay for the use of quiet rooms out of their own salaries.",
+                "Attention can be measured as precisely as the cost of office space.",
+                "Such designs recognize that the ability to concentrate is valuable enough to justify extra cost.",
+                "Expensive equipment deserves more protection than employees' concentration."
               ],
               "points": 5,
               "answer": 3,
@@ -523,7 +550,7 @@
               ],
               "points": 5,
               "answer": 4,
-              "explanation": "第1段落末で「最後の利点（安さ）のほうが前の二つよりずっとよく人気を説明する」と述べ、最終段落でも If the real reason is cost と繰り返している。4 が一致。1・2 は筆者が疑っている表向きの理由。3 は本文にない。"
+              "explanation": "第1段落末で「最後の利点（安さ）のほうが前の二つよりずっとよく人気を説明する」と述べ、第7段落でも If the real reason is cost と繰り返している。4 が一致。1・2 は筆者が疑っている表向きの理由。3 は本文にない。"
             },
             {
               "id": "m27",
@@ -708,9 +735,15 @@
           "Crowdfunding platforms allow anyone with an idea to ask the public for money. A designer who has invented a new kind of backpack, for example, can post a video describing the product and invite strangers to {{b:37}} money in advance in exchange for an early copy. If enough people contribute, the project goes ahead; if not, the money is returned. Supporters of this model argue that it gives inventors access to capital that banks and investors would never provide.",
           "Yet the arrangement places most of the risk on the people least able to {{b:38}} it. Backers are not investors: they receive no share of the profits if the product succeeds, and they have little legal protection if it fails. Studies of completed campaigns have found that many projects deliver their rewards late, and that some never deliver at all. Because platforms usually take a percentage of the money raised regardless of the outcome, they have limited {{b:39}} to examine projects carefully before they are launched.",
           "Crowdfunding also changes the relationship between maker and customer. Backers often feel a personal {{b:40}} to the projects they support, offering suggestions, spreading the word, and forgiving delays that they would never accept from an ordinary shop. This loyalty is valuable, but it can also be exploited. Creators who {{b:41}} the difficulty of manufacturing may continue to collect money long after it has become clear that the promised product cannot be made at the promised price.",
-          "None of this makes crowdfunding {{b:42}}. For small creative projects, such as an album or a short film, the model works well, and the risks are modest. But backers of more ambitious products would do well to remember that they are not shopping. They are lending money, without interest, to strangers, on the strength of a video."
+          "None of this makes crowdfunding {{b:42}}. For small creative projects, such as an album or a short film, the model works well, and the risks are modest. But backers of more ambitious products would do well to remember that they are not shopping. They are handing over money in advance, with no guarantee of a return, to strangers, on the strength of a video."
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "クラウドファンディングのサイトを使えば、アイデアのある人は誰でも、一般の人々に資金を求めることができる。たとえば、新しい種類のリュックサックを考案したデザイナーは、製品を説明する動画を投稿し、早期の製品と引き換えに前もってお金を{{b:37|出すと約束する}}よう、見知らぬ人々に呼びかけることができる。十分な人数が資金を出せば計画は進められ、そうでなければお金は返される。この方式を支持する人々は、これによって発明家が、銀行や投資家なら決して提供しないような資金を得られるようになると主張する。",
+          "しかし、この仕組みは、リスクの大半を、それを{{b:38|評価する}}ことが最も難しい人々に負わせている。支援者は投資家ではない。製品が成功しても利益の分配は受けられず、失敗しても法的な保護はほとんどない。終了した企画の研究によれば、多くの計画で返礼品の提供が遅れ、中にはまったく提供されないものもある。サイトはふつう、結果にかかわらず、集まった金額の一定の割合を受け取るので、開始前に計画を注意深く審査する{{b:39|動機}}が乏しい。",
+          "クラウドファンディングはまた、作り手と客の関係も変える。支援者は、自分が支援する計画に個人的な{{b:40|愛着}}を感じることが多く、提案をしたり、評判を広めたり、普通の店なら決して受け入れないような遅れを許したりする。この忠誠心は貴重だが、悪用されることもある。製造の難しさを{{b:41|過小評価する}}作り手は、約束した製品を約束した価格では作れないことが明らかになったずっと後も、お金を集め続けるかもしれない。",
+          "だからといって、クラウドファンディングが{{b:42|無価値}}だというわけではない。アルバムや短編映画のような小さな創作の計画では、この方式はうまく機能し、リスクもそれほど大きくない。しかし、もっと野心的な製品を支援する人々は、自分は買い物をしているのではないということを、覚えておいたほうがよいだろう。彼らは、動画だけを根拠に、何の見返りの保証もなく、見知らぬ人に前もってお金を渡しているのである。"
+        ]
       },
       "groups": [
         {
@@ -804,7 +837,7 @@
               ],
               "points": 2,
               "answer": 2,
-              "explanation": "None of this makes crowdfunding worthless.「だからといって無価値になるわけではない」。直後に「小さな創作プロジェクトではうまく機能する」と続く。worthwhile・invaluable（非常に価値がある）・priceless では『価値がないわけではない』の否定にならず、前段落の批判ともつながらない。"
+              "explanation": "None of this makes crowdfunding worthless.「だからといって無価値になるわけではない」。直後に「小さな創作プロジェクトではうまく機能する」と続く。worthwhile・invaluable（非常に価値がある）・priceless では『価値がないわけではない』の否定にならず、第3段落の批判ともつながらない。"
             }
           ]
         }
@@ -822,7 +855,10 @@
             "paragraphs": [
               "Countries differ widely in the proportion of citizens registered as organ donors, and the differences are difficult to explain by culture or religion alone. In several European countries where citizens are automatically counted as donors unless they choose to opt out, registration rates are very high, often above ninety percent. In neighboring countries with similar populations, where citizens must take action to sign up, the rates are far lower. Surveys suggest that people in the two groups of countries hold similar views about organ donation. What differs is mainly the option that applies to those who never make a decision at all."
             ],
-            "source": "[Original passage written for this mock exam]"
+            "source": "[Original passage written for this mock exam]",
+            "translation": [
+              "臓器提供者として登録されている国民の割合は国によって大きく異なり、その違いを文化や宗教だけで説明するのは難しい。脱退することを自ら選ばない限り、国民が自動的に提供者とみなされるいくつかのヨーロッパの国では、登録率は非常に高く、90パーセントを超えることも多い。人々の構成がよく似た隣の国でも、登録するために国民が行動を起こさなければならない国では、その率ははるかに低い。調査によれば、この二つのグループの国々の人は、臓器提供について似たような考えを持っているようだ。違うのは主に、何も決めないままの人にどの選択肢が適用されるか、という点である。"
+            ]
           },
           "questions": [
             {
@@ -851,7 +887,10 @@
             "paragraphs": [
               "In 1950, a New York businessman founded a company that allowed members to eat at participating restaurants without paying cash. Instead, members signed for their meals, and the company paid the restaurants and sent members a single bill at the end of each month, which had to be paid in full. The early cards were made of cardboard and were accepted by only a small number of restaurants in the city. Restaurants paid the company a percentage of each bill, accepting the charge because members tended to spend more freely when they did not have to hand over money at the table."
             ],
-            "source": "[Original passage written for this mock exam]"
+            "source": "[Original passage written for this mock exam]",
+            "translation": [
+              "1950年、ニューヨークのある実業家が、加盟レストランで会員が現金を払わずに食事をできるようにする会社を設立した。会員は現金の代わりに食事代の伝票に署名し、会社がレストランに代金を支払って、毎月の終わりに会員に1枚の請求書を送った。その請求は、全額を支払わなければならなかった。初期のカードは厚紙でできており、使えるのは市内のごく少数のレストランだけだった。レストランは、請求額の一定の割合を会社に支払った。会員は、その場でお金を渡す必要がないと、より気前よく使う傾向があったので、店はこの手数料を受け入れたのである。"
+            ]
           },
           "questions": [
             {
@@ -880,7 +919,10 @@
             "paragraphs": [
               "Online reviews are often treated as a simple measure of quality, but the way they are collected distorts the picture. People who are extremely pleased or extremely angry are far more likely to write a review than those whose experience was merely adequate, so the average rating reflects the most emotional customers rather than the typical one. Platforms add to the problem by displaying products with many reviews more prominently, which makes popular products more popular regardless of their merits. A shopper who wants a reliable judgment would do better to read the content of a few moderate reviews than to trust a star rating."
             ],
-            "source": "[Original passage written for this mock exam]"
+            "source": "[Original passage written for this mock exam]",
+            "translation": [
+              "オンラインのレビューは、質を測る単純な尺度として扱われることが多いが、その集められ方のせいで、実態はゆがんで見える。極端に満足した人や極端に怒っている人は、経験がまずまずというだけだった人よりも、レビューを書く可能性がはるかに高い。そのため、評価の平均は、典型的な客ではなく、最も感情的な客を反映することになる。サイトの側も、レビューの多い商品をより目立つように表示することで、この問題を悪化させており、その結果、人気のある商品は、その良し悪しにかかわらず、さらに人気になる。信頼できる判断を求める買い物客は、星の数による評価を信じるよりも、中程度の評価のレビューをいくつか選んで、その中身を読むほうがよいだろう。"
+            ]
           },
           "questions": [
             {
@@ -909,7 +951,10 @@
             "paragraphs": [
               "Self-service checkouts were introduced in supermarkets with the promise of shorter lines and lower costs. In practice, they have shifted work from paid staff to customers, who now scan, bag, and solve problems with the machines themselves. Stores have also found that errors and theft are more common at these checkouts, and many now employ attendants to watch over them, which reduces the expected savings. Some customers like the speed and privacy; others resent doing unpaid labor for a company that once did it for them. The machines are neither the triumph nor the disaster they are sometimes said to be; they are a trade-off that stores should evaluate honestly."
             ],
-            "source": "[Original passage written for this mock exam]"
+            "source": "[Original passage written for this mock exam]",
+            "translation": [
+              "セルフレジは、行列が短くなり費用が下がるという約束とともに、スーパーマーケットに導入された。実際には、それは仕事を、有給の店員から客へと移した。今では客が自分で商品を読み取らせ、袋に詰め、機械の問題を解決している。店はまた、このようなレジでは間違いや盗難がより多いことにも気づき、今では多くの店が、見張りの係員を雇っている。そのため、見込んでいた節約の効果は小さくなっている。速さと、人に見られずに済むことを気に入っている客もいれば、かつては会社が自分のためにしてくれていた仕事を、その会社のために無給でさせられることに腹を立てる客もいる。この機械は、ときに言われるような大成功でも大失敗でもない。店が正直に評価すべき、得失の交換なのである。"
+            ]
           },
           "questions": [
             {
@@ -941,7 +986,11 @@
           "Before the middle of the nineteenth century, shopping in most cities was a tense affair. Prices were rarely displayed, customers were expected to bargain, and many shopkeepers {{w:a}} visitors to handle goods that they had not yet agreed to buy. The department stores that appeared in Paris, London, and New York changed these habits. Prices were fixed and marked on every item, customers could wander through the building without any obligation to purchase, and unwanted goods could be returned.",
           "The new stores {{w:b}} because they turned shopping into a form of entertainment, with reading rooms, restaurants, and seasonal displays. Some even {{w:c}} money to regular customers, allowing them to pay for expensive goods over several months. The cost of maintaining enormous buildings and large staffs was {{w:d}} by the profits from selling in great volume. In the twentieth century, as shoppers moved to the suburbs and later online, many of the great stores {{w:e}} in size or closed altogether. Yet much of what they started has never been {{w:f}}: we still expect prices to be marked, and we still assume we may look without buying."
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "19世紀の半ばより前は、ほとんどの都市で、買い物は気の張るものだった。値段が表示されていることはめったになく、客は値段の交渉をするものとされ、多くの店主は、来た人が、まだ買うと決めていない商品に手を触れることを{{w:a|禁じていた}}。パリ、ロンドン、ニューヨークに現れた百貨店は、こうした習慣を変えた。値段は固定されて一つひとつの商品に表示され、客は購入する義務を何も負わずに建物の中を見て回ることができ、不要になった商品は返品することができた。",
+          "新しい店が{{w:b|繁盛した}}のは、読書室やレストラン、季節の飾りつけを備えて、買い物を娯楽の一つに変えたからである。中には、常連客にお金を{{w:c|貸し}}、高価な商品の代金を数か月にわたって支払えるようにした店さえあった。巨大な建物と大勢の従業員を維持する費用は、大量に売ることから得られる利益によって{{w:d|まかなわれた}}。20世紀になると、買い物客が郊外へ、後にはインターネットへと移るにつれて、大きな店の多くは規模を{{w:e|縮小する}}か、すっかり閉店した。しかし、それらの店が始めたことの多くは、一度も{{w:f|元に戻されて}}いない。私たちは今でも、値段が表示されているものと思い、買わずに見るだけでもよいと考えている。"
+        ]
       },
       "groups": [
         {
@@ -1090,7 +1139,11 @@
           "Advertising has always involved a degree of {{w:a}}: its purpose is not merely to inform customers but to change their minds. Most people accept this, and few would regard a cheerful slogan or an attractive photograph as an act of {{w:b}}. We know that the advertiser wants to sell us something, and we discount the message accordingly, much as we would discount the praise of a salesperson.",
           "Problems arise, however, when the commercial {{w:c}} behind a message is hidden. Posts by online influencers, for example, may look like personal recommendations even when a company has paid for them, and followers who trust the person may not realize that they are reading an advertisement. Regulators in many countries now require such posts to be clearly labeled. The rules have met {{w:d}} from some creators, who argue that labeling every post interferes with the {{w:e}} of a legitimate livelihood. Yet the requirement asks very little: it does not forbid paid posts, but simply asks that readers be told what they are reading."
         ],
-        "source": "[Original passage written for this mock exam]"
+        "source": "[Original passage written for this mock exam]",
+        "translation": [
+          "広告には、常にある程度の{{w:a|説得}}が伴ってきた。その目的は、単に客に情報を伝えることではなく、客の考えを変えることだからだ。ほとんどの人はこれを受け入れており、陽気な宣伝文句や魅力的な写真を{{w:b|欺く}}行為だとみなす人はほとんどいないだろう。私たちは、広告主が自分に何かを売りたがっているのだと知っており、販売員のほめ言葉を割り引いて聞くのと同じように、広告の言うことも、それに応じて割り引いて受け取るのである。",
+          "しかし、メッセージの背後にある商業的な{{w:c|意図}}が隠されていると、問題が生じる。たとえば、ネット上のインフルエンサーの投稿は、企業がその投稿に金を払っている場合でさえ、個人的なおすすめのように見えることがあり、その人を信頼しているフォロワーは、自分が広告を読んでいることに気づかないかもしれない。今では多くの国の規制当局が、そのような投稿には、はっきりと表示をつけるよう義務づけている。この規則は、一部の作り手からの{{w:d|抵抗}}に遭っている。すべての投稿に表示をつけることは、正当な生計の手段を{{w:e|追求すること}}の妨げになる、というのが彼らの主張だ。しかし、この義務が求めていることはごくわずかである。有料の投稿を禁じるのではなく、読者が何を読んでいるのかを読者に知らせるよう求めているだけなのだ。"
+        ]
       },
       "groups": [
         {
@@ -1145,9 +1198,10 @@
               "category": "noun-form",
               "points": 3,
               "answer": [
-                "deception"
+                "deception",
+                "deceit"
               ],
-              "explanation": "an act of + 名詞。deceive → deception「欺くこと」。明るい宣伝文句を『欺く行為』とは思わない。"
+              "explanation": "an act of + 名詞。deceive → deception「欺くこと」（deceit も可）。明るい宣伝文句を『欺く行為』とは思わない。"
             },
             {
               "id": "w9",

@@ -67,6 +67,7 @@ CloudFront の URL（`*.cloudfront.net`）と接頭辞のログイン用ドメ�
 
 ```bash
 npm run build
+npm run pdf   # 印刷用の PDF（初回は npx playwright install chromium が必要）
 cd infra && npx cdk deploy --profile motoikataoka \
   -c domainPrefix=moshi-lab -c alertEmail=<通知先メール> \
   -c domainName=moshi-lab.com -c certificateArn=<us-east-1 の証明書の ARN>
@@ -86,6 +87,6 @@ Google ログイン・GA4・撮影採点を有効にしたあとは、`-c google
 
 ## 7. デプロイ
 
-GitHub の Actions → `deploy` → Run workflow。撮影採点を有効にするときは `photo_grading` にチェックを入れる。
+GitHub の Actions → `deploy` → Run workflow。リポジトリの変数に `DOMAIN_NAME`・`CERTIFICATE_ARN`・`GOOGLE_CLIENT_ID`・`GOOGLE_SECRET_VERSION_ID`・`GA_ID` がないと、独自ドメインやログインの設定が外れるのを防ぐため最初に止まる（未設定のあいだは 6.6 の方法を使う）。撮影採点を有効にするときは `photo_grading` にチェックを入れる。
 
 Claude Code のセッションからも、GitHub の連携でこのワークフローを起動し、結果（ログと出力）を確認できる。AWS の認証情報はセッションには置かない。

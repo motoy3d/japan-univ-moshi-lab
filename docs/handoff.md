@@ -108,7 +108,7 @@ npm run build          # validate + web build + check-bundle
 PW_CHROMIUM=<chromiumのパス> npm run e2e   # E2E（PW_CHROMIUM は省略可）
 npm -w infra run synth # CDK の合成確認（infra/package.json 参照）
 ```
-- 問題を直したら: 原稿の Python を直す → `python3 scripts/build-keio-shogaku-NN.py` → `npm run validate` → `npm test`。
+- 問題を直したら: 原稿の Python を直す → `python3 scripts/build-keio-shogaku-NN.py` → `npm run review -- show <模試ID>` で読んで確かめ `sign` → `npm run validate` → `npm test`。
 - デザイン確認用の切り替えパネルは `?design=1` を付けたときだけ表示。一覧は `/design`。
 
 ## 6. 必ず読む文書

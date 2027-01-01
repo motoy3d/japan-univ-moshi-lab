@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import type { AttemptDetail, PhotoJob, Profile } from "../../shared/types";
 import type { RawStats } from "../../shared/stats";
-import type { FeedbackRecord, Repo } from "./repo";
+import type { ContactRecord, FeedbackRecord, Repo } from "./repo";
 
 interface Data {
   attempts: Record<string, AttemptDetail[]>;
@@ -10,6 +10,7 @@ interface Data {
   profiles: Record<string, Profile>;
   guests?: { clientId: string; attempt: AttemptDetail }[];
   feedback?: FeedbackRecord[];
+  contacts?: ContactRecord[];
   photoJobs?: Record<string, PhotoJob[]>;
   hits?: Record<string, number>;
   keyViews?: Record<string, string>;
@@ -71,6 +72,13 @@ export class MemoryRepo implements Repo {
   async putFeedback(item: FeedbackRecord) {
     (this.data.feedback ??= []).push(item);
     this.save();
+  }
+  async putContact(item: ContactRecord) {
+    (this.data.contacts ??= []).push(item);
+    this.save();
+  }
+  async listContacts(since: string) {
+    return (this.data.contacts ?? []).filter((c) => c.createdAt >= since);
   }
   async putPhotoJob(userId: string, job: PhotoJob) {
     const list = ((this.data.photoJobs ??= {})[userId] ??= []);

@@ -1,4 +1,5 @@
-import { printWhenFontsReady } from "../fonts";
+import { TermsNote } from "../components/TermsNote";
+import { isHomeScreenApp, PrintButton } from "../components/PrintButton";
 import { useSerifFont } from "../fonts";
 import { useState } from "react";
 import { useParams, useSearchParams, Link } from "react-router-dom";
@@ -62,6 +63,7 @@ export function SelfGradeKeyPage() {
           <Link className="btn" to={`/exams/${id}/take?mode=paper`}>答えを入力して採点する</Link>
           <Link className="btn" to={`/exams/${id}`}>戻る</Link>
         </div>
+        <TermsNote />
       </div>
     </div>
   );
@@ -120,7 +122,12 @@ function AnswerKeySheet({ exam, attempt: a, back }: { exam: ExamWithKey; attempt
         ) : (
           <b>解答・解説{a ? "" : "（自己採点用）"}</b>
         )}
-        <button className="btn btn-primary" style={{ marginLeft: "auto" }} onClick={printWhenFontsReady}>印刷 / PDFで保存</button>
+        <PrintButton key={translation ? "ja" : "key"} pdf={`${exam.id}${translation ? "-ja" : "-key"}`} />
+        {isHomeScreenApp() && (
+          <span className="small muted" style={{ width: "100%" }}>
+            共有の画面で「プリント」か「“ファイル”に保存」を選びます。{a && !translation && "この PDF には、あなたの解答と○×は入りません。"}
+          </span>
+        )}
       </div>
       <div className="print-stage">
         {translation ? <TranslationSheet exam={exam} title={title} /> : (

@@ -1,4 +1,4 @@
-import type { AttemptDetail, FeedbackRequest, PhotoJob, Profile } from "../../shared/types";
+import type { AttemptDetail, ContactRequest, FeedbackRequest, PhotoJob, Profile } from "../../shared/types";
 import type { RawStats } from "../../shared/stats";
 
 /** 永続化層の抽象。本番は DynamoDB、ローカルはメモリ（JSONファイル保存） */
@@ -30,6 +30,8 @@ export interface Repo {
   /** 登録なし受験の匿名記録（KPI・設問の分析用） */
   putGuestAttempt(clientId: string, attempt: AttemptDetail): Promise<void>;
   putFeedback(item: FeedbackRecord): Promise<void>;
+  /** お問い合わせ（返信先のメールアドレスを含む。CONTACT_KEEP_DAYS 後に自動で消える） */
+  putContact(item: ContactRecord): Promise<void>;
   putPhotoJob(userId: string, job: PhotoJob): Promise<void>;
   getPhotoJob(userId: string, jobId: string): Promise<PhotoJob | undefined>;
   /** since（ISO）以降に作った撮影採点のジョブ数 */
@@ -46,7 +48,15 @@ export interface Repo {
   /** since 以降の受験（ゲスト・ログインユーザーの両方） */
   listAllAttempts(since: string): Promise<{ who: string; attempt: AttemptDetail }[]>;
   listFeedback(since: string): Promise<FeedbackRecord[]>;
+  listContacts(since: string): Promise<ContactRecord[]>;
   listAllPhotoJobs(since: string): Promise<PhotoJob[]>;
+}
+
+/** お問い合わせの保存期間（プライバシーポリシーの「保存期間」と一致させる） */
+export const CONTACT_KEEP_DAYS = 365;
+
+export interface ContactRecord extends ContactRequest {
+  createdAt: string;
 }
 
 export interface FeedbackRecord extends FeedbackRequest {
