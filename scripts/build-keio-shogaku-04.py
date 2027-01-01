@@ -238,7 +238,7 @@ sections.append(cloze_section([
 
 # ───────────────────────── VI 短文の内容推測 ─────────────────────────
 sections.append(short_section([
-    ("In a well-known experiment, a grocery store set up a tasting table that offered either six or twenty-four varieties of jam on different days. The larger display attracted more shoppers to stop and taste. Yet among those who tasted, people who had faced only six choices were far more likely to go on to buy a jar than those who had faced twenty-four. Similar results have been reported for other products, although not every study has found the same effect, and researchers continue to debate when and why it appears. One suggestion is that a very large number of options makes choosing feel difficult, so that some shoppers simply put off the decision.",
+    ("In a well-known experiment, a grocery store set up a tasting table that offered either six or twenty-four varieties of jam on different days. The larger display led more shoppers to stop and taste. Yet among those who tasted, people who had faced only six choices were far more likely to go on to buy a jar than those who had faced twenty-four. Similar results have been reported for other products, although not every study has found the same effect, and researchers continue to debate when and why it appears. One suggestion is that a very large number of options makes choosing feel difficult, so that some shoppers simply put off the decision.",
      ["Offering more choices does not necessarily lead to more purchases.",
       "Shoppers tend to stay away from displays that offer too many varieties.",
       "Shoppers who take longer to decide usually end up buying more.",
@@ -259,10 +259,10 @@ sections.append(short_section([
      3, "会議の長さはカレンダーの区切りで決まり、議論は時間いっぱいに膨らむ。既定の時間を短くすれば、多くの時間が戻るという主張なので {c3}。{c1} は「長くするなら理由を求める」と逆。{c2} は分割の話で、本文にない。{c4} の報告書との比較も本文にない。"),
     ("Tipping was once confined largely to restaurants and a few other services in which a worker provided personal attention. Today, payment screens at bakeries, ticket counters, and even self-service kiosks routinely suggest a tip of fifteen or twenty percent. The custom has spread not because the work has changed but because the technology makes asking effortless and refusing awkward. Customers who feel pressured are unlikely to complain, but many quietly resent the practice, and some avoid the businesses that use it. A business that wants to pay its staff more would do better to raise its prices openly than to rely on the discomfort of its customers.",
      ["Workers at counters and kiosks now give customers more personal attention than before.",
-      "Requests for tips have spread because asking has become easy, not because the service has changed.",
+      "Raising prices openly is a better way to fund pay than pressing customers for tips.",
       "Customers tip more willingly when a screen suggests the amount, which benefits both sides.",
       "Customers who dislike being asked for tips should complain to businesses more openly."],
-     2, "チップの要求が広がったのは、仕事が変わったからではなく、技術によって頼むのが簡単になり、断りにくくなったから。{c2} が一致。{c1} は「仕事が変わったからではない」と矛盾。{c3} は「ひそかに不満を持つ」と矛盾。{c4} は、客は不満を言いそうにないと述べているだけで、言うべきだとは主張していない。"),
+     2, "技術のせいで頼みやすく、断りにくくなってチップの要求が広がり、客はひそかに不満を持っている、と述べたうえで、給料を上げたいなら、客の気まずさに頼るより値段を公然と上げるほうがよい、と結ぶ。{c2} が一致。{c1} は「仕事が変わったからではない」と矛盾。{c3} は「ひそかに不満を持つ」と矛盾。{c4} は、客は不満を言いそうにないと述べているだけで、言うべきだとは主張していない。"),
 ]))
 
 # ───────────────────────── VII 記述：動詞の語形変化 ─────────────────────────
@@ -296,7 +296,7 @@ VIII_FORMS = {
 }
 sections.append(noun_section([
     "In most markets, fierce {{w:a}} among firms is assumed to benefit consumers, and in the short run it often does. When two supermarket chains fight for the same customers, the most visible result is usually a {{w:b}} in the prices of everyday goods such as bread and milk.",
-    "The long-run effects are less certain. Firms that cut prices too far may save money by lowering quality, and a product with an attractive price may turn out to contain less than shoppers expect. Price wars can also encourage the {{w:c}} of goods that people do not really need, simply because they seem too cheap to refuse. Many shoppers fill their trolleys with special offers that they later throw away unopened, and the waste is rarely counted as part of the price war. The firms left standing after such contests are not always the most efficient but often the largest, and they may owe their {{w:d}} more to deep pockets than to good management. Meanwhile, the {{w:e}} of small local shops, one after another, can leave customers with fewer choices than they had before the war began.",
+    "The long-run effects are less certain. Firms that cut prices too far may save money by lowering quality, and a product with an attractive price may turn out to contain less than shoppers expect. Price wars can also encourage the {{w:c}} of goods that people do not really need, simply because they seem too cheap to refuse. Many shoppers fill their trolleys with special offers and end up eating and drinking more than they intended, and this excess is rarely counted as part of the price war. The firms left standing after such contests are not always the most efficient but often the largest, and they may owe their {{w:d}} more to deep pockets than to good management. Meanwhile, the {{w:e}} of small local shops, one after another, can leave customers with fewer choices than they had before the war began.",
 ], list(VIII_FORMS), VIII_FORMS, [
     write("a", ["competition"], "fierce + 名詞 + among firms。compete → competition「競争」。", category="noun-form"),
     write("b", ["reduction"], "a + 名詞 + in the prices。reduce → reduction「引き下げ」。a reduction in ~「〜の減少」。", category="noun-form"),
