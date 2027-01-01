@@ -1,9 +1,9 @@
 // モチベーション表示用の小さな部品（リング、カウントアップ、カウントダウン、伸びしろ）
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import type { PartScore } from "../../../shared/types";
 
 /** 得点率などを示す円形ゲージ */
-export function Ring({ value, max, size = 132, label, sub }: { value: number; max: number; size?: number; label: string; sub?: string }) {
+export function Ring({ value, max, size = 132, label, sub }: { value: number; max: number; size?: number; label: ReactNode; sub?: string }) {
   const r = size / 2 - 9;
   const c = 2 * Math.PI * r;
   const pct = max > 0 ? Math.max(0, Math.min(1, value / max)) : 0;

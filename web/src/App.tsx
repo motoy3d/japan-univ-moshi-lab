@@ -1,7 +1,8 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { Link, NavLink, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { currentUser, logout } from "./auth";
 import { trackPage } from "./analytics";
+import { applySurface } from "./design";
 import { importLocalResults } from "./guest";
 import { PhotoPage } from "./pages/PhotoPage";
 import { AdminPage } from "./pages/AdminPage";
@@ -32,6 +33,7 @@ function RequireAuth({ children }: { children: ReactNode }) {
 /** 画面遷移の計測と、ログイン直後の端末内の結果の取り込み */
 function Effects() {
   const loc = useLocation();
+  useLayoutEffect(() => applySurface(loc.pathname), [loc.pathname]);
   useEffect(() => trackPage(loc.pathname), [loc.pathname]);
   // 画面が変わったら先頭へ。#practice などの印が付いていれば、その場所へ（一覧の読み込みを少し待つ）
   useEffect(() => {

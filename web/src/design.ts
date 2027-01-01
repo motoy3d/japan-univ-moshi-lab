@@ -5,7 +5,7 @@ import { loadFont } from "./fonts";
 import { store } from "./hooks";
 
 export const DESIGN_OPTIONS = {
-  palette: { navy: "紺（標準）", soft: "やわらか（クリーム×テラコッタ）", sakura: "さくら", mint: "ミント", lavender: "ラベンダー", sky: "空色" },
+  palette: { pop: "ステッカー（標準）", navy: "紺", soft: "やわらか（クリーム×テラコッタ）", sakura: "さくら", mint: "ミント", lavender: "ラベンダー", sky: "空色" },
   shape: { standard: "標準", round: "丸み", flat: "フラット" },
   hero: { bold: "濃い色", light: "淡い色" },
   header: { dark: "濃い色", light: "白" },
@@ -15,8 +15,9 @@ export const DESIGN_OPTIONS = {
 
 export type Design = { [K in keyof typeof DESIGN_OPTIONS]: keyof (typeof DESIGN_OPTIONS)[K] };
 
-// 2026-11-23 決定: 空色・標準・トップ濃い色・ヘッダー白・ゴシック・マークシートのロゴ
-export const DEFAULT: Design = { palette: "sky", shape: "standard", hero: "bold", header: "light", font: "sans", logo: "bubbles" };
+// 2026-12-29 決定: ステッカーラリー（styles-sticker.css）。それまでは空色
+// 受験中と印刷の画面は、落ち着いて解けるように空色のまま（applySurface）
+export const DEFAULT: Design = { palette: "pop", shape: "standard", hero: "bold", header: "light", font: "sans", logo: "bubbles" };
 
 const KEY = "moshi.design.v1";
 const PREVIEW_KEY = "moshi.design.preview";
@@ -38,15 +39,26 @@ export function loadDesign(preview: boolean): Design {
   return { ...DEFAULT, ...(store.get<Partial<Design>>(KEY) ?? {}) };
 }
 
+let chosen: Design["palette"] = DEFAULT.palette;
+
 export function applyDesign(d: Design) {
+  chosen = d.palette;
   const el = document.documentElement;
   if (d.font === "maru") loadFont("maru");
   for (const [k, v] of Object.entries(d)) el.dataset[k] = String(v);
 }
 
+/** 画面ごとの配色。ステッカーの見た目は、受験中・印刷の画面には使わない */
+export function applySurface(pathname: string) {
+  const calm = /\/(take|print|answer-key)$/.test(pathname);
+  if (chosen === "pop" && !calm) loadFont("pop");
+  document.documentElement.dataset.palette = chosen === "pop" && calm ? "sky" : chosen;
+}
+
 export function saveDesign(d: Design) {
   store.set(KEY, d);
   applyDesign(d);
+  if (d.palette === "pop") loadFont("pop");
   window.dispatchEvent(new CustomEvent("moshi:design", { detail: d }));
 }
 

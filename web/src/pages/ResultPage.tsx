@@ -1,11 +1,13 @@
-import { ExamCrumbs, NextExams } from "../components/ExamNav";
+import { ExamCrumbs, ExamTitle, NextExams, examHeading } from "../components/ExamNav";
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { api } from "../api";
 import { track } from "../analytics";
 import { currentUser } from "../auth";
-import { clientId, getLocalResult, localResults } from "../guest";
-import { fmtDate, fmtDuration, store, useAsync } from "../hooks";
+import { clientId, getLocalResult, guestBest, localResults } from "../guest";
+import { mergeBest, type BestMap } from "../progress";
+import { Sticker } from "../components/Sticker";
+import { fmtDate, fmtDuration, store, useAsync, useTitle } from "../hooks";
 import { Histogram, PartBars } from "../components/Charts";
 import { FigureView } from "../components/FigureView";
 import { CountUp, Ring, cheer, opportunities } from "../components/Motivation";
@@ -19,7 +21,7 @@ export function ResultPage() {
   if (r.error) return <p className="error">{r.error}</p>;
   if (!r.data) return <p className="muted">読み込み中…</p>;
   const [review, history, profile] = r.data;
-  return <Result review={review} history={history} profile={profile} />;
+  return <Result review={review} history={history} best={mergeBest({}, history)} profile={profile} />;
 }
 
 /** 登録なし受験の結果（端末内に保存したもの） */
@@ -28,7 +30,7 @@ export function LocalResultPage() {
   const local = getLocalResult(id);
   if (!local) return <p className="notice">この端末に結果が見つかりません。<Link to="/">ホームへ</Link></p>;
   const history = localResults().map((x) => x.review.attempt);
-  return <Result review={local.review} history={history} profile={{}} local />;
+  return <Result review={local.review} history={history} best={guestBest()} profile={{}} local />;
 }
 
 /** 解答の表示。start は語群の番号の始まり（世界史の語群は 11 から） */
@@ -39,7 +41,7 @@ export function answerText(q: QuestionWithKey, groupChoices: string[] | undefine
   return c ? `${start + Number(v) - 1}. ${c}` : String(v);
 }
 
-function Result({ review, history, profile, local }: { review: AttemptReview; history: AttemptSummary[]; profile: Profile; local?: boolean }) {
+function Result({ review, history, best, profile, local }: { review: AttemptReview; history: AttemptSummary[]; best: BestMap; profile: Profile; local?: boolean }) {
   const { attempt: a, exam, stats } = review;
   const [onlyWrong, setOnlyWrong] = useState(false);
   const [catFilter, setCatFilter] = useState<string | null>(null);
@@ -58,6 +60,7 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
   const selfTotal = selfQs.reduce((t, q) => t + (selfPts[q.id] ?? 0), 0);
   const loggedIn = !!currentUser();
   useEffect(() => track("result_view", { exam_id: exam.id, kind: exam.kind ?? "mock" }), [exam.id, exam.kind]);
+  useTitle(`${examHeading(exam)} 結果`);
   const pct = a.score / a.maxScore;
 
   // 同じ模試の過去の受験（この回より前）
@@ -66,6 +69,7 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
   const msg = cheer(pct, before.length === 0);
   const prev = before[0];
   const delta = prev ? a.score - prev.score : null;
+  const isFirst = best[a.examId]?.first === a.attemptId; // ステッカーを獲得した回
   const isBest = before.length > 0 && before.every((h) => a.score > h.score);
   const goal = profile.goalDeviation;
   const goalScore = goal ? scoreForDeviation(goal, stats) : null;
@@ -84,11 +88,11 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
         {fmtDate(a.createdAt)} ／ {a.mode === "paper" ? "紙で受験" : "Web受験"}
         {!a.counted && (a.excludedReason ? ` ／ ${a.excludedReason}、偏差値の母集団には含まれません` : " ／ 2回目以降（偏差値の母集団には含まれません）")}
       </p>
-      <h1>{a.examTitle}</h1>
+      <ExamTitle exam={exam} />
 
       <section className="result-hero">
-        <Stamp pct={pct} />
-        <Ring value={a.score} max={a.maxScore} size={156} label={String(a.score)} sub={`/ ${a.maxScore}点`} />
+        <Stamp pct={pct} isBest={isBest} cleared={isFirst} />
+        <Ring value={a.score} max={a.maxScore} size={156} label={<CountUp to={a.score} />} sub={`/ ${a.maxScore}点`} />
         <div className="result-hero-body">
           <div className="badges">
             {isBest && <span className="pill pill-gold">自己ベスト更新</span>}
@@ -110,6 +114,8 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
           )}
         </div>
       </section>
+
+      {isFirst && <StickerAward exam={exam} score={a.score} best={best} />}
 
       <div className="score-hero">
         <div className="stat">
@@ -265,6 +271,24 @@ function Result({ review, history, profile, local }: { review: AttemptReview; hi
   );
 }
 
+/** 初めて解いた回に、獲得したステッカーを見せる。演習は絵柄、模試は点数入りの記念ステッカー */
+function StickerAward({ exam, score, best }: { exam: AttemptReview["exam"]; score: number; best: BestMap }) {
+  const exams = useAsync(() => api.exams(), []);
+  const practice = exam.kind === "practice";
+  const same = (exams.data ?? []).filter((e) => e.subject === exam.subject && (e.kind === "practice") === practice);
+  const got = same.filter((e) => best[e.id]).length;
+  return (
+    <section className="award" aria-label="獲得したステッカー">
+      {practice ? <Sticker exam={exam} got big /> : <span className="mock-card got" aria-hidden><span>{exam.edition}</span><b>{score}</b><small>/ {exam.totalPoints}点</small></span>}
+      <div>
+        <h2>ステッカー獲得</h2>
+        {same.length > 0 && <p>{exam.subject}の{practice ? "大問演習" : "模試"}は {got} / {same.length}枚。{got === same.length ? "全部そろいました。" : `あと${same.length - got}枚です。`}</p>}
+        <Link to={`/?subject=${encodeURIComponent(exam.subject)}#${practice ? "practice" : "mocks"}`}>{practice ? "大問演習" : "模試"}の一覧を見る</Link>
+      </div>
+    </section>
+  );
+}
+
 /** 「また受けたいか」の5段階評価（受験ごとに1回だけ聞く） */
 function Rating({ examId, attemptRef, kind }: { examId: string; attemptRef: string; kind: string }) {
   const key = `moshi.rated.${attemptRef}`;
@@ -344,15 +368,16 @@ function QuestionFeedback({ examId, questionId, attemptRef }: { examId: string; 
 }
 
 /**
- * 高得点のはんこ。得点率8割以上で「高得点！！」、満点で「満点！！」を、赤ペンのはんこのように押す。
+ * 結果のはんこ。満点・高得点（8割以上）・自己ベスト・クリア（初めて解いた回）の順に、当てはまる1つを押す。
  * 結果を開いた最初の1回だけ動かし、動きを減らす設定の人には動かさずに見せる。
  */
-function Stamp({ pct }: { pct: number }) {
-  if (pct < 0.8) return null;
-  const text = pct >= 1 ? "満点" : "高得点";
+function Stamp({ pct, isBest, cleared }: { pct: number; isBest: boolean; cleared: boolean }) {
+  const text = pct >= 1 ? "満点" : pct >= 0.8 ? "高得点" : isBest ? "自己ベスト" : cleared ? "クリア" : null;
+  if (!text) return null;
+  const loud = pct >= 0.8;
   return (
-    <div className="stamp" role="img" aria-label={`${text}！`}>
-      <span className="stamp-text">{text}<em>！！</em></span>
+    <div className="stamp" role="img" aria-label={loud ? `${text}！` : text}>
+      <span className="stamp-text">{text === "自己ベスト" ? <>自己<br />ベスト</> : text}{loud && <em>！！</em>}</span>
       {[0, 1, 2, 3, 4, 5].map((i) => <i key={i} className="spark" style={{ ["--a" as string]: `${i * 60 + 15}deg` }} />)}
     </div>
   );

@@ -1,0 +1,102 @@
+/* ステッカーラリーのデザイン（2026-12-29 決定）。
+   前半はステッカー帳の部品（どの配色でも使う）、後半は data-palette="pop" のときの全体の見た目。
+   受験中・印刷の画面では palette が sky に戻る（design.ts の applySurface）。 */
+:root { --sun: #ffcf33; --sky: #6fd0ff; --mint: #5fe0a8; --tomato: #ff5436; --coral: #ff8a73; --black: #121212; --font-pop: "Mochiy Pop One", var(--font-ui); }
+
+/* ========== ステッカー帳 ========== */
+.stk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(30%, 150px), 1fr)); gap: 18px 8px; }
+.stk { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; text-align: center; color: var(--ink); text-decoration: none; border-radius: 16px; }
+.stk b { font-size: 13px; line-height: 1.4; text-wrap: balance; }
+.stk-type { margin-top: 8px; font-size: 11px; line-height: 1.4; color: var(--muted); }
+.stk-meta { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.stk-meta.done { color: var(--ink); font-weight: 700; }
+.stk-art { width: 88px; height: 88px; display: grid; place-items: center; border-radius: 24px; border: 2px dashed var(--muted); background: var(--surface-2); }
+.stk-art svg { width: 66%; height: 66%; }
+.stk-fill { fill: none; }
+.stk-line { fill: none; stroke: var(--muted); stroke-width: 3.200; stroke-linecap: round; stroke-linejoin: round; opacity: 0.7; }
+.stk-art.got { border: 2px solid var(--black); box-shadow: 3px 3px 0 var(--black); }
+.got .stk-fill { fill: #fff; }
+.got .stk-line { stroke: var(--black); opacity: 1; }
+.stk-art.c0 { background: var(--sun); } .stk-art.c1 { background: var(--sky); } .stk-art.c2 { background: var(--mint); } .stk-art.c3 { background: var(--coral); }
+.stk-art.r0 { transform: rotate(-5deg); } .stk-art.r1 { transform: rotate(3deg); } .stk-art.r2 { transform: rotate(-2deg); } .stk-art.r3 { transform: rotate(5deg); } .stk-art.r4 { transform: rotate(-4deg); }
+.stk-art.big { width: 120px; height: 120px; border-radius: 32px; border-width: 2.500px; }
+.stk:hover .stk-art:not(.got) { border-color: var(--ink); }
+.stk:hover .stk-line { opacity: 1; }
+.stk:focus-visible, .mock-card:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.skeleton.stk-skel { height: 150px; border-radius: 24px; }
+
+/* 案内・結果の題名 */
+.exam-title { margin: 8px 0 16px; }
+.exam-title p { margin: 0; font-size: 13px; font-weight: 600; color: var(--muted); }
+.exam-title h1 { margin: 0; text-wrap: balance; word-break: auto-phrase; }
+
+.result-hero p { text-wrap: balance; }
+
+/* トップ: 大学・学部名から題名まで、ひと続きで読ませる */
+.hero-guest .hero-greet { font-size: 17px; font-weight: 700; }
+
+.home-note { margin: 36px 0 0; font-size: 12px; text-align: center; color: var(--muted); }
+.home-note span { display: inline-block; }
+
+/* 模試の見出しの下: どの大学・学部の本番と同じかを強調する */
+.home-sec-claim { margin: 6px 0 2px; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.home-sec-claim span { display: inline-block; background: linear-gradient(transparent 62%, color-mix(in srgb, #ffcf33 65%, transparent) 62%); }
+
+/* 模試の記念ステッカー（丸） */
+.grid-mocks { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 14px; max-width: 640px; }
+.mock-card { aspect-ratio: 1; max-width: 116px; padding: 0; gap: 0; border-radius: 50%; border: 2px dashed var(--muted); background: var(--surface-2); box-shadow: none; color: var(--ink); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.25; text-decoration: none; font-size: 13px; font-weight: 700; }
+.mock-card small { font-size: 12px; }
+.mock-card b { font-family: var(--font-pop); font-weight: 400; font-size: 26px; line-height: 1.15; }
+.mock-card:hover { box-shadow: none; border-color: var(--ink); }
+.mock-card.got, .mock-card.got:hover { background: var(--tomato); border: 2px solid var(--black); box-shadow: 3px 3px 0 var(--black); color: var(--black); transform: rotate(-5deg); }
+.skeleton.mock-skel { min-height: 0; aspect-ratio: 1; max-width: 116px; border-radius: 50%; }
+
+.boss { margin-top: 26px; padding: 16px 18px 18px; border: 2px solid var(--outline, var(--line)); border-radius: 16px; background: var(--accent-soft); }
+.boss h3 { margin: 0; font-size: 18px; }
+.boss p { margin: 6px 0 12px; font-size: 14px; }
+.boss .btn { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+
+.award { display: flex; align-items: center; gap: 22px; margin: 0 0 14px; padding: 18px 20px; border: 2px solid var(--outline, var(--line)); border-radius: 18px; background: var(--surface); }
+.award > .stk-art, .award > .mock-card { flex: none; width: 104px; height: 104px; }
+.award h2 { margin: 0; font-size: 19px; }
+.award p { margin: 4px 0 8px; font-size: 14px; }
+@media (prefers-reduced-motion: no-preference) {
+  .award > :first-child { animation: peel 0.5s cubic-bezier(0.2, 1.3, 0.4, 1) 0.7s backwards; }
+  @keyframes peel { from { transform: rotate(-40deg) scale(0.3); opacity: 0; } }
+}
+
+/* ========== 全体の見た目（pop） ========== */
+[data-palette="pop"] {
+  --bg: #ffffff; --surface: #ffffff; --surface-2: #f5f4f1; --ink: #121212; --ink-2: #3a3a38; --muted: #5f5e5a; --line: #dcdad4;
+  --accent: #b82d16; --accent-ink: #ffffff; --accent-soft: #ffe1da; --chart-bar: #ff5436; --chart-other: #cfcdc7;
+  --navy: #121212; --navy-2: #121212; --brand: #121212; --outline: #121212; --drop: #121212;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"])[data-palette="pop"], :root:not([data-theme="light"]) [data-palette="pop"] {
+    --bg: #161513; --surface: #201f1c; --surface-2: #2a2925; --ink: #f4f1ea; --ink-2: #cfcbc1; --muted: #aaa69b; --line: #3a3833;
+    --accent: #ff9a85; --accent-ink: #1b120e; --accent-soft: #43231c; --chart-bar: #ff7a61; --chart-other: #55524b;
+    --outline: #77736a; --drop: #000000;
+  }
+}
+html[data-palette="pop"] .app-header { background: var(--bg); color: var(--ink); border-bottom: 2px solid var(--outline); --logo-bg: var(--tomato); --logo-fg: var(--black); --logo-accent: var(--sun); }
+html[data-palette="pop"] :is(h1, .hero-title, .home-sec-head h2, .boss h3, .award h2, .result-title, .next-list h2) { font-family: var(--font-pop); font-weight: 400; letter-spacing: 0.02em; }
+html[data-palette="pop"] :is(.card, .kpi, .stat, .result-hero) { border: 2px solid var(--outline); box-shadow: 3px 3px 0 var(--drop); }
+html[data-palette="pop"] .result-hero { background: var(--surface); }
+html[data-palette="pop"] .stamp { font-family: var(--font-pop); font-weight: 400; }
+html[data-palette="pop"] .btn { border: 2px solid var(--outline); border-radius: 999px; font-weight: 700; }
+html[data-palette="pop"] .btn-primary { background: var(--tomato); color: var(--black); box-shadow: 3px 3px 0 var(--drop); }
+html[data-palette="pop"] .btn-primary:active { transform: translate(3px, 3px); box-shadow: none; }
+html[data-palette="pop"] .hero { background: var(--sun); color: var(--black); border: 2px solid var(--black); border-radius: 18px; box-shadow: 4px 4px 0 var(--drop); }
+html[data-palette="pop"] .hero::after { display: none; }
+html[data-palette="pop"] .hero :is(.hero-title, .hero-sub, .hero-greet, .hero-more a, .hero-deadline, .hero-target, .hero-goal span, .ring-text b, .ring-text span) { color: var(--black); opacity: 1; }
+html[data-palette="pop"] .hero .ring-track { stroke: rgb(18 18 18 / 0.16); }
+html[data-palette="pop"] .hero .ring-fill { stroke: var(--black); }
+html[data-palette="pop"] .hero-num { font-weight: 400; }
+html[data-palette="pop"] .hero .btn-hero { background: var(--black); color: #fff; border-color: var(--black); box-shadow: 3px 3px 0 var(--tomato); }
+html[data-palette="pop"] .hero .btn-ghost { background: #fff; color: var(--black); border-color: var(--black); }
+html[data-palette="pop"] .boss .btn { box-shadow: 3px 3px 0 var(--tomato); }
+html[data-palette="pop"] .subject-tabs { border: 2px solid var(--outline); }
+html[data-palette="pop"] .subject-tabs button.on { background: var(--ink); color: var(--bg); }
+html[data-palette="pop"] .home-sec { border-top: 0; padding-top: 4px; }
+html[data-palette="pop"] .home-sec-head h2 { font-size: 22px; }
+html[data-palette="pop"] :is(.recent, .next-rows) { border: 2px solid var(--outline); }
