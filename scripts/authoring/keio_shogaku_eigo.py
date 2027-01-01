@@ -111,10 +111,11 @@ def cloze_section(paragraphs, questions, first=37, last=42):
 
 
 def short_section(items, first=43):
-    """VI。items = [(本文, 選択肢, 正解, 解説), ...]（4題）。設問文は VI_PROMPTS の順"""
+    """VI。items = [(本文, 選択肢, 正解, 解説[, 設問文]), ...]（4題）。設問文を省くと VI_PROMPTS の順。
+    本番は年によって NOT や「続く文を選ぶ」も出るので、回ごとに1題は設問文を変える"""
     groups = []
-    for i, (text, choices, ans, exp) in enumerate(items):
-        q = mark("inference", choices, ans, exp, prompt=VI_PROMPTS[i], points=INFER)
+    for i, (text, choices, ans, exp, *prompt) in enumerate(items):
+        q = mark("inference", choices, ans, exp, prompt=prompt[0] if prompt else VI_PROMPTS[i], points=INFER)
         groups.append({"instruction": "", "answerLine": True, "passage": {"label": f"({first + i})", "paragraphs": [text], "source": SOURCE}, "questions": [q]})
     return {
         "label": "VI",
