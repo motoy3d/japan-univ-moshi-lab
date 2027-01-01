@@ -92,7 +92,8 @@ h3 { font-size: 16px; margin: 20px 0 8px; }
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 16px; box-shadow: var(--shadow);
 }
-.grid { display: grid; gap: 12px; }
+/* 列の最小幅を 0 にして、選択肢の長い select などが枠の外へ押し広げないようにする */
+.grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 .grid-2 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
 .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 
@@ -570,7 +571,8 @@ h2 { font-size: 17px; letter-spacing: 0.02em; }
 .opp-gain small { font-size: 12px; }
 
 /* ---- 設定 ---- */
-.field { display: grid; gap: 6px; }
+.field { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
+.field > select, .field > input { width: 100%; min-width: 0; }
 .field > span { font-weight: 600; font-size: 14px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip {

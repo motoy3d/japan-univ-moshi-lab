@@ -17,3 +17,19 @@ test("プライバシーポリシーからお問い合わせを送り、運営�
   await expect(page.getByRole("cell", { name: "受験記録の削除をお願いします" })).toBeVisible();
   await expect(page.getByRole("link", { name: "student@example.com" })).toBeVisible();
 });
+
+test("お問い合わせフォームの入力欄とボタンが、幅の狭い画面でもカードの内側に収まる", async ({ page }) => {
+  for (const width of [320, 393, 412]) {
+    await page.setViewportSize({ width, height: 852 });
+    await page.goto("/contact");
+    await expect(page.getByRole("button", { name: "送信する" })).toBeVisible();
+    const over = await page.locator("form.card").evaluate((form) => {
+      const style = getComputedStyle(form);
+      const right = form.getBoundingClientRect().right - parseFloat(style.paddingRight) - parseFloat(style.borderRightWidth);
+      return [...form.querySelectorAll("label, select, input, textarea, p, button")]
+        .filter((el) => el.getBoundingClientRect().right > right + 0.5)
+        .map((el) => `${el.tagName} +${(el.getBoundingClientRect().right - right).toFixed(1)}px`);
+    });
+    expect(over, `画面幅 ${width}px`).toEqual([]);
+  }
+});
