@@ -134,6 +134,7 @@ function ExamLists({ exams, list, best, error }: { exams?: ExamListItem[]; list:
           </div>
         </>
       )}
+      <p className="home-note"><span>過去の出題形式をもとに、</span><span>模試ラボが独自に作成した予想問題です。</span></p>
     </>
   );
 }

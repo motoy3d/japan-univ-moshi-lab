@@ -35,6 +35,9 @@
 /* トップ: 大学・学部名から題名まで、ひと続きで読ませる */
 .hero-guest .hero-greet { font-size: 17px; font-weight: 700; }
 
+.home-note { margin: 36px 0 0; font-size: 12px; text-align: center; color: var(--muted); }
+.home-note span { display: inline-block; }
+
 /* 模試の見出しの下: どの大学・学部の本番と同じかを強調する */
 .home-sec-claim { margin: 6px 0 2px; font-size: 16px; font-weight: 700; line-height: 1.5; }
 .home-sec-claim span { display: inline-block; background: linear-gradient(transparent 62%, color-mix(in srgb, #ffcf33 65%, transparent) 62%); }
