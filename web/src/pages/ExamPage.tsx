@@ -1,3 +1,4 @@
+import { TermsNote } from "../components/TermsNote";
 import { ExamCrumbs, NextExams } from "../components/ExamNav";
 import { useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
@@ -57,6 +58,7 @@ export function ExamPage() {
             </>
           )}
           <p className="small muted" style={{ margin: 0 }}>登録なしで受けられます。結果を履歴に残したいときだけログインしてください。</p>
+          <TermsNote />
         </div>
       </div>
       <h2>大問構成</h2>

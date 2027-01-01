@@ -1,3 +1,4 @@
+import { TermsNote } from "../components/TermsNote";
 import { isHomeScreenApp, PrintButton } from "../components/PrintButton";
 import { useSerifFont } from "../fonts";
 import { useState } from "react";
@@ -62,6 +63,7 @@ export function SelfGradeKeyPage() {
           <Link className="btn" to={`/exams/${id}/take?mode=paper`}>答えを入力して採点する</Link>
           <Link className="btn" to={`/exams/${id}`}>戻る</Link>
         </div>
+        <TermsNote />
       </div>
     </div>
   );
