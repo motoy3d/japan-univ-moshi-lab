@@ -127,14 +127,14 @@
               "category": "paraphrase",
               "prompt": "What does Marshall mean by underlined (5)?",
               "choices": [
-                "the secrets of a trade are best protected by hiding them in plain sight",
-                "factories in crowded industrial districts pollute the air that workers breathe",
-                "the knowledge of an industry spreads easily among people who work close together",
-                "new ideas are often lost because nobody ever writes them down"
+                "the secrets of a trade escape when workers are hired away by distant rivals",
+                "the skills of a trade lose their value as soon as they become widely known",
+                "the know-how of an industry is picked up almost naturally by those who work near one another",
+                "the methods of an industry are too vague to be put into words"
               ],
               "points": 5,
               "answer": 3,
-              "explanation": "直前の「知識は近所の者どうしでより容易に広まる」の言い換え。業界の秘訣はもはや秘訣ではなく、いわば空気の中にある＝近くにいれば自然に身につく、ということなので 3。2 は文字どおりの空気の話にすり替えている。1 は秘密を守る話で逆。4 は本文にない。"
+              "explanation": "直前の「知識は近所の者どうしのほうがより容易に広まる」の言い換え。業界の秘訣は、いわば空気の中にあり、近くにいれば自然に身につく。3 が一致。2 は価値が下がる話で、本文にない。1 は遠くの競争相手の話で、近さの利点という文脈と逆。4 は「空気の中」をつかみどころのなさと取り違えている。"
             },
             {
               "id": "m6",
@@ -143,14 +143,14 @@
               "category": "paraphrase",
               "prompt": "Underlined (6) suggests that ___.",
               "choices": [
-                "a region that gained an early lead may in time succeed mainly because so many firms are already there",
-                "regions with natural resources will always attract the most industries",
-                "a cluster that grows too large will eventually drive its firms away",
-                "early leaders usually lose their position to regions with better fundamentals"
+                "an early lead can grow until size matters more than the region's original advantages",
+                "natural advantages decide which region takes the lead, and size merely confirms it",
+                "a region's early lead disappears once rivals with richer resources begin to grow",
+                "a region needs unusual natural resources if its early lead is to last"
               ],
               "points": 5,
               "answer": 1,
-              "explanation": "最初に一歩先んじた地域にさらに企業や働き手が集まり、ついには優位が自然の条件よりも『その規模そのもの』から来るようになる。自己強化の過程の説明なので 1。2 は自然の条件より規模、という本文と逆。3 は本文にない。4 は「条件の良い地域でも集積が起きないことがある」と逆。"
+              "explanation": "たまたま先んじた地域にさらに企業や働き手が集まり、ついには優位が、もともとの条件よりも規模そのものから来るようになる。1 が一致。2・4 は自然の条件を決め手としており逆。3 は「小さな偶然が大きく長続きする結果を生む」と矛盾。"
             },
             {
               "id": "m7",
@@ -159,46 +159,46 @@
               "category": "paraphrase",
               "prompt": "Which one of the following best explains underlined (7)?",
               "choices": [
-                "Successful clusters deliberately refuse to admit new firms.",
-                "The growth that makes clusters successful also raises costs, such as housing, that keep many people out.",
-                "Clusters are productive only because they exclude workers from other countries.",
-                "Governments make clusters exclusive by giving subsidies only to large firms."
+                "Productive clusters guard their knowledge so that firms in other regions cannot benefit from it.",
+                "The growth that raises productivity also raises costs and leaves many people unable to benefit.",
+                "Clusters remain productive only as long as the number of firms in them is limited.",
+                "Governments that subsidize clusters tend to favor large firms over small ones."
               ],
               "points": 5,
               "answer": 2,
-              "explanation": "集積が大きくなると住宅が手の届かない値段になり、通勤が長くなり、地域間の格差が広がる。生産性を高める力が、同時に人を締め出す。2 が一致。1・3・4 は本文にない。"
+              "explanation": "集積が大きくなると、住宅が手の届かない値段になり、通勤が長くなり、地域間の格差が広がる。生産性を高める力が、同時に人を締め出す。2 が一致。1 は exclusive を「知識を独占する」と取り違えている。3 は逆で、集まるほど利点は強まる。4 は本文にない。"
             },
             {
               "id": "m8",
               "kind": "mark",
               "no": 8,
               "category": "detail",
-              "prompt": "According to the passage, which one of the following has been used as evidence that knowledge remains local?",
+              "prompt": "According to the passage, how has cheaper communication affected clusters?",
               "choices": [
-                "Governments spend more on research in regions where firms are clustered.",
-                "Most inventors move to large cities after they retire.",
-                "People who work remotely produce fewer patents than those who work in offices.",
-                "Inventors tend to cite earlier patents that originated near them."
+                "It has removed the extra pay that workers in leading cities once received.",
+                "It has made inventors less likely to cite patents that originated nearby.",
+                "It has had a greater effect on the most innovative industries than on routine work.",
+                "It has spread out some routine work but may have made face-to-face contact more valuable."
               ],
               "points": 5,
               "answer": 4,
-              "explanation": "第3段落「発明者が引用する先行特許は、近くで生まれたものに不釣り合いに偏る」と一致する 4。2・3・1 は本文にない。"
+              "explanation": "第7段落に、定型的な情報処理は分散した一方、通信が安くなるにつれて、非公式で偶然のやり取りの価値はむしろ高まったかもしれないとある。4 が一致。1 は「上乗せの賃金は消えていない」と矛盾。3 は「最も革新的な産業は集まり続けている」と逆。2 は、特許の引用は近くに偏るという第3段落の内容と合わない。"
             },
             {
               "id": "m9",
               "kind": "mark",
               "no": 9,
               "category": "detail",
-              "prompt": "Which one of the following is NOT mentioned in the passage as one of the advantages of clustering identified by Marshall?",
+              "prompt": "Which one of the following is NOT given in the passage as a benefit of locating in a cluster?",
               "choices": [
-                "Lower taxes in industrial districts.",
-                "A network of specialized suppliers.",
-                "The easier circulation of knowledge.",
-                "A shared pool of workers with specialized skills."
+                "Firms can reduce what they spend on land and wages.",
+                "New firms can buy in services instead of providing them for themselves.",
+                "Knowledge passes more easily from one firm to another.",
+                "Employers can easily find workers with the skills they need."
               ],
               "points": 5,
               "answer": 1,
-              "explanation": "第2段落のマーシャルの三つの利点は、専門技能をもつ働き手の共通の市場、専門の供給業者の網、知識の流通。税の安さは挙がっていないので 1。"
+              "explanation": "第1段落にあるとおり、地価と賃金の高さは集積の不利な点なので 1。4・3 は第2段落、2 は第4段落にある。"
             },
             {
               "id": "m10",
@@ -207,14 +207,14 @@
               "category": "main-idea",
               "prompt": "Which one of the following titles best captures the main idea of the passage?",
               "choices": [
-                "Why Remote Work Will End the Age of Great Cities",
-                "Why Firms Cluster Together, and What It Costs",
-                "The Life and Ideas of Alfred Marshall",
-                "How Governments Successfully Create Industrial Clusters"
+                "The End of Distance: How Remote Work Is Emptying the Cities",
+                "Better Together: Why Firms Cluster, and What It Costs",
+                "Planning for Growth: How Governments Build Successful Clusters",
+                "In the Air: How Patents Spread Knowledge around the World"
               ],
               "points": 5,
               "answer": 2,
-              "explanation": "企業が集まる理由（マーシャルの三つの利点、知識の局地性、自己強化）と、その代償（住宅・通勤・格差）を論じている。2 が全体を表す。1 は「証拠はあいまいで、最も革新的な産業は集まり続けている」と矛盾。3 は第2段落の一部。4 は「計画的な集積の成績はまちまち」と矛盾。"
+              "explanation": "企業が集まる理由（マーシャルの三つの利点、知識の局地性、自己強化）と、その代償（住宅・通勤・格差）を論じている。2 が全体を表す。1 は「最も革新的な産業は集まり続けている」と矛盾。3 は「計画的な集積の成績はまちまち」と矛盾。4 は、特許の引用は知識が近くにとどまる証拠なので逆。"
             }
           ]
         }
@@ -314,14 +314,14 @@
               "category": "paraphrase",
               "prompt": "Underlined (14) explains why ___.",
               "choices": [
-                "slowly frozen food could be stored for longer than quickly frozen food",
-                "food that formed tiny crystals tasted sweeter than other food",
-                "quickly frozen food kept its quality better than slowly frozen food",
-                "ice crystals had to be removed from food before it could be sold"
+                "frozen food could be stored for longer than food in cans",
+                "fish caught in the winter months tasted better than fish caught in summer",
+                "fish frozen in the bitter air of Labrador still tasted nearly fresh",
+                "commercial freezing cost more than other ways of preserving food"
               ],
               "points": 5,
               "answer": 3,
-              "explanation": "ゆっくり凍らせると大きな氷の結晶ができて組織を傷め、解凍すると水っぽくなる。速く凍らせると結晶は小さく、傷みが少ない。速く凍らせた食品のほうが質を保つ理由の説明なので 3。2・1・4 は本文にない。"
+              "explanation": "速く凍らせると氷の結晶が小さく、食品の組織をあまり傷めない。これが、第1段落の「厳しい寒気でほとんど瞬時に凍った魚が、数か月後もとれたてに近い味だった」ことの理由になる。3 が一致。2 は季節による味の比較、1 は缶詰との比較、4 は費用の話で、いずれも本文にない。"
             },
             {
               "id": "m15",
@@ -330,14 +330,14 @@
               "category": "paraphrase",
               "prompt": "What does the author mean by underlined (15)?",
               "choices": [
-                "Birdseye's product reached the market before those of his competitors.",
-                "Frozen food was ready for sale before shops and homes had the freezers needed to keep it.",
-                "Shops received deliveries of frozen food before customers had ordered it.",
-                "The advertising campaign began before the product had been completed."
+                "Shoppers had to be persuaded by advertising before shops would agree to sell frozen food.",
+                "Frozen food went on sale before most shops and homes had anywhere cold enough to keep it.",
+                "The machines needed to freeze food quickly were not yet ready when sales began.",
+                "Frozen food sold well in shops before families had learned how to cook it."
               ],
               "points": 5,
               "answer": 2,
-              "explanation": "直前の「冷凍食品を入れられる冷蔵庫のある家は少なく、店の陳列ケースも高価だった」の言い換え。製品が、それを使うための設備より先に世に出てしまった、ということなので 2。1・3・4 は本文にない。"
+              "explanation": "冷凍食品を入れられる冷蔵庫のある家は少なく、店の陳列ケースも高価だった。製品が、使うための設備より先に世に出てしまった。2 が一致。1 は広告と販売の順序の話で、本文にない。3 の急速に凍らせる機械は、すでにできていた。4 は「最初は売り上げの伸びが遅かった」と矛盾。"
             },
             {
               "id": "m16",
@@ -346,46 +346,46 @@
               "category": "paraphrase",
               "prompt": "Which one of the following best explains underlined (16)?",
               "choices": [
-                "Birdseye was the first person to discover that food could be preserved by freezing.",
-                "Birdseye turned frozen food into a luxury enjoyed mainly by wealthy families.",
-                "Birdseye's achievement was to make quick freezing practical and affordable on a large scale.",
-                "Birdseye's main contribution was the design of the home refrigerator."
+                "He discovered a natural process that nobody had put to use before.",
+                "He taught people in cold climates how to preserve their food more safely.",
+                "He made an old practice fast and cheap enough to affect everyday meals.",
+                "He persuaded wealthy families that frozen food was as good as fresh food."
               ],
               "points": 5,
               "answer": 3,
-              "explanation": "直前で「冷凍を発明したとは言わなかった（寒い地方の人々は何世紀も行ってきた）」と述べ、彼の貢献は『速く、安く』行う方法で、普通の家庭の食卓を変えたこと、と続く。3 が一致。1 は直前の文と矛盾。2 は ordinary families と逆。4 は本文にない。"
+              "explanation": "直前で「冷凍は寒い地方の人々が何世紀も行ってきた」と述べ、彼の貢献は、それを普通の家庭の食卓を変えるほど速く、安く行う方法だったと続く。3 が一致。1 は「何世紀も行われてきた」と矛盾。2 は逆で、彼が現地の人々から学んだ。4 は ordinary families（普通の家庭）と合わない。"
             },
             {
               "id": "m17",
               "kind": "mark",
               "no": 17,
               "category": "detail",
-              "prompt": "According to the passage, why did frozen food have a poor reputation before Birdseye's work?",
+              "prompt": "According to the passage, how did the Second World War help frozen food?",
               "choices": [
-                "Slow freezing damaged its structure, making it soft and watery.",
-                "It was too expensive for most families to buy.",
-                "It was available only in the far north of Canada.",
-                "It was believed to contain harmful chemicals."
+                "Canned food became scarce, so many people tried frozen food for the first time.",
+                "Metal that had been used for cans was used to make freezers for homes.",
+                "The army bought large quantities of frozen food to send to soldiers.",
+                "Frozen food was rationed, which made shoppers regard it as more valuable."
               ],
               "points": 5,
               "answer": 1,
-              "explanation": "第2段落「商業的な冷凍は遅く、大きな氷の結晶が組織を傷め、解凍すると柔らかく水っぽくなった」と一致する 1。2・3・4 は本文にない。"
+              "explanation": "第5段落に、金属が軍用に回って缶詰が手に入りにくくなり、それまで冷凍野菜を考えたこともなかった家庭が初めて試したとある。1 が一致。2 は、金属は軍用に必要だったと述べているだけ。3 は本文にない。4 は、配給の対象になったのは缶詰なので誤り。"
             },
             {
               "id": "m18",
               "kind": "mark",
               "no": 18,
               "category": "detail",
-              "prompt": "Which one of the following is NOT mentioned in the passage as a factor in the growth of frozen food?",
+              "prompt": "Which one of the following is NOT mentioned in the passage as something that frozen food needed in order to succeed?",
               "choices": [
-                "A wartime shortage of metal for cans.",
-                "An increase in the number of refrigerators with freezer compartments.",
-                "Government payments to companies that produced frozen food.",
-                "The spread of large supermarkets after the war."
+                "Vehicles that could keep food cold.",
+                "Customers prepared to cook in new ways.",
+                "Vegetables specially grown for freezing.",
+                "A method of freezing food rapidly."
               ],
               "points": 5,
               "answer": 3,
-              "explanation": "第5段落に、戦時の金属不足（缶詰が手に入りにくい）、冷凍室つき冷蔵庫の普及、戦後の家庭用冷凍庫と大型スーパーの広がりが挙がっている。政府からの補助金は述べられていないので 3。"
+              "explanation": "第7段落に、速い冷凍、冷蔵のトラックや貨車、店と家庭の冷凍設備、料理のしかたを変える気のある客が挙がっている。3 は、冷凍に回される野菜は収穫後すぐに凍らせると第8段落にあるだけで、専用に栽培したとは述べられていない。"
             },
             {
               "id": "m19",
@@ -394,14 +394,14 @@
               "category": "detail",
               "prompt": "Which one of the following is true according to the passage?",
               "choices": [
-                "Birdseye spent the rest of his life working only on frozen food.",
-                "Birdseye's first company was an immediate commercial success.",
-                "Frozen food was first offered for sale in shops after the Second World War.",
-                "Birdseye first went to Labrador in order to work in the fur trade."
+                "Profits from Birdseye's first company paid for his later experiments.",
+                "Frozen food became a mass-market product as soon as it went on sale in Springfield.",
+                "Birdseye gave up experimenting after he had sold his business.",
+                "Frozen vegetables may keep more of some vitamins than fresh ones that have been stored for days."
               ],
               "points": 5,
               "answer": 4,
-              "explanation": "第1段落 He had gone there to trade in furs と一致する 4。2 は「最初の会社は失敗した」と矛盾。3 は1930年に店で売られ始めたので誤り。1 は電球から銛まで多くの特許をもち、他の研究に移ったと矛盾。"
+              "explanation": "第8段落に「輸送や保管に何日もかかった生の野菜より、特定のビタミンを多く保っていることがある」とあるので 4。1 は「最初の会社は失敗した」と矛盾。2 は、大衆市場ができたのは戦後なので誤り。3 は「亡くなるまで実験を続けた」と矛盾。"
             }
           ]
         }
@@ -500,14 +500,14 @@
               "category": "paraphrase",
               "prompt": "What does the author mean by underlined (23)?",
               "choices": [
-                "Employers deliberately reject applicants who come from poor families.",
-                "Internships are advertised only to students at the most famous universities.",
-                "The law requires employers to give priority to applicants from wealthy families.",
-                "Although anyone may apply, only those who can afford to work without pay can realistically take part."
+                "Internships are advertised openly, but employers have usually chosen someone in advance.",
+                "Many people apply, but only those with experience in the field are accepted.",
+                "Students from poor families are free to apply, but they seldom have the grades to be chosen.",
+                "No rule keeps anyone out, but only those with enough money can in fact take part."
               ],
               "points": 5,
               "answer": 4,
-              "explanation": "形式上は誰にでも開かれているが、実際には無給で働く余裕のある、すでに恵まれた人にしか開かれていない、という意味。4 が一致。2・3・1 は本文にない（筆者は意図的な排除ではなく、費用の壁を問題にしている）。"
+              "explanation": "形の上では誰にでも開かれているが、実際には、無給で働く余裕のある人にしか開かれていない。4 が一致。1 は選考の不正の話、3 は成績の話で、どちらも本文にない（例に出てくるのは才能のある学生）。2 の経験は、正社員の採用で求められるもの。"
             },
             {
               "id": "m24",
@@ -516,14 +516,14 @@
               "category": "paraphrase",
               "prompt": "Underlined (24) suggests that ___.",
               "choices": [
-                "the range of people entering certain professions becomes narrower at the stage of unpaid internships",
-                "many people quietly leave their jobs at the end of their first year",
-                "employers judge applicants mainly on the quality of their earliest work",
-                "internships have gradually become shorter in recent years"
+                "certain professions begin to lose people from poorer families before their ability is ever tested",
+                "employers quietly lower their standards when too few people apply for a position",
+                "interns gradually discover that they have fewer careers to choose from than they had hoped",
+                "young employees are judged too early, before they have had time to show what they can do"
               ],
               "points": 5,
               "answer": 1,
-              "explanation": "the narrowing は、職業に入る人の幅が狭まること。仕事の質で評価されるずっと前の『最初の一歩』（無給インターン）の段階で、静かに起きている。1 が一致。2・4 は本文にない。3 は long before anyone is judged on the quality of their work と矛盾。"
+              "explanation": "無給のインターンという最初の一歩で、余裕のない家庭の人が、仕事の質を評価されるよりずっと前に抜け落ちる。その結果、働き手の出身が偏る。1 が一致。2 は基準を下げる話、3 は本人の選択肢の話で、本文にない。4 は「評価されるよりずっと前に」を「早く評価されすぎる」と取り違えている。"
             },
             {
               "id": "m25",
@@ -532,30 +532,30 @@
               "category": "paraphrase",
               "prompt": "In underlined (25), the author suggests that ___.",
               "choices": [
-                "organizations should stop training interns altogether",
-                "interns often invent stories about the work they have done",
-                "describing such positions as training may be a way of avoiding paying for real work",
-                "laws on internships are based on false information"
+                "interns exaggerate the importance of their tasks in order to be hired later",
+                "laws that limit unpaid work are ignored because few people understand them",
+                "calling the work training lets organizations avoid admitting that they rely on unpaid labor",
+                "organizations offer training only to interns who are likely to become employees"
               ],
               "points": 5,
               "answer": 3,
-              "explanation": "電話番やSNSの管理など、本来は有給の社員がする仕事を無給の人に頼っているなら、『雇用ではなく研修だ』という主張は都合のよい作り話に見えてくる。実際の労働への支払いを避ける口実だ、ということなので 3。2・1・4 は本文にない。"
+              "explanation": "無給の働き手が絶えず来ないと回らない組織が「雇用ではなく研修だ」と言うのは、都合のよい作り話に見えてくる。3 が一致。1 はインターン側の作り話にすり替えている。2 は、法律が守られにくい理由はインターンが訴えたがらないことなので誤り。4 は本文にない。"
             },
             {
               "id": "m26",
               "kind": "mark",
               "no": 26,
               "category": "detail",
-              "prompt": "According to the author, why are unpaid internships unfair?",
+              "prompt": "According to the author, why is the problem especially serious in fields such as journalism and politics?",
               "choices": [
-                "Employers prefer to hire interns rather than graduates.",
-                "Interns are usually given the most difficult and dangerous tasks.",
-                "Interns rarely learn any useful skills during their placements.",
-                "In practice they are available mainly to people who can afford to work without pay."
+                "They employ far more people than most other fields do.",
+                "They give interns tasks that should be done only by experienced staff.",
+                "They expect interns to spend more on clothing and travel than other fields do.",
+                "They shape public life, yet many entering them know little of how others live."
               ],
               "points": 5,
               "answer": 4,
-              "explanation": "第2段落「無給で働けるのは、それができる余裕のある人だけ」と一致する 4。2・3・1 は本文にない。"
+              "explanation": "第3段落に、これらの分野は規模をはるかに超えて社会に影響するのに、働き手が余裕のある家庭に偏り、多くが経験したことのない境遇の社会を描き、治めることになるとある。4 が一致。1 は「規模をはるかに超えて」と合わない。3 の費用はインターン全般の話。2 は本文にない。"
             },
             {
               "id": "m27",
@@ -564,14 +564,14 @@
               "category": "detail",
               "prompt": "How does the author respond to the argument that small organizations cannot afford to pay interns?",
               "choices": [
-                "The author rejects the argument as completely false.",
-                "The author agrees that all internships should therefore remain unpaid.",
-                "The author partly accepts it but points out that large, profitable firms also choose not to pay.",
-                "The author argues that small organizations should not be allowed to exist."
+                "The author rejects it, because small organizations gain the most from unpaid work.",
+                "The author accepts it and suggests that small organizations should offer fewer positions to students.",
+                "The author grants it some force but says it does not excuse large firms.",
+                "The author doubts it, because paid interns need less supervision than unpaid ones."
               ],
               "points": 5,
               "answer": 3,
-              "explanation": "these points have some force と一部認めたうえで、「大きくもうかっている企業がなぜ払わないのかは説明しない」と述べる。3 が一致。1・2・4 は極端か本文にない。"
+              "explanation": "第4段落に「これらの主張にも一理あるが、余裕のある大企業がなぜ払わないことを選ぶのかは説明できない」とある。3 が一致。1 は一理あると認めているので誤り。2 の募集を減らすという話は擁護派の言い分。4 は本文にない。"
             },
             {
               "id": "m28",
@@ -580,14 +580,14 @@
               "category": "detail",
               "prompt": "Which one of the following is NOT suggested by the author as a possible remedy?",
               "choices": [
-                "Helping interns with the cost of travel and housing.",
-                "Universities paying for placements for students who would otherwise be excluded.",
-                "Banning internships of every kind.",
-                "Requiring large firms to pay interns at least the minimum wage."
+                "Working hours that allow interns to earn money elsewhere.",
+                "Stricter enforcement of laws that already exist.",
+                "A rule that firms must later hire their interns.",
+                "Financial support for students from their universities."
               ],
               "points": 5,
               "answer": 3,
-              "explanation": "第6段落に、旅費・住居の支援、大学による費用の負担、一定規模以上の企業への最低賃金の義務づけが挙がっている。インターンシップの全面禁止は提案していないので 3。"
+              "explanation": "第6段落に、アルバイトを続けられる柔軟な日程、大学による資金の援助、今ある法律の厳しい運用が挙がっている。インターン後の採用の義務づけは述べられていないので 3。"
             },
             {
               "id": "m29",
@@ -596,14 +596,14 @@
               "category": "main-idea",
               "prompt": "Which one of the following titles best captures the main idea of the passage?",
               "choices": [
-                "How to Find the Perfect Internship",
-                "Why Small Organizations Should Hire More Interns",
-                "The Hidden Price of Unpaid Internships",
-                "A Short History of Apprenticeships"
+                "Learning by Doing: Why Every Student Needs an Internship",
+                "A Fair Exchange: What Interns and Employers Gain from Each Other",
+                "Open to All? The Hidden Price of Unpaid Internships",
+                "Paying the Minimum: How Small Organizations Can Survive"
               ],
               "points": 5,
               "answer": 3,
-              "explanation": "無給インターンシップは、無給で働ける余裕のある人だけに職業への入り口を開き、職業の担い手を狭める、という主張と、その対策。3 が全体を表す。1・2・4 は本文の主張ではない。"
+              "explanation": "無給のインターンは、形の上では開かれていても、余裕のある人しか参加できず、職業への入り口を狭めているという主張。3 が全体を表す。1 は勧める話で逆。2 の「公正な交換」は、筆者が反論している見方。4 は擁護派の言い分の一部にすぎない。"
             }
           ]
         }
@@ -621,85 +621,53 @@
               "kind": "mark",
               "no": 30,
               "category": "grammar",
-              "prompt": "Some people are very _____ to criticism and take every comment personally.",
+              "prompt": "Many schools have _____ printed newsletters and now send everything by email.",
               "choices": [
-                "sensible",
-                "sensitive",
-                "sensual",
-                "sensory"
+                "come up with",
+                "done away with",
+                "caught up with",
+                "got along with"
               ],
               "points": 2,
               "answer": 2,
-              "explanation": "be sensitive to ~「〜に敏感な・傷つきやすい」。sensible は「分別のある」で to criticism と合わない。sensual（官能的な）・sensory（感覚の）も意味が合わない。"
+              "explanation": "do away with ~「〜を廃止する」。今はすべてメールで送る、という続きと合う。come up with ~「〜を思いつく」、catch up with ~「〜に追いつく」、get along with ~「〜と仲よくやる」では文意が通らない。"
             },
             {
               "id": "m31",
               "kind": "mark",
               "no": 31,
               "category": "grammar",
-              "prompt": "You may borrow my car _____ you return it with a full tank.",
+              "prompt": "The new law _____ the company of its right to sell the product overseas.",
               "choices": [
-                "unless",
-                "provided",
-                "in case of",
-                "as though"
+                "removed",
+                "deprived",
+                "forbade",
+                "took"
               ],
               "points": 2,
               "answer": 2,
-              "explanation": "provided (that) ~「〜という条件で」。満タンで返すという条件なら車を貸す。unless（〜しない限り）は条件が逆、in case of は名詞が続き、as though（まるで〜のように）は意味が通らない。"
+              "explanation": "deprive O of ~「Oから〜を奪う」。remove・take は奪う物のほうを目的語にとり、remove the right from the company のように言う。forbid は forbid O to do の形で使い、of ~ は続かない。"
             },
             {
               "id": "m32",
               "kind": "mark",
               "no": 32,
               "category": "grammar",
-              "prompt": "_____ you study, the more confident you will feel on the day of the exam.",
+              "prompt": "The police have not _____ the possibility that the fire was started deliberately.",
               "choices": [
-                "Harder",
-                "The hardest",
-                "The harder",
-                "Hardest"
+                "carried out",
+                "worked out",
+                "ruled out",
+                "turned out"
               ],
               "points": 2,
               "answer": 3,
-              "explanation": "The + 比較級 ~, the + 比較級 ...「〜すればするほど…」。後半が the more confident なので、前半も The harder。"
+              "explanation": "rule out ~「（可能性）を排除する」。carry out ~「〜を実行する」、work out ~「〜を解く・考え出す」は possibility を「排除していない」という意味にならない。turn out は「〜だと判明する」で、ここでは目的語をとれない。"
             },
             {
               "id": "m33",
               "kind": "mark",
               "no": 33,
-              "category": "grammar",
-              "prompt": "I took a taxi; _____, I would have missed the last train.",
-              "choices": [
-                "therefore",
-                "moreover",
-                "nevertheless",
-                "otherwise"
-              ],
-              "points": 2,
-              "answer": 4,
-              "explanation": "otherwise「さもなければ（そうしなかったら）」。タクシーに乗らなかったら終電に乗り遅れていただろう。後半が仮定法過去完了 would have missed。therefore・moreover・nevertheless は仮定の意味にならない。"
-            },
-            {
-              "id": "m34",
-              "kind": "mark",
-              "no": 34,
-              "category": "grammar",
-              "prompt": "Prices have _____ sharply since the beginning of the year.",
-              "choices": [
-                "risen",
-                "raised",
-                "rose",
-                "arisen"
-              ],
-              "points": 2,
-              "answer": 1,
-              "explanation": "rise（上がる）– rose – risen。have + 過去分詞なので risen。raised は他動詞 raise（上げる）で目的語が必要、rose は過去形、arise（生じる）は sharply と組み合わず意味が合わない。"
-            },
-            {
-              "id": "m35",
-              "kind": "mark",
-              "no": 35,
               "category": "grammar",
               "prompt": "The two winners will each receive a prize in their _____ categories.",
               "choices": [
@@ -710,23 +678,55 @@
               ],
               "points": 2,
               "answer": 4,
-              "explanation": "respective「それぞれの」。2人の受賞者がそれぞれの部門で賞を受ける。respectable（立派な・まともな）・respectful（敬意を表す）・respecting（〜に関して）は意味が合わない。"
+              "explanation": "respective「それぞれの」。二人の受賞者が、それぞれの部門で賞を受け取る。respectable「立派な」、respectful「敬意を示す」、respecting「〜に関して（前置詞）」は形が似ているだけで意味が合わない。"
+            },
+            {
+              "id": "m34",
+              "kind": "mark",
+              "no": 34,
+              "category": "grammar",
+              "prompt": "_____ any problems arise during the trip, please call this number at once.",
+              "choices": [
+                "Should",
+                "Had",
+                "Would",
+                "Were"
+              ],
+              "points": 2,
+              "answer": 1,
+              "explanation": "Should + S + 原形「万一〜したら」。If any problems should arise の if を省略して倒置した形。Were なら to arise、Had なら arisen が必要。Would は倒置して条件を表せない。"
+            },
+            {
+              "id": "m35",
+              "kind": "mark",
+              "no": 35,
+              "category": "grammar",
+              "prompt": "Attractive _____ the offer was, she decided to turn it down.",
+              "choices": [
+                "so",
+                "such",
+                "how",
+                "as"
+              ],
+              "points": 2,
+              "answer": 4,
+              "explanation": "形容詞 + as + S + V「〜だけれども」。「その申し出は魅力的だったが、断ることにした」。so・how・such はこの語順で譲歩を表せない。"
             },
             {
               "id": "m36",
               "kind": "mark",
               "no": 36,
               "category": "grammar",
-              "prompt": "It goes without _____ that safety must always come first.",
+              "prompt": "_____ how little time they had, the students did a remarkable job.",
               "choices": [
-                "say",
-                "saying",
-                "said",
-                "to say"
+                "Provided",
+                "Given",
+                "Giving",
+                "To give"
               ],
               "points": 2,
               "answer": 2,
-              "explanation": "It goes without saying that ~「〜は言うまでもない」。前置詞 without の後なので動名詞 saying。"
+              "explanation": "given ~「〜を考慮すると」。過去分詞から来た前置詞で、名詞や名詞節が続く。provided は「〜という条件で」で、後ろに文が来る。Giving・To give は「与える」という意味のままで、文意が通らない。"
             }
           ]
         }
@@ -760,14 +760,14 @@
               "no": 37,
               "category": "vocab",
               "choices": [
-                "emerge",
-                "embrace",
                 "resent",
-                "escape"
+                "embrace",
+                "conceal",
+                "abandon"
               ],
               "points": 2,
               "answer": 2,
-              "explanation": "embrace the habit「その習慣を喜んで取り入れる」。古着を買うことがおしゃれになり、節約とごみ削減の手段として受け入れている。emerge（現れる）は自動詞で目的語をとれず、resent（腹を立てる）・escape（逃れる）は「おしゃれになった」「節約の手段として」と合わない。"
+              "explanation": "embrace the habit「その習慣を喜んで取り入れる」。転売アプリのおかげでおしゃれになった、という前文と合う。resent（腹立たしく思う）・conceal（隠す）・abandon（やめる）は、節約とごみを減らす方法として、という続きと逆になる。"
             },
             {
               "id": "m38",
@@ -775,14 +775,14 @@
               "no": 38,
               "category": "vocab",
               "choices": [
-                "prevents",
-                "rewards",
+                "conserves",
+                "resembles",
                 "requires",
-                "resembles"
+                "prevents"
               ],
               "points": 2,
               "answer": 3,
-              "explanation": "require「必要とする」。服の生産に必要な水・エネルギー・化学物質。prevents（妨げる）は逆、rewards（報いる）・resembles（似ている）は意味が通らない。"
+              "explanation": "all the water, energy, and chemicals that its production requires「その生産に必要な水・エネルギー・化学物質のすべて」。conserves（節約する）・prevents（防ぐ）では、作らないほうがよい理由にならない。resembles（似ている）は意味が通らない。"
             },
             {
               "id": "m39",
@@ -791,13 +791,13 @@
               "category": "vocab",
               "choices": [
                 "justify",
+                "postpone",
                 "prevent",
-                "delay",
-                "judge"
+                "replace"
               ],
               "points": 2,
               "answer": 1,
-              "explanation": "justify purchases「購入を正当化する」。後で売れるという見込みが、本来はしなかったはずの買い物の言い訳になる。prevent（妨げる）・delay（遅らせる）では「しなかったはずの買い物」が増えることにならず逆。judge（判断する）は意味が通らない。"
+              "explanation": "justify purchases「買い物を正当化する」。後で売れると思うことが、そうでなければしなかった買い物の言い訳になり、生産される服の総数は減らないかもしれない。prevent（防ぐ）・postpone（延期する）では生産が減ることになって逆。replace（取って代わる）は「しなかったはずの買い物」を目的語にして意味をなさない。"
             },
             {
               "id": "m40",
@@ -805,14 +805,14 @@
               "no": 40,
               "category": "vocab",
               "choices": [
-                "donated",
-                "designated",
+                "undermined",
+                "abandoned",
                 "dominated",
                 "deprived"
               ],
               "points": 2,
               "answer": 3,
-              "explanation": "be dominated by ~「〜に支配されている・〜が大半を占める」。転売市場の中心は長持ちする服のブランド。donated（寄付された）・designated（指定された）・deprived（奪われた）は by brands とつながらない。"
+              "explanation": "be dominated by ~「〜に占められている」。安い服は二人目の持ち主までもたないので、転売市場は長持ちする服のブランドが中心になる。undermined（弱体化された）・abandoned（見捨てられた）では、長持ちする服を買った人ほど転売で得をするという続きと合わない。deprive は deprive O of ~ の形で使う。"
             },
             {
               "id": "m41",
@@ -821,13 +821,13 @@
               "category": "vocab",
               "choices": [
                 "dishonest",
-                "efficient",
-                "popular",
-                "profitable"
+                "transparent",
+                "obsolete",
+                "unpopular"
               ],
               "points": 2,
               "answer": 1,
-              "explanation": "That does not make them dishonest.「だからといって不誠実だというわけではない」。取引量が多いほどもうかるという利害を指摘しつつ、不誠実とまでは言わず「ただし宣伝は注意して読むべきだ」と続ける。but 以下の警告と対になるのは dishonest。popular（人気がある）・efficient（効率的な）・profitable（もうかる）は直前の内容とも but 以下とも対にならない。"
+              "explanation": "「だからといって『不誠実』だということにはならないが、宣伝は注意して読むべきだ」。手数料で稼ぐ立場を述べたあとの譲歩。transparent（透明性のある）では but 以下とのつながりが逆になる。obsolete（時代遅れの）・unpopular（人気のない）は、手数料を得ることと関係がない。"
             },
             {
               "id": "m42",
@@ -835,14 +835,14 @@
               "no": 42,
               "category": "vocab",
               "choices": [
-                "attitude",
+                "objection",
                 "alternative",
-                "altitude",
-                "admission"
+                "obstacle",
+                "contribution"
               ],
               "points": 2,
               "answer": 2,
-              "explanation": "an alternative to ~「〜に代わる手段」。転売は新品を買うことの代わりとしては役立つが、買う量を減らすことの代わりにはならない。attitude（態度）・altitude（高度）・admission（入場・承認）は to buying new とつながらない。"
+              "explanation": "an alternative to ~「〜に代わる手段」。新品を買うことの代わりにはなるが、買う量を減らすことの代用（substitute）にはならない、という対比。objection（反対）・obstacle（障害）は useful や後半の対比と合わず、contribution（貢献）は「新品を買うことへの貢献」となって逆。"
             }
           ]
         }
@@ -871,16 +871,16 @@
               "kind": "mark",
               "no": 43,
               "category": "inference",
-              "prompt": "Which one of the following can be inferred from the passage?",
+              "prompt": "Which one of the following sentences would be the most suitable ending for this passage?",
               "choices": [
-                "Students who received mugs had more money than the other students.",
-                "The mugs given to the owners were of higher quality than those shown to the buyers.",
-                "People are generally unwilling to buy goods that are offered by their classmates.",
-                "Simply owning an object can make people value it more highly."
+                "The price of an object, it seems, depends mainly on how many people wish to buy it.",
+                "The owners, it seems, had wanted the mugs more than the other students from the beginning.",
+                "The buyers, it seems, had noticed faults that the owners had failed to mention.",
+                "Simply being given an object, it seems, was enough to make people value it more."
               ],
               "points": 4,
               "answer": 4,
-              "explanation": "くじで選ばれた同じマグカップなのに、持ち主は買い手の約2倍の値をつけた。持っているというだけで価値を高く感じると推測できるので 4。1 は本文にない。3 は「同級生だから買わない」という理由は述べられていない。2 は「マグカップは同一」と矛盾。"
+              "explanation": "二つの組は偶然で分けられ、マグカップも同じなのに、持ち主は買い手の約2倍の値段を求めた。違いは「持っているかどうか」だけなので、結びの文は 4。2 は「偶然で選ばれた」、3 は「同じマグカップだった」と矛盾。1 は買いたい人の数の話で、実験の結果から言えることではない。"
             }
           ]
         },
@@ -905,14 +905,14 @@
               "category": "inference",
               "prompt": "Which one of the following statements is consistent with the content of the passage?",
               "choices": [
-                "Customers in the new store had to wait for clerks to bring their goods.",
-                "The new store failed because customers disliked choosing goods themselves.",
-                "The owner of the new store opposed the idea of lower prices.",
+                "Customers in the new store handed a list to a clerk at the exit.",
+                "The patent kept other stores from adopting a similar layout.",
+                "The owner expected to need more clerks under the new system.",
                 "In ordinary grocery stores of the time, clerks usually collected goods for customers."
               ],
               "points": 4,
               "answer": 4,
-              "explanation": "当時の普通の食料品店では、客がリストを渡し、店員がカウンターの奥の棚から品物を集めた。4 と一致。1 は新しい店のやり方と逆。3 は「人件費を減らし値下げできる」と矛盾。2 は「とても人気で模倣者が出た」と矛盾。"
+              "explanation": "当時の普通の食料品店では、客が店員に一覧を渡し、店員が棚から品物を集めた。4 が一致。1 は、新しい店では客が自分で品物を選んで出口で払ったので誤り。3 は「人件費を減らせる」という主張と逆。2 は「まもなく全国にまねをする店が現れた」と矛盾。"
             }
           ]
         },
@@ -937,14 +937,14 @@
               "category": "inference",
               "prompt": "With which one of the following statements would the author most likely agree?",
               "choices": [
-                "Young workers today lack the personal virtues of earlier generations.",
-                "Employers have been entirely loyal to their workers.",
-                "Short contracts are the best way to keep workers loyal.",
+                "Loyalty is a personal quality that young workers have yet to learn.",
+                "Workers who change jobs often are less skilled than those who stay.",
+                "Short contracts give workers a good reason to stay with one company.",
                 "Frequent job changes are a reasonable response to the way many employers treat workers."
               ],
               "points": 4,
               "answer": 4,
-              "explanation": "忠誠は関係であり、訓練を減らし短期契約に切り替え、利益が落ちれば人員を削る雇い主に対して、選択肢を残しておくのは状況を正確に読んだ合理的な対応だ、という主張。4 に同意するはず。1 は筆者が退ける見方、2 は逆、3 は本文と逆。"
+              "explanation": "多くの雇い主が研修を減らし、正社員を短期契約に替え、利益が落ちれば人を切ると示してきた。選択肢を残しておく働き手は「状況を正確に読んでいる」だけ、という主張なので 4。1 は「忠誠は関係であって、個人の美徳ではない」と矛盾。2 は本文にない。3 は逆で、短期契約は忠誠を失わせる側の例。"
             }
           ]
         },
@@ -970,13 +970,13 @@
               "prompt": "Which one of the following statements best captures the main argument of the passage?",
               "choices": [
                 "Fears about lost business should not by themselves stop plans to limit cars in city centers.",
-                "Shopkeepers are always right about where their customers come from.",
-                "Cities should close all streets to cars immediately.",
-                "Pedestrian streets reduce the number of visits customers make to shops."
+                "Shopkeepers should have the final say on whether central streets are closed to cars.",
+                "Closing streets to cars brings more customers to shops in every kind of city.",
+                "Better public transport would make it unnecessary to close streets to cars."
               ],
               "points": 4,
               "answer": 1,
-              "explanation": "店主は車で来る客の数を多く見積もりがちで、歩きや自転車の客のほうが頻繁に来て月に同じかそれ以上使う。だから店主の不安だけを理由に計画をやめるべきではない、というのが主な主張。1 が一致。3 は「どこにでも合うわけではない」と矛盾、2 は逆、4 は逆。"
+              "explanation": "店主は車で来る客を多く見積もりがちで、歩きや自転車の客のほうがよく来る。店主の心配だけを理由に計画をやめるべきではない、という結論なので 1。2 は逆。3 は「どの場所にも合うわけではない」と矛盾。4 は、公共交通が良いときに最もうまくいくという説明を取り違えている。"
             }
           ]
         }
@@ -988,13 +988,13 @@
       "sheetNotice": "ここからは解答用紙Bを使用しなさい。",
       "passage": {
         "paragraphs": [
-          "Even before construction of the Brooklyn Bridge began in 1870, many people doubted that a suspension bridge of such length could {{w:a}} the winds and currents of the East River. Its designer, John Roebling, died in 1869 after an accident while surveying the site, and responsibility for the project passed to his son, Washington, who had {{w:b}} for years to master every detail of his father's plans. Washington was soon {{w:c}} by illness after working in the deep chambers dug beneath the riverbed, and for much of the project he directed the work from a window, while his wife, Emily, carried his instructions to the engineers.",
-          "The main cables were made of thousands of steel wires {{w:d}} tightly together. A supplier delivered some faulty wire, but the engineers added extra strength to compensate. The bridge opened in 1883. Only a week later, a crowd of holiday visitors, {{w:e}} by a rumor that the bridge was about to collapse, rushed toward the exits, and twelve people died in the crush. Yet the structure itself was sound, and in the many years since then its reputation for strength has never been seriously {{w:f}}."
+          "Even before construction of the Brooklyn Bridge began in 1870, many people doubted that a suspension bridge of such length could {{w:a}} the winds and currents of the East River. Its designer, John Roebling, died in 1869 after an accident while surveying the site, and responsibility for the project passed to his son, Washington, who had already spent years {{w:b}} to master every detail of his father's plans. Washington was soon {{w:c}} by illness after working in the deep chambers dug beneath the riverbed, and for much of the project he directed the work from a window, while his wife, Emily, carried his instructions to the engineers.",
+          "The main cables were made of thousands of steel wires {{w:d}} tightly together. A supplier delivered some faulty wire, but the engineers added extra strength to compensate. The bridge opened in 1883. Only a week later, a false rumor that the bridge was about to collapse {{w:e}} a crowd of holiday visitors, who rushed toward the exits, and twelve people died in the crush. Yet the structure itself was sound, and no later event has done anything to {{w:f}} its reputation for strength."
         ],
         "source": "[Original passage written for this mock exam]",
         "translation": [
-          "1870年にブルックリン橋の建設が始まる前でさえ、多くの人は、これほど長い吊り橋がイースト川の風や流れに{{w:a|耐え}}られるのかを疑っていた。設計者のジョン・ローブリングは、現地を測量しているときの事故の後、1869年に亡くなり、計画の責任は息子のワシントンに引き継がれた。ワシントンは、父の計画のあらゆる細部を身につけようと、何年も{{w:b|努力してきた}}人物だった。ワシントンはまもなく、川床の下に掘られた深い作業室で働いた後、病に{{w:c|倒れ}}、計画の期間の大半は窓から工事を指揮し、その間、妻のエミリーが、彼の指示を技師たちに伝えた。",
-          "主ケーブルは、固く{{w:d|束ねられた}}何千本もの鋼の針金で作られていた。ある納入業者が欠陥のある針金を納めたが、技師たちは、それを補うために強度を上乗せした。橋は1883年に開通した。そのわずか1週間後、橋が今にも崩れるといううわさに{{w:e|惑わされた}}休日の見物客の群衆が出口に殺到し、押しつぶされて12人が亡くなった。しかし、構造そのものはしっかりしており、それから長い年月の間、その強さの評判が大きく{{w:f|揺らいだ}}ことは一度もない。"
+          "1870年にブルックリン橋の建設が始まる前でさえ、多くの人は、これほど長い吊り橋がイースト川の風や流れに{{w:a|耐え}}られるのかを疑っていた。設計者のジョン・ローブリングは、現地を測量しているときの事故の後、1869年に亡くなり、計画の責任は息子のワシントンに引き継がれた。ワシントンは、父の計画のあらゆる細部を身につけようと、すでに何年も{{w:b|努力して}}過ごしてきた人物だった。ワシントンはまもなく、川床の下に掘られた深い作業室で働いた後、病に{{w:c|倒れ}}、計画の期間の大半は窓から工事を指揮し、その間、妻のエミリーが、彼の指示を技師たちに伝えた。",
+          "主ケーブルは、固く{{w:d|束ねられた}}何千本もの鋼の針金で作られていた。ある納入業者が欠陥のある針金を納めたが、技師たちは、それを補うために強度を上乗せした。橋は1883年に開通した。そのわずか1週間後、橋が今にも崩れるという誤ったうわさが休日の見物客の群衆を{{w:e|惑わせ}}、群衆は出口に殺到し、押しつぶされて12人が亡くなった。しかし、構造そのものはしっかりしており、その後、強さの評判を{{w:f|揺るがす}}ような出来事は何も起きていない。"
         ]
       },
       "groups": [
@@ -1070,10 +1070,9 @@
               "category": "verb-form",
               "points": 3,
               "answer": [
-                "striven",
-                "strived"
+                "striving"
               ],
-              "explanation": "had + 過去分詞（過去完了）。strive to do「〜しようと努める」。strive – strove – striven（strived も可）。"
+              "explanation": "spend + 期間 + -ing「〜して（期間）を過ごす」。strive to do「〜しようと努める」。"
             },
             {
               "id": "w3",
@@ -1109,7 +1108,7 @@
               "answer": [
                 "misled"
               ],
-              "explanation": "分詞構文（受け身）。misled by a rumor「うわさに惑わされて」。mislead – misled – misled。"
+              "explanation": "a false rumor が主語、a crowd が目的語の過去形。「誤ったうわさが群衆を惑わせた」。mislead – misled – misled。つづりに注意（mislead のままにしない）。"
             },
             {
               "id": "w6",
@@ -1119,9 +1118,9 @@
               "category": "verb-form",
               "points": 3,
               "answer": [
-                "shaken"
+                "shake"
               ],
-              "explanation": "has never been + 過去分詞（現在完了の受動態）。強さの評判が揺らいだことはない。shake – shook – shaken。"
+              "explanation": "do something to + 原形の to do。shake its reputation「評判を揺るがす」。その後、強さの評判を揺るがす出来事は起きていない。語形は変えない。"
             }
           ]
         }

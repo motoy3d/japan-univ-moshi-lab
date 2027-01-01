@@ -125,14 +125,14 @@
               "category": "paraphrase",
               "prompt": "Which one of the following best explains underlined (5)?",
               "choices": [
-                "Because buyers cannot tell good cars from bad ones, owners of good cars stop selling them, so mainly poor cars remain on sale.",
-                "Dishonest dealers deliberately buy up good cars in order to remove them from the market.",
-                "Good cars become so expensive that only the wealthiest buyers can afford to remain in the market.",
-                "Laws against selling defective cars have driven honest sellers out of business."
+                "Since offers reflect only average quality, owners of good cars withdraw, and the cars left on sale become worse and worse.",
+                "Since buyers value reliability, sellers of bad cars cut their prices until owners of good cars can no longer compete.",
+                "Since good cars are worth more than the average price, buyers compete for them until few remain on sale.",
+                "Since sellers cannot judge the condition of their own cars, good and bad cars end up being sold at the same price."
               ],
               "points": 5,
               "answer": 1,
-              "explanation": "平均の値段しかつかないので良い車の持ち主が売るのをやめ、残る車の質が下がり、さらに値が下がる…という悪循環の結果、良い車が市場から追い出される。1 が一致。2・4 は本文にない。3 は値段が上がる話で、本文（値が下がっていく）と逆。"
+              "explanation": "平均の値段しかつかないので良い車の持ち主が売るのをやめ、残る車の質が下がり、値がさらに下がる、という悪循環で良い車が消える。1 が一致。2 は値下げ競争の話で、良い車が消えるのは持ち主が自分から売るのをやめるから。3 は買い手が殺到する話で逆。4 は、売り手は自分の車の状態をよく知っているという前提と矛盾。"
             },
             {
               "id": "m6",
@@ -141,14 +141,14 @@
               "category": "paraphrase",
               "prompt": "What does the author mean by underlined (6)?",
               "choices": [
-                "Warranties are convincing because every manufacturer that offers one spends a great deal on repairs each year.",
-                "Warranties persuade buyers only when they cost more than the product itself.",
-                "Consumers trust warranties mainly because they are guaranteed by the government.",
-                "A generous warranty is believable because a maker of unreliable goods could not afford to offer the same promise."
+                "A warranty convinces buyers because its cost is included in the price of the product.",
+                "A warranty convinces buyers because makers of reliable goods spend more on repairs than their rivals do.",
+                "A warranty convinces buyers because an unreliable product costs more to make than a reliable one.",
+                "A warranty convinces buyers because only a maker that is confident in its goods can afford to offer one."
               ],
               "points": 5,
               "answer": 4,
-              "explanation": "信頼できる製品の作り手には保証の請求がほとんど来ないので安く出せるが、壊れやすい製品の作り手には高くつきすぎて『まねできない』。だから保証が品質の証拠になる。4 が一致。1 は逆で、信頼できる作り手には修理代はほとんどかからない。3・2 は本文にない。"
+              "explanation": "信頼できる製品なら保証を請求されることはまれだが、壊れやすい製品の作り手は同じ約束をする費用に耐えられない。まねが高くつくから、保証が品質の証拠になる。4 が一致。1 は値段への上乗せの話、3 は製造費の話で、どちらも本文にない。2 は逆で、信頼できる製品ほど修理の負担は小さい。"
             },
             {
               "id": "m7",
@@ -157,30 +157,30 @@
               "category": "paraphrase",
               "prompt": "Underlined (7) refers to the conclusion that ___.",
               "choices": [
-                "markets can never function properly without strict regulation by governments",
-                "some apparently wasteful practices exist because they help to create trust when quality is uncertain",
-                "signals always become cheaper to imitate as time goes by",
-                "economists have greatly exaggerated the costs caused by uncertainty"
+                "most of the costs of markets could be removed if signals were made cheaper to send",
+                "some spending that looks wasteful is the price of making trust possible when quality cannot be seen",
+                "signals lose their value over time, so firms would do better not to invest in them",
+                "uncertainty about quality is a smaller problem for markets than economists once believed"
               ],
               "points": 5,
               "answer": 2,
-              "explanation": "コロン以下が中身。市場の費用の多くは不確実さの代償で、むだに見える制度の一部は信頼を可能にするから存在する。2 が一致。1 は本文にない。3 は「まねが安くなると」という条件の話を always と言い過ぎている。4 は逆で、不確実さの代償は大きいと述べている。"
+              "explanation": "コロン以下が結論の中身。市場の費用の多くは不確実さの代償で、むだに見える制度の一部は信頼を可能にするために存在する。2 が一致。1 は、シグナルは安くまねできるようになると情報としての価値を失う、という説明と矛盾。3 は価値を失う場合の話から「投資しないほうがよい」へ飛躍している。4 は逆で、不確実さの代償は大きいと述べている。"
             },
             {
               "id": "m8",
               "kind": "mark",
               "no": 8,
               "category": "detail",
-              "prompt": "According to the passage, how was Akerlof's paper first received?",
+              "prompt": "Which one of the following would Spence's argument, as described in the passage, best help to explain?",
               "choices": [
-                "Some reviewers are said to have considered it unimportant or wrong.",
-                "It was immediately recognized as a major contribution to economics.",
-                "It was criticized mainly for ignoring the market for insurance.",
-                "It was praised by Spence but rejected by Stiglitz."
+                "Employers prefer graduates even for jobs that make no use of what was learned at university.",
+                "Buyers offer a higher price for a used car after they have examined it themselves.",
+                "A firm stops advertising once its products have become widely known.",
+                "Banks lend money on the same terms to every customer, whatever their past record."
               ],
               "points": 5,
               "answer": 1,
-              "explanation": "第3段落 reviewers at more than one journal reportedly regarded it as trivial or mistaken と一致する 1。2 は「当初は懐疑的に受け止められ、重要性は徐々に認められた」と矛盾。3・4 は本文にない。"
+              "explanation": "第3段落の情報の差を、高くつく行動で埋めるのがシグナル。第4段落に、教育そのものが生産性を高めるかどうかに関係なく、雇い主は学位を能力の証拠とみなしうるとある。学んだ内容を使わない仕事でも大卒を好むことを説明できるので 1。2 は買い手が自分で品質を確かめた場合で、シグナルは要らない。3 は費用のかかる行動をやめる話、4 は相手の情報を区別しない話で、どちらもシグナルでは説明できない。"
             },
             {
               "id": "m9",
@@ -189,14 +189,14 @@
               "category": "detail",
               "prompt": "Which one of the following is NOT given in the passage as an example of a costly signal?",
               "choices": [
-                "A generous warranty offered by a manufacturer.",
-                "Expensive advertising that contains little factual information.",
-                "A discount offered to customers who buy in large quantities.",
-                "An imposing headquarters built by a bank."
+                "Advertising that tells customers little about the product.",
+                "Qualifications that have little to do with the work itself.",
+                "A short inspection of a product before it is bought.",
+                "A bank headquarters with marble floors."
               ],
               "points": 5,
               "answer": 3,
-              "explanation": "第4段落・第5段落に、気前のよい保証、事実情報のほとんどない広告、大理石の床の立派な本店、仕事とあまり関係のない資格が挙がっている。大量購入の割引は述べられていないので 3。"
+              "explanation": "第5段落に、事実をほとんど伝えない広告、大理石の床の本店、仕事とあまり関係のない資格が挙がっている。購入前の短い点検は、第1段落で、買い手が品質を見抜けない例として出てくるだけで、シグナルではないので 3。"
             },
             {
               "id": "m10",
@@ -205,14 +205,14 @@
               "category": "main-idea",
               "prompt": "Which one of the following titles best captures the main idea of the passage?",
               "choices": [
-                "A Short History of the Used-Car Market",
+                "The Market for Lemons: Why Used Cars Are Never Worth Their Price",
                 "Hidden Quality, Costly Signals, and the Foundations of Trust",
-                "Why Education Does Not Make Workers More Productive",
-                "How Famous Brands Deceive Their Customers"
+                "A Degree of Doubt: What Employers Really Learn from Education",
+                "Beyond Signals: How Markets Overcame the Problem of Uncertainty"
               ],
               "points": 5,
               "answer": 2,
-              "explanation": "品質が見えない市場の問題（レモンの市場）、それに対するシグナル（保証・学歴・広告・ブランド）、その限界と「むだに見える制度が信頼を支える」という結論。2 が全体を表す。1 は導入の例だけ。3 は「教育が何も教えないと考える経済学者は少ない」と矛盾。4 はブランドを品質の担保として説明している本文と逆。"
+              "explanation": "品質が見えない市場の問題、それを補うシグナル（保証・学歴・広告・ブランド）、その限界と「むだに見える制度が信頼を支える」という結論。2 が全体を表す。1 は導入の中古車、3 は教育の例だけを取り上げている。4 は「シグナルは不完全な対策」という内容と矛盾。"
             }
           ]
         }
@@ -310,14 +310,14 @@
               "category": "paraphrase",
               "prompt": "Underlined (14) suggests that ___.",
               "choices": [
-                "Penguin books were first sold in shops owned by the buyer's family",
-                "the buyer's wife worked as an editor at Penguin before her marriage",
-                "Woolworth sold only books that had first been approved by its customers",
-                "the decision to place a large order may have depended partly on chance"
+                "the usual story of how the order was won is now known to be false",
+                "the buyer had already refused the books before his wife saw them",
+                "the buyer's wife was responsible for choosing what the stores would sell",
+                "the order may have owed something to chance as well as to business judgment"
               ],
               "points": 5,
               "answer": 4,
-              "explanation": "according to one account（ある話によれば）、買い付け担当者の妻がたまたま本を見て気に入り、それが決定を後押しした。大口注文が偶然に左右されたかもしれない、ということなので 4。2・3・1 は本文にない。"
+              "explanation": "ある話によれば、買い付け担当者の妻がたまたま（happened to）本を見て気に入り、その意見が決定を後押しした。大口の注文には偶然も働いたかもしれない、ということなので 4。2 の「すでに断っていた」は本文にない。3 は意見が後押ししただけで、選ぶ担当だったわけではない。1 は according to one account を「誤りと分かっている」と読みすぎている。"
             },
             {
               "id": "m15",
@@ -326,14 +326,14 @@
               "category": "paraphrase",
               "prompt": "What does the author mean by underlined (15)?",
               "choices": [
-                "The colors of the covers were chosen by readers in a public vote.",
-                "Authors were not allowed to put their names on the covers of Penguin books.",
-                "Readers began to choose books because they were Penguins, trusting the publisher's name.",
-                "Penguin paid its authors less than other publishers did."
+                "Because names appeared in plain type, unknown writers could reach as many readers as famous ones.",
+                "Because the covers looked alike, readers found it hard to tell one author's work from another's.",
+                "Because the covers looked alike, readers came to choose a book for the Penguin name rather than for its author.",
+                "Because the publisher designed every cover, authors came to depend on it for their reputation."
               ],
               "points": 5,
               "answer": 3,
-              "explanation": "表紙をそろえたことで、作家個人ではなく出版社（ペンギン）の名前が読者の信頼するブランドになった。3 が一致。2 は「中央に書名と著者名」と矛盾。1・4 は本文にない。"
+              "explanation": "そろいの見た目によって、読者が信頼する名前が、作家個人ではなく出版社になった。3 が一致。2 は見分けにくいという話で、色と書名で目当ての本が一目で探せたという説明と合わない。1・4 は作家の側の話にすり替えており、本文にない。"
             },
             {
               "id": "m16",
@@ -342,46 +342,46 @@
               "category": "paraphrase",
               "prompt": "Which one of the following best explains underlined (16)?",
               "choices": [
-                "Readers wanted other publishers to join together and raise their prices.",
-                "Readers agreed with the critics that cheap books lacked dignity.",
-                "The good value that worried other publishers was exactly what attracted readers.",
-                "Readers preferred hardbacks because they lasted longer."
+                "Readers hoped that the new books would force other publishers to join together.",
+                "Readers understood that Orwell's remark was meant as a criticism of the books.",
+                "The good value that alarmed other publishers was just what readers wanted.",
+                "Readers cared more about the price of a book than about what it contained."
               ],
               "points": 5,
               "answer": 3,
-              "explanation": "直前で、オーウェルは「とてもお買い得なので、ほかの出版社は団結して対抗したほうがよい」と述べた。出版社にとっての脅威（お買い得さ）が、読者にとってはまさに狙い・魅力だった、ということなので 3。1・2・4 は本文にない。"
+              "explanation": "直前で、オーウェルは「とてもお買い得なので、ほかの出版社は団結して対抗したほうがよい」と述べた。出版社にとっての脅威であるお買い得さこそ、読者が求めていたもの。3 が一致。1 は団結そのものを望んだと取り違えている。2 はオーウェルの言葉の受け取り方の話で、本文にない。4 は内容より値段、とまでは述べていない。"
             },
             {
               "id": "m17",
               "kind": "mark",
               "no": 17,
               "category": "detail",
-              "prompt": "According to the passage, why were established publishers reluctant to cooperate with Lane at first?",
+              "prompt": "How did the early fears of booksellers compare with what actually happened?",
               "choices": [
-                "Lane had refused to pay authors for the right to reprint their books.",
-                "They had already sold the rights to their books to the Woolworth chain.",
-                "Paperbacks in Britain were associated with cheap thrillers and poor printing.",
-                "The government had set a minimum price for new books."
+                "They expected few people to buy cheap books, but millions of copies were sold.",
+                "They expected to lose customers to Woolworth, and many of their shops did in fact close.",
+                "They expected sales of hardbacks to suffer, but paperbacks brought in people who later bought dearer books too.",
+                "They expected the new books to be badly printed, but the quality proved to be high."
               ],
               "points": 5,
               "answer": 3,
-              "explanation": "第2段落「イギリスではペーパーバックは安っぽいスリラーと粗い印刷の評判があり、既存の出版社は真面目な本の権利を6ペンスの版に売るのを嫌がった」と一致する 3。1・2・4 は本文にない。"
+              "explanation": "第2段落で、書店はもうけの大きいハードカバーの売り上げが落ちることを恐れた。第3段落では、安い本が新しい客を店に呼び、その多くがもっと高い本も買うようになった。二つを合わせた 3。1 は、書店が恐れたのは「売れないこと」ではないので誤り。2 は本文にない。4 の印刷の粗さは、ペーパーバック一般の評判の話で、書店の恐れではない。"
             },
             {
               "id": "m18",
               "kind": "mark",
               "no": 18,
               "category": "detail",
-              "prompt": "Which one of the following is NOT mentioned as a feature of the early Penguin covers?",
+              "prompt": "Which one of the following is NOT mentioned in the passage as a reaction to cheap paperbacks?",
               "choices": [
-                "A photograph of the author on the back cover.",
-                "The small figure of a penguin.",
-                "Colors that showed what kind of book it was.",
-                "A band of color across the top and the bottom."
+                "Complaints from readers that the covers all looked the same.",
+                "Doubt that working people would buy demanding books.",
+                "Encouragement from teachers for students to buy them.",
+                "Concern among some authors that they would earn less."
               ],
               "points": 5,
               "answer": 1,
-              "explanation": "第4段落に、上下の色の帯、ペンギンの小さな絵、種類を示す色が挙がっている。裏表紙の著者の写真は述べられていないので 1。"
+              "explanation": "第6段落に、収入が減るという作家の心配と、学生に購入を勧めた教師が、第5段落に、働く人々は難しい本を買わないと思っていた批評家が出てくる。表紙が同じに見えるという読者の不満は述べられていないので 1。"
             },
             {
               "id": "m19",
@@ -390,14 +390,14 @@
               "category": "detail",
               "prompt": "Which one of the following is true according to the passage?",
               "choices": [
-                "The first Penguin books were all written by new and unknown authors.",
-                "Lane got the idea for cheap books while working in a Woolworth store.",
-                "Paperbacks had completely replaced hardbacks by the end of the 1940s.",
-                "Pelican books dealt with serious subjects such as science and politics."
+                "Woolworth had sold many books of this kind before it placed its large order.",
+                "The machine that sold books in London attracted more buyers than attention.",
+                "Pelican books were created so that they could be sent to soldiers overseas.",
+                "Penguin became a separate company only after the first titles had appeared."
               ],
               "points": 5,
               "answer": 4,
-              "explanation": "第5段落「科学・経済・政治の本格的なノンフィクションの叢書ペリカン」と一致する 4。1 はヘミングウェイやクリスティの小説が含まれていたので誤り。3 は「ハードカバーを滅ぼさなかった」と矛盾。2 は駅のホームでの経験と矛盾。"
+              "explanation": "第2段落に、1935年に最初の10点を出し、翌年に独立した会社にしたとある。4 が一致。1 は「この種の本を売ったことがなかった」と矛盾。3 は、ペリカンは1937年に始まり、兵士に送られたのはその後の戦争中のペーパーバックの話。2 は「客よりも注目を集めた」の逆。"
             }
           ]
         }
@@ -499,14 +499,14 @@
               "category": "paraphrase",
               "prompt": "What does the author mean by underlined (23)?",
               "choices": [
-                "Paying with cash is one of the few remaining ways to make a purchase privately.",
-                "Most purchases that are made with cash are illegal.",
-                "Banks are no longer allowed to keep records of payments made in cash.",
-                "People who pay in cash usually have something to hide."
+                "Cash lets people buy things without leaving a record that others could see.",
+                "Cash is now used mainly for purchases that people would be ashamed to admit.",
+                "Firms that collect data take little interest in purchases made with cash.",
+                "Cash protects buyers because banks are required to keep its use secret."
               ],
               "points": 5,
               "answer": 1,
-              "explanation": "電子決済はすべて記録が残るが、現金は『誰にも知られずに』物を買える数少ない手段の一つ、という意味。1 が一致。2・4 は直後の「ほとんどの人は隠すものなどない」「正当な活動を守る」と矛盾。3 は本文にない。"
+              "explanation": "電子決済はすべて記録が残るが、現金なら誰にも知られずに物を買える。1 が一致。2 は「ほとんどの人は隠すものなどない」「正当な活動を守る」と矛盾。3 は企業の関心の話で、本文にない。4 は、銀行が秘密を守るからではなく、そもそも記録が残らないからなので誤り。"
             },
             {
               "id": "m24",
@@ -515,14 +515,14 @@
               "category": "paraphrase",
               "prompt": "Underlined (24) suggests that ___.",
               "choices": [
-                "shops prefer cash because it costs them nothing to handle",
-                "notes and coins are produced by private companies at no cost",
-                "unlike card payments, spending cash does not involve a fee for the person who uses it",
-                "governments should stop collecting taxes on payments made in cash"
+                "shops can handle cash at no expense, so they ought to charge less to those who use it",
+                "people who pay in cash spend less because handing over money feels more real",
+                "paying in cash adds no charge, whereas card fees are in the end passed on to shoppers",
+                "making notes and coins is cheaper for society than running electronic networks"
               ],
               "points": 5,
               "answer": 3,
-              "explanation": "カード決済には取引ごとの手数料がかかり、価格に上乗せされるが、現金は使う人に何の費用もかからない、という対比。3 が一致。2・4 は本文にない。1 は第6段落の「現金の取り扱い自体に費用がかかる」と矛盾。"
+              "explanation": "直前の「決済会社は取引ごとに手数料を取り、店はそれを値上げの形で客に回す」との対比（by contrast）。現金を使う人には、そのような負担がかからない。3 が一致。1 は、第6段落で現金の取り扱いにも費用がかかることを認めているので誤り。2 は第4段落の内容としては正しいが、下線部の意味ではない。4 は社会全体の費用の話で、本文にない。"
             },
             {
               "id": "m25",
@@ -531,30 +531,30 @@
               "category": "paraphrase",
               "prompt": "In underlined (25), the author refers to the view that ___.",
               "choices": [
-                "shops should be free to refuse cash if they wish",
-                "central banks are printing far more money than the economy needs",
-                "protecting cash is a hopeless effort to stop a change that cannot be avoided",
-                "laws requiring shops to accept cash will cause prices to rise sharply"
+                "such laws protect the public from the power of payment companies",
+                "such laws were passed too early, before the use of cash had begun to fall",
+                "such laws are a hopeless effort to stop a change that is bound to come",
+                "such laws will lead shops to raise the prices of ordinary goods"
               ],
               "points": 5,
               "answer": 3,
-              "explanation": "hold back the tide「潮の満ち引きを押しとどめる」＝避けられない流れに逆らう無駄な試み。現金を守る法律をそう退ける見方を指している。3 が一致。2・1・4 は本文にない。"
+              "explanation": "「潮を押しとどめようとする試み」は、避けられない流れに逆らうむだな努力のたとえ。dismissed as（〜だと片付けられる）なので、法律に否定的な人の見方。3 が一致。1 はむしろ筆者の側の考え。2 は「使用が減っていく中でも」という説明と矛盾。4 は本文にない。"
             },
             {
               "id": "m26",
               "kind": "mark",
               "no": 26,
               "category": "detail",
-              "prompt": "According to the author, who loses most from the decline of cash?",
+              "prompt": "According to the author, why does it matter that paying by card feels effortless?",
               "choices": [
-                "Banks that have had to close many of their branches.",
-                "People who are least able to object, such as the very poor and many elderly people.",
-                "Technology firms whose business depends on collecting data.",
-                "Shops that have stopped accepting notes and coins."
+                "It makes it harder for customers to notice how much shops pay in card fees.",
+                "It may weaken a habit that helps households with little money to control their spending.",
+                "It encourages people to hide what they have bought from members of their family.",
+                "It leads shops to display more goods that customers do not really need."
               ],
               "points": 5,
               "answer": 2,
-              "explanation": "第1段落末「現金の衰退で最も失うのは、最も異議を唱えにくい人々」、第2段落でその例（口座のない人・とても貧しい人・多くの高齢者・障害のある人）を挙げている。2 が一致。1・3・4 はむしろ変化を進める側。"
+              "explanation": "第4段落に、現金を数えて払う習慣は、ぎりぎりの暮らしをする家庭の歯止めになりうるが、カードの手軽さがそれを少しずつ損なうとある。2 が一致。1 の手数料は別の段落の話で、手軽さの結果とは述べていない。3 の内緒の買い物は匿名性の例。4 は本文にない。"
             },
             {
               "id": "m27",
@@ -563,14 +563,14 @@
               "category": "detail",
               "prompt": "How does the author respond to the argument that handling cash is expensive?",
               "choices": [
-                "The author denies that cash involves any costs at all.",
-                "The author argues that governments should pay all card fees on behalf of customers.",
-                "The author agrees that cash should be abolished in order to reduce costs.",
-                "The author accepts that it may be true but argues that it does not justify letting cash disappear."
+                "The author rejects it, saying that cash costs banks and shops nothing at all.",
+                "The author ignores it, because the people who make it profit from digital payments.",
+                "The author accepts it and concludes that customers who use cash should pay more.",
+                "The author admits that it may be right but says it supports lower fees, not the end of cash."
               ],
               "points": 5,
               "answer": 4,
-              "explanation": "That may well be true. と認めたうえで、「それは手数料を低く抑える理由であって、現金を廃止する理由ではない」と述べる。4 が一致。1・3 は極端で本文と矛盾。2 は本文にない。"
+              "explanation": "第6段落に「その通りかもしれない。しかしそれは手数料を低く抑える理由であって、もう一方の手段を廃止する理由ではない」とある。4 が一致。1 は「その通りかもしれない」と認めているので誤り。3・2 は本文にない。"
             },
             {
               "id": "m28",
@@ -579,14 +579,14 @@
               "category": "detail",
               "prompt": "Which one of the following does the author NOT claim?",
               "choices": [
-                "Electronic payments leave records that can be held by private companies.",
-                "Card payments should be banned in small shops.",
-                "Digital payments offer genuine benefits to most people.",
-                "A technical failure can stop payments across a whole country."
+                "The number of people who struggle with digital services may fall.",
+                "Most people would be better off without digital payments.",
+                "A payment system should be thought of as public infrastructure.",
+                "A fault in a private network can bring trade to a halt."
               ],
               "points": 5,
               "answer": 2,
-              "explanation": "1 は第3段落、4 は第5段落、3 は第9段落で述べている。筆者はデジタル決済を否定しておらず、小さな店でのカード払いの禁止は主張していないので 2。"
+              "explanation": "第9段落に「デジタル決済を拒む必要はなく、ほとんどの人に本物の利益がある」とあるので、2 は筆者の主張と逆。1 は第2段落、3 は第7段落、4 は第5段落にある。"
             },
             {
               "id": "m29",
@@ -595,14 +595,14 @@
               "category": "main-idea",
               "prompt": "Which one of the following titles best captures the main idea of the passage?",
               "choices": [
-                "The End of Cash: A Welcome Change",
-                "Why Cash Is Still Worth Keeping",
-                "How Card Companies Earn Their Profits",
-                "A Brief History of Notes and Coins"
+                "The End of Cash: Why Resistance Is Pointless",
+                "A Choice Worth Keeping: Who Loses When Cash Disappears",
+                "Hidden Fees: How Card Companies Profit from Shoppers",
+                "From Coins to Phones: How Payment Became a Public Service"
               ],
               "points": 5,
               "answer": 2,
-              "explanation": "現金がなくなると、弱い立場の人の排除・プライバシーの喪失・権力とリスクの集中が起きる、だから選択肢として現金を残すべきだ、という主張。2 が全体を表す。1 は逆、3 は第5段落の一部、4 は歴史の話ではない。"
+              "explanation": "現金がなくなると、弱い立場の人の排除・プライバシーの喪失・権力とリスクの集中が起きる、だから選択肢として残すべきだ、という主張。2 が全体を表す。1 は筆者の主張と逆。3 は手数料の話だけ。4 は、決済が民間の会社に握られつつあるという問題意識と合わない。"
             }
           ]
         }
@@ -620,112 +620,112 @@
               "kind": "mark",
               "no": 30,
               "category": "grammar",
-              "prompt": "He talks about the city as if he _____ there for years, but in fact he visited it only once.",
+              "prompt": "Online sales now _____ nearly half of the company's total revenue.",
               "choices": [
-                "has lived",
-                "lives",
-                "had lived",
-                "would live"
+                "belong to",
+                "consist of",
+                "account for",
+                "make out"
               ],
               "points": 2,
               "answer": 3,
-              "explanation": "as if + 仮定法過去完了「まるで〜したかのように」。実際には一度訪れただけなので事実に反する。主節が現在形（talks）でも、それより前のことの仮定は had lived。"
+              "explanation": "account for ~「（割合）を占める」。consist of ~ は「〜から成る」で、後ろには構成要素が来る。belong to ~ は「〜に属する」。「占める」は make up で、make out（理解する・見分ける）ではない。"
             },
             {
               "id": "m31",
               "kind": "mark",
               "no": 31,
               "category": "grammar",
-              "prompt": "Many residents have raised objections to _____ a new airport near the town.",
+              "prompt": "The sequel did not _____ the high expectations created by the first film.",
               "choices": [
-                "build",
-                "building",
-                "be built",
-                "have built"
+                "look up to",
+                "live up to",
+                "come up with",
+                "put up with"
               ],
               "points": 2,
               "answer": 2,
-              "explanation": "objection to -ing「〜することへの反対」。この to は前置詞なので動名詞が続く。to build と不定詞にしないこと（object to -ing も同じ）。"
+              "explanation": "live up to ~「（期待など）に応える」。look up to ~「〜を尊敬する」、come up with ~「（考えなど）を思いつく」、put up with ~「〜を我慢する」は expectations と結びついて文意が通らない。"
             },
             {
               "id": "m32",
               "kind": "mark",
               "no": 32,
               "category": "grammar",
-              "prompt": "The hotel was anything but _____: the rooms were dirty and the staff were rude.",
+              "prompt": "Please _____ us of any change in your address as soon as possible.",
               "choices": [
-                "comfortable",
-                "comfort",
-                "comfortably",
-                "discomfort"
+                "notify",
+                "announce",
+                "report",
+                "explain"
               ],
               "points": 2,
               "answer": 1,
-              "explanation": "anything but + 形容詞「決して〜ではない」。was の補語なので形容詞 comfortable。コロン以下（部屋は汚く、従業員は無礼）がその理由。"
+              "explanation": "notify O of ~「Oに〜を知らせる」。announce・report・explain は「知らせる内容」を目的語にとり、相手は to ~ で表すので、「動詞＋人＋of ~」の形にならない。inform O of ~ も同じ型。"
             },
             {
               "id": "m33",
               "kind": "mark",
               "no": 33,
               "category": "grammar",
-              "prompt": "This car is far more _____ than our old one; it uses much less fuel.",
+              "prompt": "The new bridge is nowhere _____ finished, although work on it began three years ago.",
               "choices": [
-                "economic",
-                "economics",
-                "economy",
-                "economical"
+                "nearly",
+                "almost",
+                "far",
+                "near"
               ],
               "points": 2,
               "answer": 4,
-              "explanation": "economical「（費用・燃料などが）経済的な、節約になる」。economic は「経済の・経済学の」（economic growth など）で、燃料の節約を表さない。economy・economics は名詞。"
+              "explanation": "nowhere near ~「〜にはほど遠い、まったく〜ない」。3年前に着工したのに、完成にはほど遠い。nearly・almost は「ほとんど」という意味の副詞で nowhere とは組み合わせない。far は far from finished の形なら同じ意味になるが、nowhere far とは言わない。"
             },
             {
               "id": "m34",
               "kind": "mark",
               "no": 34,
               "category": "grammar",
-              "prompt": "The museum's new exhibition is well worth _____.",
+              "prompt": "This car is far more _____ than our old one; it uses much less fuel.",
               "choices": [
-                "visit",
-                "to visit",
-                "visiting",
-                "being visited"
+                "economic",
+                "economy",
+                "economical",
+                "economics"
               ],
               "points": 2,
               "answer": 3,
-              "explanation": "be worth -ing「〜する価値がある」。主語（展覧会）が意味上の目的語になるが、能動形の動名詞 visiting を使う。being visited とはしない。"
+              "explanation": "economical「（費用・燃料などが）経済的な、節約になる」。economic は「経済の・経済学の」（economic growth など）で、燃料の節約を表さない。economy・economics は名詞。"
             },
             {
               "id": "m35",
               "kind": "mark",
               "no": 35,
               "category": "grammar",
-              "prompt": "She was so tired that she _____ on the sofa and fell asleep within minutes.",
+              "prompt": "They hurried to the airport, only _____ that their flight had been canceled.",
               "choices": [
-                "lay",
-                "laid",
-                "lied",
-                "lain"
+                "to learn",
+                "having learned",
+                "learned",
+                "learn"
               ],
               "points": 2,
               "answer": 1,
-              "explanation": "lie（横になる）– lay – lain。過去の出来事なので過去形 lay。laid は他動詞 lay（置く・横たえる）の過去形で目的語が必要、lied は lie（うそをつく）の過去形、lain は過去分詞。"
+              "explanation": "only to do「（〜したが）結局…しただけだった」という、期待外れの結果を表す不定詞。learned・learn では動詞が接続詞なしで並んでしまい、having learned は「空港へ急ぐ前に知っていた」ことになって文意に合わない。"
             },
             {
               "id": "m36",
               "kind": "mark",
               "no": 36,
               "category": "grammar",
-              "prompt": "He left the report half _____ and went home without telling anyone.",
+              "prompt": "The situation is bad enough _____, so please do not make it any worse.",
               "choices": [
-                "finished",
-                "finishing",
-                "to finish",
-                "finish"
+                "as it is",
+                "what it is",
+                "how it is",
+                "as it does"
               ],
               "points": 2,
               "answer": 1,
-              "explanation": "leave O + 過去分詞「Oを〜された状態のままにする」。報告書は『仕上げられる』側なので finished。half finished で「半分しかできていない状態で」。"
+              "explanation": "as it is「現状のままで、今のままでも」。「今のままでも十分悪い」。is を受けるので as it does にはならない。what it is・how it is は名詞のはたらきをする節で、副詞として文末に付けられない。"
             }
           ]
         }
@@ -761,14 +761,14 @@
               "no": 37,
               "category": "vocab",
               "choices": [
-                "discount",
+                "postpone",
                 "discontinue",
-                "discover",
-                "distribute"
+                "resume",
+                "tolerate"
               ],
               "points": 2,
               "answer": 2,
-              "explanation": "discontinue their use altogether「利用をすっかりやめる」。複雑な気持ちから、利用をやめ始めた店もある。discount（割り引く・軽視する）・discover（発見する）・distribute（配る）は altogether（すっかり）と合わず意味も通らない。"
+              "explanation": "discontinue their use altogether「利用をすっかりやめる」。複雑な思いから、利用をやめ始めた店もある。altogether（すっかり）と合うのはこれだけ。postpone（延期する）・resume（再開する）・tolerate（我慢する）は altogether と合わず、利用をめぐる不満の流れにもつながらない。"
             },
             {
               "id": "m38",
@@ -776,14 +776,14 @@
               "no": 38,
               "category": "vocab",
               "choices": [
-                "subtle",
-                "substitute",
-                "subsidiary",
+                "negligible",
+                "tentative",
+                "superficial",
                 "substantial"
               ],
               "points": 2,
               "answer": 4,
-              "explanation": "a substantial share「かなりの割合」。料理1食分の利益を丸ごと上回ることもある、という続きと合う。subtle（微妙な）・substitute（代わりの）・subsidiary（補助的な）は割合の大きさを表さない。"
+              "explanation": "a substantial share「かなりの割合」。料理1食分の利益を丸ごと上回ることもある、という続きと合う。negligible（取るに足りない）は逆の意味。tentative（仮の）・superficial（表面的な）は割合の大きさを表さない。"
             },
             {
               "id": "m39",
@@ -798,7 +798,7 @@
               ],
               "points": 2,
               "answer": 4,
-              "explanation": "contact details「連絡先」。店は客の名前すら知らず、まして直接割引を案内するための連絡先は分からない。contract（契約）・contest（競争）・context（文脈）は形が似ているだけ。"
+              "explanation": "contact details「連絡先」。店は客の名前すら知らず、まして直接割引を案内するための連絡先は分からない。contract（契約）・contest（競争）・context（文脈）では、直接割引を案内できるようにはならない。"
             },
             {
               "id": "m40",
@@ -806,14 +806,14 @@
               "no": 40,
               "category": "vocab",
               "choices": [
-                "scarcity",
+                "supervision",
                 "severity",
-                "sincerity",
+                "prestige",
                 "security"
               ],
               "points": 2,
               "answer": 4,
-              "explanation": "flexibility but little security「柔軟性はあるが安定（保障）はほとんどない」。直後の「有給休暇がなく、車両の費用も自分持ち」がその中身。severity（厳しさ）・sincerity（誠実さ）・scarcity（不足）は意味が合わない。"
+              "explanation": "flexibility but little security「柔軟性はあるが安定（保障）はほとんどない」。直後の「有給休暇がなく、車両の費用も自分持ち」がその中身。prestige（名声）・supervision（監督）は文の形は成り立つが、直後の説明と合わない。severity（厳しさ）は意味が通らない。"
             },
             {
               "id": "m41",
@@ -821,14 +821,14 @@
               "no": 41,
               "category": "vocab",
               "choices": [
-                "exempted",
-                "exceeded",
-                "exhausted",
+                "persuaded",
+                "assumed",
+                "insisted",
                 "examined"
               ],
               "points": 2,
               "answer": 4,
-              "explanation": "examine whether ~「〜かどうかを審理する・検討する」。各国の裁判所がこの分類（個人事業主扱い）が公正かを審理し、結論は分かれた。exempt・exhaust・exceed は whether 節を目的語にとって意味が通らない。"
+              "explanation": "examine whether ~「〜かどうかを検討する」。各国の裁判所がこの分類（個人事業主扱い）が公正かを検討し、結論は分かれた。persuade は人を目的語にとる。insist・assume は that 節をとり、whether 節は続かない。"
             },
             {
               "id": "m42",
@@ -837,13 +837,13 @@
               "category": "vocab",
               "choices": [
                 "sustain",
-                "suspect",
+                "abolish",
                 "suspend",
-                "subscribe"
+                "recover"
               ],
               "points": 2,
               "answer": 1,
-              "explanation": "difficult to sustain「長く維持するのは難しい」。価値はプラットフォームが取り、リスクは店と配達員が負う今の仕組みは、長くは続かないかもしれない。suspect（疑う）・suspend（一時停止する）・subscribe（購読する）は for long と合わず文脈にも合わない。"
+              "explanation": "difficult to sustain for long「長く維持するのは難しい」。価値はアプリの会社が取り、リスクは店と配達員が負う今の仕組みは、長くは続かないかもしれない。abolish（廃止する）・suspend（一時停止する）・recover（取り戻す）は、今の仕組みの行き詰まりを述べる流れに合わない。"
             }
           ]
         }
@@ -859,7 +859,7 @@
           "passage": {
             "label": "(43)",
             "paragraphs": [
-              "In a well-known experiment, a grocery store set up a tasting table that offered either six or twenty-four varieties of jam on different days. The larger display attracted more shoppers to stop and taste. Yet among those who tasted, people who had faced only six choices were far more likely to go on to buy a jar than those who had faced twenty-four. Similar results have been reported for other products, although not every study has found the same effect, and researchers continue to debate when and why it appears. One suggestion is that a very large number of options makes choosing feel difficult, so that some shoppers simply put off the decision."
+              "In a well-known experiment, a grocery store set up a tasting table that offered either six or twenty-four varieties of jam on different days. The larger display led more shoppers to stop and taste. Yet among those who tasted, people who had faced only six choices were far more likely to go on to buy a jar than those who had faced twenty-four. Similar results have been reported for other products, although not every study has found the same effect, and researchers continue to debate when and why it appears. One suggestion is that a very large number of options makes choosing feel difficult, so that some shoppers simply put off the decision."
             ],
             "source": "[Original passage written for this mock exam]",
             "translation": [
@@ -874,14 +874,14 @@
               "category": "inference",
               "prompt": "Which one of the following can be inferred from the passage?",
               "choices": [
-                "Shoppers prefer stores that offer a small number of products.",
+                "Shoppers tend to stay away from displays that offer too many varieties.",
                 "Offering more choices does not necessarily lead to more purchases.",
-                "The more varieties a store displays, the more products it sells.",
-                "Every study has confirmed that large displays reduce sales."
+                "Shoppers who take longer to decide usually end up buying more.",
+                "Researchers now agree on why large displays reduce sales."
               ],
               "points": 4,
               "answer": 2,
-              "explanation": "品数の多い台のほうが人は集まったが、買う割合は6種類のときのほうがずっと高かった。選択肢を増やしても売り上げが増えるとは限らない、と推測できるので 2。1 は店の好みの話で本文にない。3 は逆。4 は「すべての研究が同じ結果ではない」と矛盾。"
+              "explanation": "品数の多い台のほうが人は集まったが、買う割合は6種類のときのほうがずっと高かった。選択肢を増やしても売り上げが増えるとは限らないので 2。1 は「多いほうが多くの人が足を止めた」と矛盾。3 は、難しいと決めるのを先延ばしにするという説明と合わない。4 は「いつ、なぜ起きるのかを議論し続けている」と矛盾。"
             }
           ]
         },
@@ -904,16 +904,16 @@
               "kind": "mark",
               "no": 44,
               "category": "inference",
-              "prompt": "Which one of the following statements is consistent with the content of the passage?",
+              "prompt": "Which one of the following is NOT stated in the passage about the machine?",
               "choices": [
-                "Customers needed a document from the bank before they could use the machine.",
-                "The first machines could be used only while the bank was open.",
-                "Early users of the machine could choose how much money to withdraw.",
-                "Plastic cards were introduced at the same time as the first machines."
+                "It allowed the bank to employ fewer clerks.",
+                "It could be used when the branch was closed.",
+                "It required customers to enter a number.",
+                "It paid out the same amount of money every time."
               ],
               "points": 4,
               "answer": 1,
-              "explanation": "事前に銀行から専用の紙の引換券を受け取り、それを機械に入れた。機械を使う前に銀行からの書類が必要だったので 1。3 は「決まった10ポンド」と矛盾。2 は「支店が閉まっているときにも」と矛盾。4 は「再利用できるカードが普及したのは数年後」と矛盾。"
+              "explanation": "決まった10ポンドが出る、支店が閉まっていても使える、個人の番号を入力する、の三つは本文にある。銀行が窓口の人員を減らせたとは述べられていないので 1。"
             }
           ]
         },
@@ -938,14 +938,14 @@
               "category": "inference",
               "prompt": "With which one of the following statements would the author most likely agree?",
               "choices": [
-                "Calendar software should be redesigned so that it can no longer schedule meetings.",
-                "Most meetings are unnecessary and should be replaced by written reports.",
-                "Meetings of an hour are the most efficient way to settle difficult questions.",
+                "Organizers should be free to decide how long a meeting lasts without giving a reason.",
+                "Meetings that take an hour should be divided into several shorter ones.",
+                "Written reports are a better way of sharing information than meetings.",
                 "Organizations would benefit from making meetings shorter by default."
               ],
               "points": 4,
               "answer": 4,
-              "explanation": "会議の長さはカレンダーの区切りで決まり、議論は時間いっぱいに膨らむ。既定の時間を短くし、長くするなら理由を求めれば、多くの時間が戻る、という主張。4 に同意するはず。1・2 は本文にない（言い過ぎ）。3 は逆。"
+              "explanation": "会議の長さはカレンダーの区切りで決まり、議論は時間いっぱいに膨らむ。既定の時間を短くすれば、多くの時間が戻るという主張なので 4。1 は「長くするなら理由を求める」と逆。2 は分割の話で、本文にない。3 の報告書との比較も本文にない。"
             }
           ]
         },
@@ -970,14 +970,14 @@
               "category": "inference",
               "prompt": "Which one of the following statements best captures the main argument of the passage?",
               "choices": [
-                "The spread of tip requests reflects the ease of asking rather than any change in the service provided.",
-                "Tipping should be abolished in restaurants as well as in other businesses.",
-                "Customers generally welcome the chance to tip at self-service kiosks.",
-                "Businesses should reduce the wages of staff who receive tips."
+                "Raising prices openly is a better way to fund pay than pressing customers for tips.",
+                "Workers at counters and kiosks now give customers more personal attention than before.",
+                "Customers tip more willingly when a screen suggests the amount, which benefits both sides.",
+                "Customers who dislike being asked for tips should complain to businesses more openly."
               ],
               "points": 4,
               "answer": 1,
-              "explanation": "チップの要求が広がったのは、仕事が変わったからではなく、技術で頼むのが簡単になり断りにくくなったからだ、というのが主張の中心。1 が一致。2 はレストランについては述べておらず言い過ぎ。3 は「ひそかに不満を持つ」と矛盾。4 は本文にない（むしろ値上げで賃金を上げるべきと述べる）。"
+              "explanation": "技術のせいで頼みやすく、断りにくくなってチップの要求が広がり、客はひそかに不満を持っている、と述べたうえで、給料を上げたいなら、客の気まずさに頼るより値段を公然と上げるほうがよい、と結ぶ。1 が一致。2 は「仕事が変わったからではない」と矛盾。3 は「ひそかに不満を持つ」と矛盾。4 は、客は不満を言いそうにないと述べているだけで、言うべきだとは主張していない。"
             }
           ]
         }
@@ -989,13 +989,13 @@
       "sheetNotice": "ここからは解答用紙Bを使用しなさい。",
       "passage": {
         "paragraphs": [
-          "The zipper took decades to become the ordinary object it is today. An early version, patented in the 1890s, was clumsy and unreliable: its fastenings often {{w:a}} open at awkward moments, and few people saw any reason to trust it. Tailors, in particular, {{w:b}} to buttons, which had served them well for centuries and which customers already knew how to use without any instruction.",
-          "Progress came from an engineer named Gideon Sundback, who had {{w:c}} the task of improving the device and who produced a far more reliable design around 1913. In his version, two rows of small interlocking teeth {{w:d}} together smoothly as a pull was drawn along them. The new fastener was used at first mainly on boots and tobacco pouches, and its adoption in clothing was {{w:e}} only in the 1930s, when fashion designers began to show it off rather than hide it. Today zippers are made in countless sizes and colors and attached to fabrics {{w:f}} from cotton, wool, and plastic fibers."
+          "The zipper took decades to become the ordinary object it is today. An early version, patented in the 1890s, was clumsy and unreliable: its fastenings would suddenly {{w:a}} open at awkward moments, and few people saw any reason to trust it. Tailors, in particular, {{w:b}} to buttons, which had served them well for centuries and which customers already knew how to use without any instruction.",
+          "Progress came from an engineer named Gideon Sundback, who had {{w:c}} the task of improving the device and who produced a far more reliable design around 1913. In his version, a pull was drawn along two rows of small teeth, each tooth {{w:d}} smoothly into the gap opposite it. The new fastener was used at first mainly on boots and tobacco pouches, and it became common in clothing only in the 1930s, when fashion designers, by showing it off rather than hiding it, helped to {{w:e}} demand. Today zippers are made in countless sizes and colors and attached to fabrics {{w:f}} from cotton, wool, and plastic fibers."
         ],
         "source": "[Original passage written for this mock exam]",
         "translation": [
-          "ファスナーが、今日のようなありふれた物になるまでには、何十年もかかった。1890年代に特許を取った初期のものは、扱いにくく、信頼できなかった。その留め具は、しばしば間の悪いときに{{w:a|ぱっと開いてしまい}}、それを信頼する理由があると思う人はほとんどいなかった。とりわけ仕立て屋は、ボタンに{{w:b|固執した}}。ボタンは何世紀にもわたって十分に役に立ってきたし、客も、何の説明も受けずにすでに使い方を知っていたからである。",
-          "進歩をもたらしたのは、ギデオン・サンドバックという技術者だった。この装置を改良する仕事を{{w:c|引き受けていた}}人物で、1913年頃に、はるかに信頼性の高い設計を生み出した。彼の作ったものでは、引き手を動かすと、かみ合う小さな歯の2本の列が、なめらかに{{w:d|滑るように合わさった}}。この新しい留め具は、最初は主に長靴やたばこ入れに使われ、衣服への採用が{{w:e|促された}}のは、ファッションデザイナーがそれを隠すのではなく見せるようになった、1930年代になってからのことだった。今日、ファスナーは数え切れないほどの大きさと色で作られ、綿、毛、化学繊維から{{w:f|織られた}}布地に取り付けられている。"
+          "ファスナーが、今日のようなありふれた物になるまでには、何十年もかかった。1890年代に特許を取った初期のものは、扱いにくく、信頼できなかった。その留め具は、間の悪いときに突然{{w:a|ぱっと開いてしまう}}ことがあり、それを信頼する理由があると思う人はほとんどいなかった。とりわけ仕立て屋は、ボタンに{{w:b|固執した}}。ボタンは何世紀にもわたって十分に役に立ってきたし、客も、何の説明も受けずにすでに使い方を知っていたからである。",
+          "進歩をもたらしたのは、ギデオン・サンドバックという技術者だった。この装置を改良する仕事を{{w:c|引き受けていた}}人物で、1913年頃に、はるかに信頼性の高い設計を生み出した。彼の作ったものでは、小さな歯の2本の列に沿って引き手を動かすと、それぞれの歯が、向かいのすき間へなめらかに{{w:d|滑り込んだ}}。この新しい留め具は、最初は主に長靴やたばこ入れに使われ、衣服で一般的になったのは、ファッションデザイナーがそれを隠すのではなく見せることで、需要を{{w:e|刺激する}}のに一役買った、1930年代になってからのことだった。今日、ファスナーは数え切れないほどの大きさと色で作られ、綿、毛、化学繊維から{{w:f|織られた}}布地に取り付けられている。"
         ]
       },
       "groups": [
@@ -1059,10 +1059,9 @@
               "category": "verb-form",
               "points": 3,
               "answer": [
-                "sprang",
-                "sprung"
+                "spring"
               ],
-              "explanation": "spring open「ぱっと開く」の過去形（often の過去の習慣）。spring – sprang – sprung（米語では過去形に sprung も使う）。"
+              "explanation": "would + 原形（過去によく起きたこと）。spring open「ぱっと開く」。suddenly（突然）と合う。語形は変えない。"
             },
             {
               "id": "w2",
@@ -1096,9 +1095,9 @@
               "category": "verb-form",
               "points": 3,
               "answer": [
-                "slid"
+                "sliding"
               ],
-              "explanation": "歯が引き手に沿ってなめらかに『かみ合っていった』。自動詞 slide together の過去形 slid（slide – slid – slid）。"
+              "explanation": "each tooth を意味上の主語とする分詞構文。「それぞれの歯が、向かいのすき間へなめらかに『滑り込みながら』」。前の文とのあいだに接続詞がないので、過去形 slid ではなく sliding。"
             },
             {
               "id": "w5",
@@ -1108,9 +1107,9 @@
               "category": "verb-form",
               "points": 3,
               "answer": [
-                "stimulated"
+                "stimulate"
               ],
-              "explanation": "was + 過去分詞（受動態）。stimulate「刺激する・促す」。衣服への採用は1930年代になって（デザイナーによって）促された。"
+              "explanation": "help to + 原形。stimulate demand「需要を刺激する」。隠さずに見せたことが需要を高めた。語形は変えない。"
             },
             {
               "id": "w6",
@@ -1135,12 +1134,12 @@
       "passage": {
         "paragraphs": [
           "In most markets, fierce {{w:a}} among firms is assumed to benefit consumers, and in the short run it often does. When two supermarket chains fight for the same customers, the most visible result is usually a {{w:b}} in the prices of everyday goods such as bread and milk.",
-          "The long-run effects are less certain. Firms that cut prices too far may save money by lowering quality, and a product whose packaging carries an attractive {{w:c}} may turn out to contain less than shoppers expect. Price wars can also encourage the {{w:d}} of goods that people do not really need, simply because they seem too cheap to refuse. Many shoppers fill their trolleys with special offers that they later throw away unopened, and the waste is rarely counted as part of the price war. The firms that survive such contests are not always the most efficient, but often the largest, and the {{w:e}} that customers once gave to small local shops may disappear along with the shops themselves."
+          "The long-run effects are less certain. Firms that cut prices too far may save money by lowering quality, and a product with an attractive price may turn out to contain less than shoppers expect. Price wars can also encourage the {{w:c}} of goods that people do not really need, simply because they seem too cheap to refuse. Many shoppers fill their trolleys with special offers and end up eating and drinking more than they intended, and this excess is rarely counted as part of the price war. The firms left standing after such contests are not always the most efficient but often the largest, and they may owe their {{w:d}} more to deep pockets than to good management. Meanwhile, the {{w:e}} of small local shops, one after another, can leave customers with fewer choices than they had before the war began."
         ],
         "source": "[Original passage written for this mock exam]",
         "translation": [
           "ほとんどの市場で、企業間の激しい{{w:a|競争}}は消費者の利益になると考えられており、短期的には、実際にそうなることが多い。二つのスーパーマーケットのチェーンが同じ客をめぐって争うとき、最も目に見える結果はふつう、パンや牛乳のような日用品の値段の{{w:b|引き下げ}}である。",
-          "長期的な影響は、それほど確かではない。値段を下げすぎる企業は、質を落とすことで費用を節約するかもしれず、包装に魅力的な{{w:c|説明}}が書かれた製品が、買い物客が思っているより中身が少ないと分かることもある。値下げ競争はまた、断るにはあまりに安く思えるというだけの理由で、人々が本当は必要としていない商品の{{w:d|消費}}を促すこともある。多くの買い物客は、特売品でカートをいっぱいにし、後でそれを開けもせずに捨てているが、この無駄が値下げ競争の代償の一部に数えられることはめったにない。このような争いを生き残る企業は、必ずしも最も効率的な企業ではなく、多くの場合、最も大きな企業である。そして、客がかつて地元の小さな店に与えていた{{w:e|評価}}は、その店自体とともに消えてしまうかもしれない。"
+          "長期的な影響は、それほど確かではない。値段を下げすぎる企業は、質を落とすことで費用を節約するかもしれず、魅力的な値段の製品が、買い物客が思っているより中身が少ないと分かることもある。値下げ競争はまた、断るにはあまりに安く思えるというだけの理由で、人々が本当は必要としていない商品の{{w:c|消費}}を促すこともある。多くの買い物客は、特売品でカートをいっぱいにし、結局、思っていたより多く飲み食いしてしまうが、この余分が値下げ競争の代償の一部に数えられることはめったにない。このような争いの後に残っている企業は、必ずしも最も効率的な企業ではなく、多くの場合、最も大きな企業であり、その{{w:d|生き残り}}は、優れた経営よりも豊富な資金のおかげかもしれない。その一方で、地元の小さな店が次々に{{w:e|姿を消すこと}}で、客の選択肢は、争いが始まる前よりも少なくなることがある。"
         ]
       },
       "groups": [
@@ -1149,9 +1148,9 @@
           "wordBox": [
             "compete",
             "consume",
-            "describe",
-            "recognize",
-            "reduce"
+            "disappear",
+            "reduce",
+            "survive"
           ],
           "wordForms": {
             "compete": [
@@ -1161,16 +1160,16 @@
             "consume": [
               "consumption"
             ],
-            "describe": [
-              "description",
-              "descriptions"
-            ],
-            "recognize": [
-              "recognition"
+            "disappear": [
+              "disappearance",
+              "disappearances"
             ],
             "reduce": [
               "reduction",
               "reductions"
+            ],
+            "survive": [
+              "survival"
             ]
           },
           "questions": [
@@ -1206,9 +1205,9 @@
               "category": "noun-form",
               "points": 3,
               "answer": [
-                "description"
+                "consumption"
               ],
-              "explanation": "an attractive + 名詞。describe → description「（商品の）説明」。包装の魅力的な説明のわりに中身が少ない。"
+              "explanation": "the + 名詞 + of goods。consume → consumption「消費」。安すぎて断れないという理由で、不要な物の消費を促す。"
             },
             {
               "id": "w10",
@@ -1218,9 +1217,9 @@
               "category": "noun-form",
               "points": 3,
               "answer": [
-                "consumption"
+                "survival"
               ],
-              "explanation": "the + 名詞 + of goods。consume → consumption「消費」。安すぎて断れないという理由で不要な物の消費を促す。"
+              "explanation": "owe A to B「A は B のおかげである」の A。survive → survival「生き残ること」。勝ち残った企業の生き残りは、経営の良さよりも資金力のおかげかもしれない。-tion の形にならないことに注意。"
             },
             {
               "id": "w11",
@@ -1230,9 +1229,9 @@
               "category": "noun-form",
               "points": 3,
               "answer": [
-                "recognition"
+                "disappearance"
               ],
-              "explanation": "the + 名詞 + that customers once gave to ~。recognize → recognition「（価値を）認めること・評価」。かつて客が地元の店に与えていた評価が、店とともに消える。"
+              "explanation": "the + 名詞 + of small local shops。disappear → disappearance「姿を消すこと」。地元の小さな店が次々に消えると、客の選択肢は減る。"
             }
           ]
         }
