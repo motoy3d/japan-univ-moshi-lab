@@ -67,14 +67,14 @@ function ExamLists({ exams, list, best, error }: { exams?: ExamListItem[]; list:
 
       <section className="home-sec" id="practice" aria-labelledby="practice-h">
         <header className="home-sec-head">
-          <h2 id="practice-h">大問演習のステッカー帳</h2>
-          <p className="home-sec-meta">{exams ? `${got} / ${practice.length}枚` : "15〜25分"}</p>
+          <h2 id="practice-h">大問演習</h2>
+          <p className="home-sec-meta">{exams ? `${got} / ${practice.length} クリア` : "15〜25分"}</p>
         </header>
         <p className="home-sec-lead">大問を1つ解くと、ステッカーが1枚もらえます（{mins(practice) || "15〜25分"}）。模試とは別の問題なので、演習で解いた問題が模試に出ることはありません。</p>
         {!exams && !error && <div className="stk-grid"><Skeletons n={6} cls="stk-skel" /></div>}
         {bySubject(practice).map(([sub, items]) => (
           <div key={sub} className="subject-group">
-            {showSubjectHeads && <h3 className="subject-head">{sub}<small>{items.filter((e) => best[e.id]).length} / {items.length}枚</small></h3>}
+            {showSubjectHeads && <h3 className="subject-head">{sub}<small>{items.filter((e) => best[e.id]).length} / {items.length} クリア</small></h3>}
             <div className="stk-grid">
               {items.map((e) => (
                 <Link key={e.id} to={`/exams/${e.id}`} className="stk">
@@ -98,7 +98,7 @@ function ExamLists({ exams, list, best, error }: { exams?: ExamListItem[]; list:
 
       <section className="home-sec" id="mocks" aria-labelledby="mocks-h">
         <header className="home-sec-head">
-          <h2 id="mocks-h">模試の記念ステッカー</h2>
+          <h2 id="mocks-h">模試</h2>
           <p className="home-sec-meta">本番と同じ時間・形式{exams ? `、全${mocks.length}回` : ""}</p>
         </header>
         <p className="home-sec-lead">本番どおりに受けるなら、印刷して紙で解くのがおすすめです。{getConfig().photoGrading ? "解答用紙は撮影して採点できます。" : "解き終えた答えを入力すると採点できます。"}</p>

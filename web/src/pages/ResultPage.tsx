@@ -1,4 +1,4 @@
-import { ExamCrumbs, NextExams } from "../components/ExamNav";
+import { ExamCrumbs, ExamTitle, NextExams, examHeading } from "../components/ExamNav";
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { api } from "../api";
@@ -7,7 +7,7 @@ import { currentUser } from "../auth";
 import { clientId, getLocalResult, guestBest, localResults } from "../guest";
 import { mergeBest, type BestMap } from "../progress";
 import { Sticker } from "../components/Sticker";
-import { fmtDate, fmtDuration, store, useAsync } from "../hooks";
+import { fmtDate, fmtDuration, store, useAsync, useTitle } from "../hooks";
 import { Histogram, PartBars } from "../components/Charts";
 import { FigureView } from "../components/FigureView";
 import { CountUp, Ring, cheer, opportunities } from "../components/Motivation";
@@ -60,6 +60,7 @@ function Result({ review, history, best, profile, local }: { review: AttemptRevi
   const selfTotal = selfQs.reduce((t, q) => t + (selfPts[q.id] ?? 0), 0);
   const loggedIn = !!currentUser();
   useEffect(() => track("result_view", { exam_id: exam.id, kind: exam.kind ?? "mock" }), [exam.id, exam.kind]);
+  useTitle(`${examHeading(exam)} 結果`);
   const pct = a.score / a.maxScore;
 
   // 同じ模試の過去の受験（この回より前）
@@ -87,7 +88,7 @@ function Result({ review, history, best, profile, local }: { review: AttemptRevi
         {fmtDate(a.createdAt)} ／ {a.mode === "paper" ? "紙で受験" : "Web受験"}
         {!a.counted && (a.excludedReason ? ` ／ ${a.excludedReason}、偏差値の母集団には含まれません` : " ／ 2回目以降（偏差値の母集団には含まれません）")}
       </p>
-      <h1>{a.examTitle}</h1>
+      <ExamTitle exam={exam} />
 
       <section className="result-hero">
         <Stamp pct={pct} isBest={isBest} cleared={isFirst} />
@@ -280,9 +281,9 @@ function StickerAward({ exam, score, best }: { exam: AttemptReview["exam"]; scor
     <section className="award" aria-label="獲得したステッカー">
       {practice ? <Sticker exam={exam} got big /> : <span className="mock-card got" aria-hidden><span>{exam.edition}</span><b>{score}</b><small>/ {exam.totalPoints}点</small></span>}
       <div>
-        <h2>{practice ? "ステッカーを1枚獲得" : "記念ステッカーを獲得"}</h2>
+        <h2>ステッカー獲得</h2>
         {same.length > 0 && <p>{exam.subject}の{practice ? "大問演習" : "模試"}は {got} / {same.length}枚。{got === same.length ? "全部そろいました。" : `あと${same.length - got}枚です。`}</p>}
-        <Link to={`/?subject=${encodeURIComponent(exam.subject)}#${practice ? "practice" : "mocks"}`}>ステッカー帳を見る</Link>
+        <Link to={`/?subject=${encodeURIComponent(exam.subject)}#${practice ? "practice" : "mocks"}`}>{practice ? "大問演習" : "模試"}の一覧を見る</Link>
       </div>
     </section>
   );

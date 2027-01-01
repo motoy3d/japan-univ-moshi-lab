@@ -20,6 +20,22 @@ export function shortName(e: ExamMeta) {
   return !rest || /^その\d+$/.test(rest) ? t : rest; // 「短文の内容推測 その2」は、種類の名前を残す
 }
 
+/** 案内・結果の題名。スマホでも1行に収まるよう、大学名や演習の番号は上に小さく出す */
+export function examHeading(e: ExamMeta) {
+  return e.kind === "practice" ? shortName(e) : `${e.edition} ${e.subject} 予想模試`;
+}
+export function ExamTitle({ exam }: { exam: ExamMeta & { university: string; faculty: string } }) {
+  const no = exam.title.match(/^大問演習\d+/)?.[0] ?? "大問演習";
+  const name = shortName(exam);
+  const type = exam.practiceType && !name.startsWith(exam.practiceType) ? ` ${exam.practiceType}` : "";
+  return (
+    <div className="exam-title">
+      <p>{exam.kind === "practice" ? `${no}${type}` : `${exam.university} ${exam.faculty}`}</p>
+      <h1>{examHeading(exam).replace(/ その\d+$/, "")}</h1>{/* 「その2」は上の番号と道筋で分かるので、1行に収めるために省く */}
+    </div>
+  );
+}
+
 /** 道筋: ホーム › 大問演習（英語） › 返品無料の代償 [› 結果] */
 export function ExamCrumbs({ exam, tail }: { exam: ExamMeta; tail?: string }) {
   return (

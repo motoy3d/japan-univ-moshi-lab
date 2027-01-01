@@ -1,5 +1,5 @@
 import { TermsNote } from "../components/TermsNote";
-import { ExamCrumbs, NextExams } from "../components/ExamNav";
+import { ExamCrumbs, ExamTitle, NextExams } from "../components/ExamNav";
 import { useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import { api } from "../api";
@@ -24,7 +24,7 @@ export function ExamPage() {
   return (
     <>
       <ExamCrumbs exam={e} />
-      <h1>{e.title}</h1>
+      <ExamTitle exam={e} />
       <div className="grid grid-2">
         <div className="card">
           <dl className="kv">
