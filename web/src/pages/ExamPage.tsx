@@ -45,6 +45,7 @@ export function ExamPage() {
             <>
               <p className="small" style={{ margin: 0 }}><b>本番どおりに受けるなら紙で</b>：印刷して{e.durationMin}分で解き、{getConfig().photoGrading && !usesTwoDigitMarks(e) ? "解答用紙を撮影するか" : ""}答えを入力して採点します。</p>
               <Link className="btn btn-primary btn-block" to={`/exams/${id}/print`} onClick={() => track("print_open", { exam_id: id })}>問題冊子・解答用紙を印刷</Link>
+              <Link className="btn btn-block" to={`/exams/${id}/proctor`}>試験監督モードで時間を計る</Link>
               {/* 2桁の語群番号で答える形式（世界史）は、撮影採点にまだ対応していない */}
               {getConfig().photoGrading && !usesTwoDigitMarks(e) && (
                 <Link className="btn btn-block" to={currentUser() ? `/exams/${id}/photo` : `/login?next=${encodeURIComponent(`/exams/${id}/photo`)}`}>

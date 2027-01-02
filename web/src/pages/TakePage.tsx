@@ -1,3 +1,4 @@
+import { clearProctor, loadProctor, minutesTaken } from "../proctor";
 import { TermsNote } from "../components/TermsNote";
 import { ExamCrumbs } from "../components/ExamNav";
 import { useSerifFont } from "../fonts";
@@ -54,6 +55,7 @@ function useSubmit(exam: Exam, mode: "web" | "paper", draftKey: string) {
       }
       track("exam_submit", { exam_id: exam.id, kind: exam.kind ?? "mock", mode, attempt_number: bumpAttemptCount(), ...(rate !== undefined ? { score_rate: Math.round(rate * 100) } : {}) });
       store.del(draftKey);
+      clearProctor(exam.id);
       store.del(`moshi.photo.low.${exam.id}`);
       store.del(`moshi.photo.filled.${exam.id}`);
       nav(to, { replace: true });
@@ -508,7 +510,7 @@ function WordPicker({ q, group, answers, onChoose, onClose }: {
 function PaperEntry({ exam }: { exam: Exam }) {
   const draftKey = `moshi.draft.${exam.id}.paper`;
   const [answers, setAnswers] = useState<Answers>(() => store.get<Draft>(draftKey)?.answers ?? {});
-  const [minutes, setMinutes] = useState<string>(String(exam.durationMin));
+  const [minutes, setMinutes] = useState<string>(() => String(minutesTaken(loadProctor(exam.id), Date.now(), exam.durationMin) ?? exam.durationMin));
   const { submit, busy, error } = useSubmit(exam, "paper", draftKey);
   // 撮影採点で読み取った答えのうち、AI が自信のないもの（確認を促すため色を付ける）
   const [low] = useState<string[]>(() => store.get<string[]>(`moshi.photo.low.${exam.id}`) ?? []);

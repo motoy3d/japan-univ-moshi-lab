@@ -50,7 +50,7 @@ export function applyDesign(d: Design) {
 
 /** 画面ごとの配色。ステッカーの見た目は、受験中・印刷の画面には使わない */
 export function applySurface(pathname: string) {
-  const calm = /\/(take|print|answer-key)$/.test(pathname);
+  const calm = /\/(take|print|answer-key|proctor)$/.test(pathname);
   if (chosen === "pop" && !calm) loadFont("pop");
   document.documentElement.dataset.palette = chosen === "pop" && calm ? "sky" : chosen;
 }

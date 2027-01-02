@@ -31,6 +31,7 @@ function MockLists({ exams, best, error }: { exams?: ExamListItem[]; best: BestM
       {schools.map((s) => <p key={s} className="home-sec-claim">{s}の<span>本番と同じ時間・形式</span></p>)}
       <p className="home-sec-lead">本番どおりに受けるなら、印刷して紙で解くのがおすすめです。{getConfig().photoGrading ? "解答用紙は撮影して採点できます。" : "解き終えた答えを入力すると採点できます。"}</p>
       {!exams && !error && <div className="grid-mocks"><Skeletons n={5} cls="mock-skel" /></div>}
+      <Link className="full-banner" to="/full"><b>1日通し模試（B方式）→</b><span>入試当日と同じ時間割で3科目を受け、合計点を合格最低点と比べます。</span></Link>
       <div className="mock-subjects">
         {bySubject(mocks).map(([sub, items]) => (
           <section key={sub} className="mock-subject-card" aria-label={`${sub}の模試`}>
@@ -128,7 +129,8 @@ function MemberHome() {
   const stats = useAsync(() => (statsId ? api.stats(statsId) : Promise.resolve(undefined)), [statsId]);
   const user = currentUser();
   const name = me.data?.nickname || user?.name;
-  const best = mocks.length ? Math.max(...mocks.map((a) => a.score)) : null;
+  // 満点が科目で違う（200点と100点）ので、自己ベストは得点率で比べる
+  const best = mocks.length ? Math.max(...mocks.map((a) => a.score / a.maxScore)) : null;
   const primary = me.data?.targets?.[0];
   const days = daysUntil(primaryExamDate(me.data?.targets, me.data?.examDate));
   const deadline = nextDeadline(primary);
@@ -195,7 +197,7 @@ function MemberHome() {
 
       <div className="kpis">
         <div className="kpi"><span>模試の受験</span><b>{mocks.length}</b><small>回</small></div>
-        <div className="kpi"><span>自己ベスト</span><b>{best ?? "—"}</b><small>{best !== null ? "点" : ""}</small></div>
+        <div className="kpi"><span>自己ベスト</span><b>{best !== null ? Math.round(best * 100) : "—"}</b><small>{best !== null ? "%" : ""}</small></div>
         <div className="kpi"><span>最新の偏差値</span><b>{latestDev?.toFixed(1) ?? "—"}</b></div>
       </div>
 

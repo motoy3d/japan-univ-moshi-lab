@@ -54,7 +54,7 @@ export function HistoryPage() {
   const chrono = [...list].reverse();
   const cats = aggregate(list);
   const weak = cats.filter((c) => c.max > 0).slice(0, 3);
-  const best = Math.max(...list.map((a) => a.score));
+  const best = Math.max(...list.map((a) => a.score / a.maxScore));
   const avg = list.reduce((s, a) => s + a.score / a.maxScore, 0) / list.length;
 
   return (
@@ -62,7 +62,7 @@ export function HistoryPage() {
       <h1>成績分析</h1>
       <div className="score-hero">
         <div className="stat"><div className="label">受験回数</div><div className="value">{list.length}<small>回</small></div></div>
-        <div className="stat"><div className="label">最高点</div><div className="value">{best}</div></div>
+        <div className="stat"><div className="label">最高得点率</div><div className="value">{(best * 100).toFixed(1)}<small>%</small></div></div>
         <div className="stat"><div className="label">平均得点率</div><div className="value">{(avg * 100).toFixed(1)}<small>%</small></div></div>
         <div className="stat"><div className="label">最新の偏差値</div><div className="value">{list[0].deviation?.toFixed(1) ?? "—"}</div><div className="sub">提出時点</div></div>
       </div>
