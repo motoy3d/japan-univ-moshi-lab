@@ -142,3 +142,23 @@ def finalize(sections, exam_id, edition):
         chars = len(re.sub(r"\{\{[bw]:[^}]+\}\}|\{\{u:\w+\||\}\}", "", "".join(s["passage"]["paragraphs"])))
         print(f"大問{s['label']}: 本文 {chars}字 / 設問 {len(qs)} / {sum(q['points'] for q in qs)}点（うち自己採点 {sum(q['points'] for q in qs if q.get('selfGrade'))}点）")
     print(f"→ {out.relative_to(ROOT)}（解答欄 {_n['col']}）")
+
+
+PRACTICE_DISCLAIMER = "本演習は、過去の出題形式を参考に独自に作成したオリジナル問題です。文章も本演習のために書き下ろしました。慶應義塾大学および同大学の入学試験とは一切関係がありません。模試とは別の問題で、模試に再び出ることはありません。論述の設問は自動採点の対象外で、模範解答と採点の観点を見て自己採点します。"
+
+
+def finalize_practice(sec, practice_id, title, practice_type, minutes=35):
+    """大問演習（大問1つ）を content/practice/<practice_id>.json に書き出す。sec は section() で作った大問。
+    番号は演習ごとに1から振るので、次の section() を作る前に呼ぶこと"""
+    qs = [q for g in sec["groups"] for q in g["questions"]]
+    total = sum(q["points"] for q in qs)
+    exam = {
+        "id": practice_id, "kind": "practice", "practiceType": practice_type, "profile": "keio-shogaku-ronbun",
+        "university": "慶應義塾大学", "faculty": "商学部", "subject": "論文テスト", "title": title, "edition": "大問演習",
+        "durationMin": minutes, "totalPoints": total, "coverNotes": COVER_NOTES[1:], "disclaimer": PRACTICE_DISCLAIMER, "sections": [sec],
+    }
+    out = ROOT / "content" / "practice" / f"{practice_id}.json"
+    out.write_text(json.dumps(exam, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    chars = len(re.sub(r"\{\{[bw]:[^}]+\}\}|\{\{u:\w+\||\}\}", "", "".join(sec["passage"]["paragraphs"])))
+    print(f"{practice_id}: {practice_type} {minutes}分 本文{chars}字 設問{len(qs)} 解答欄{_n['col']} {total}点（うち自己採点 {sum(q['points'] for q in qs if q.get('selfGrade'))}点）")
+    _n.update(mark=0, write=0, col=0)

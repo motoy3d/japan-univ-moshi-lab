@@ -246,3 +246,5 @@ python3 scripts/simulate/score.py report /tmp/sim/res/*.json --md docs/quality/s
 - 抜き出しは、同じ字数のほかの語が本文にないか確かめる。
 - 計算はスクリプトで照合し、本文で使う式が現実に成り立つ条件（近似か、どんな場合か）も確かめる。
 - 論述のうち1問以上は、本文に理由を書かず、仕組みから推し量らせる。模範解答には観点ごとの点を付ける（自己採点）。
+- 論述は、本文から書ける別方向の答えがないか確かめる。あるときは「〜に着目し」「〜を考え」と設問で方向を決めるか、採点の観点で両方を認める。
+- 大問演習は `scripts/build-keio-shogaku-ronbun-practice.py` に書き、`finalize_practice()` で出力する（大問1つ、35分・50点）。大問I の形式を「論理の文章」、大問II の形式を「数理の文章」と呼ぶ。点検の記録は `docs/quality/review-keio-shogaku-ronbun-practice.md`。

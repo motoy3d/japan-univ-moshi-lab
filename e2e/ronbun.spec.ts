@@ -19,8 +19,13 @@ test("論文テスト: 数値・抜き出しに答えて採点できる", async 
   await expect(page.getByText("自動採点 11 / 81点")).toBeVisible();
 });
 
-test("論文テスト: 演習がない科目では、演習の欄を出さない", async ({ page }) => {
-  await page.goto(`/?subject=${encodeURIComponent("論文テスト")}`);
-  await expect(page.getByRole("heading", { name: "模試", exact: true })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "大問演習", exact: true })).toHaveCount(0);
+test("論文テスト: 大問演習を解いて採点できる", async ({ page }) => {
+  await page.goto("/exams/keio-shogaku-ronbun-p02/take");
+  await page.getByRole("button", { name: "試験を開始する" }).click();
+  await page.getByRole("tab", { name: "設問" }).click();
+  await page.getByLabel("数値(15-19)").fill("15000"); // 5桁
+  await page.getByLabel("数値(20-21)").fill("26");
+  await page.getByRole("button", { name: "解答を提出する" }).click();
+  await page.getByRole("button", { name: "提出して採点する" }).click();
+  await expect(page.getByText("自動採点 4 / 39点")).toBeVisible();
 });

@@ -29,9 +29,13 @@ import keioShogakuSekaishiP03 from "./practice/keio-shogaku-sekaishi-p03.json";
 import keioShogakuSekaishiP04 from "./practice/keio-shogaku-sekaishi-p04.json";
 import keioShogakuSekaishiP05 from "./practice/keio-shogaku-sekaishi-p05.json";
 import keioShogakuSekaishiP06 from "./practice/keio-shogaku-sekaishi-p06.json";
+import keioShogakuRonbunP01 from "./practice/keio-shogaku-ronbun-p01.json";
+import keioShogakuRonbunP02 from "./practice/keio-shogaku-ronbun-p02.json";
+import keioShogakuRonbunP03 from "./practice/keio-shogaku-ronbun-p03.json";
+import keioShogakuRonbunP04 from "./practice/keio-shogaku-ronbun-p04.json";
 
 const MOCKS = [keioShogakuEigo01, keioShogakuEigo02, keioShogakuEigo03, keioShogakuEigo04, keioShogakuEigo05, keioShogakuSekaishi01, keioShogakuSekaishi02, keioShogakuSekaishi03, keioShogakuSekaishi04, keioShogakuRonbun01] as ExamWithKey[];
-const PRACTICE = [keioShogakuEigoP01, keioShogakuEigoP02, keioShogakuEigoP03, keioShogakuEigoP04, keioShogakuEigoP05, keioShogakuEigoP06, keioShogakuEigoP07, keioShogakuEigoP08, keioShogakuEigoP09, keioShogakuEigoP10, keioShogakuEigoP11, keioShogakuEigoP12, keioShogakuSekaishiP01, keioShogakuSekaishiP02, keioShogakuSekaishiP03, keioShogakuSekaishiP04, keioShogakuSekaishiP05, keioShogakuSekaishiP06] as ExamWithKey[];
+const PRACTICE = [keioShogakuEigoP01, keioShogakuEigoP02, keioShogakuEigoP03, keioShogakuEigoP04, keioShogakuEigoP05, keioShogakuEigoP06, keioShogakuEigoP07, keioShogakuEigoP08, keioShogakuEigoP09, keioShogakuEigoP10, keioShogakuEigoP11, keioShogakuEigoP12, keioShogakuSekaishiP01, keioShogakuSekaishiP02, keioShogakuSekaishiP03, keioShogakuSekaishiP04, keioShogakuSekaishiP05, keioShogakuSekaishiP06, keioShogakuRonbunP01, keioShogakuRonbunP02, keioShogakuRonbunP03, keioShogakuRonbunP04] as ExamWithKey[];
 
 export const EXAMS: ExamWithKey[] = [...MOCKS, ...PRACTICE];
 
