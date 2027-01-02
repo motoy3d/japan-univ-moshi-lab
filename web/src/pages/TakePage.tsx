@@ -419,7 +419,7 @@ function GroupView({
               autoCapitalize="off"
               autoCorrect="off"
               spellCheck={false}
-              placeholder={q.selfGrade && q.maxChars ? `${q.maxChars}字以内で記述（自己採点）` : q.maxChars ? `${q.maxChars}字で抜き出す` : /[぀-ヿ一-龯]/.test(q.prompt ?? "") ? "語句を記入" : "1語で記入"}
+              placeholder={q.selfGrade && q.maxChars ? `${q.maxChars}字以内で記述` : q.maxChars ? `${q.maxChars}字で抜き出す` : /[぀-ヿ一-龯]/.test(q.prompt ?? "") ? "語句を記入" : "1語で記入"}
               disabled={disabled}
               aria-label={`記述(${questionLabel(q)})`}
             />
