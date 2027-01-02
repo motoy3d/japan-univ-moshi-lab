@@ -689,7 +689,7 @@ input[type="date"] { font: inherit; min-height: 44px; padding: 8px 12px; border-
 
 /* ---- 問題冊子: 大学の公開問題に合わせた書式 ---- */
 .b-passage .b-blank:not(.w) { border: 0.7pt solid #000; padding: 0 0.6em; min-width: 4.4em; line-height: 1.25; }
-.b-ansbox { display: inline-block; border: 0.7pt solid #000; min-width: 4.4em; text-align: center; padding: 0 0.4em; line-height: 1.25; font-family: var(--font-en); }
+.b-ansbox { display: inline-block; border: 0.7pt solid #000; min-width: 4.4em; text-align: center; padding: 0 0.4em; line-height: 1.25; font-family: var(--font-en); white-space: nowrap; }
 .b-q.no-num { grid-template-columns: 1fr; }
 .b-group-inst { font-family: var(--font-en); font-size: 10.5pt; }
 .b-choices.inline { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -1181,3 +1181,15 @@ main.container { min-height: 100dvh; } /* フッターを最初から画面の�
 /* 印刷画面が開かないときの案内 */
 .print-help { width: 100%; font-size: 14px; padding: 10px 12px; border: 1px solid var(--accent); border-radius: 8px; background: var(--accent-soft); color: var(--ink); }
 .print-help ul { margin: 4px 0 8px; padding-left: 1.3em; }
+
+/* ---- 論文テスト: 指示文の中に置く解答欄 ---- */
+.inline-no { display: inline-block; padding: 0 0.5em; margin: 0 0.15em; border: 1px solid var(--line); border-radius: 4px; font-family: var(--font-en); font-weight: 600; white-space: nowrap; }
+.q-group .instruction { white-space: pre-wrap; }
+.review-q .exp { white-space: pre-wrap; }
+.b-group-inst { white-space: pre-wrap; }
+.ak .exp > span:last-child { white-space: pre-wrap; }
+/* 段落の字下げが、空欄の枠の中にまで効かないようにする */
+.b-passage .b-blank, .b-ansbox { text-indent: 0; }
+/* 短い語群と、図を選ぶ設問は、ページの途中で切らない */
+.b-group.keep { break-inside: avoid; }
+.b-fig-mark figure { max-width: 118mm !important; margin: 0 auto !important; }

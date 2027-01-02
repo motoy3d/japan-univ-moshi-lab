@@ -144,7 +144,7 @@ export function itemStats(examId: string, attempts: AttemptDetail[], feedback: F
     const correct = list.filter((a) => a.results.find((r) => r.id === q.id)?.correct).length;
     const stat: ItemStat = {
       id: q.id,
-      label: q.kind === "write" ? `記述(${q.label ?? q.no})` : `(${q.no})`,
+      label: q.kind === "write" ? `記述(${q.label ?? q.no})` : q.digits ? `(${q.label ?? q.no})` : `(${q.no})`,
       section: sectionOf.get(q.id) ?? "",
       category: q.category,
       kind: q.kind,
@@ -154,7 +154,7 @@ export function itemStats(examId: string, attempts: AttemptDetail[], feedback: F
       discrimination: n >= 10 ? rate(top, q.id) - rate(bottom, q.id) : null,
       reports: feedback.filter((f) => f.type === "question" && f.examId === examId && f.questionId === q.id).length,
     };
-    if (q.kind === "mark") {
+    if (q.kind === "mark" && !q.digits) {
       const counts = Array.from({ length: (q.choices?.length ?? 4) + 1 }, () => 0);
       for (const a of list) {
         const v = Number(a.answers[q.id] ?? 0);

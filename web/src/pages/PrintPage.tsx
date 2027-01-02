@@ -1,12 +1,12 @@
 import { isHomeScreenApp, PrintButton } from "../components/PrintButton";
 import { useSerifFont } from "../fonts";
-import { useEffect, useState, type ReactNode } from "react";
+import { Fragment, useEffect, useState, type ReactNode } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { api } from "../api";
 import { useAsync } from "../hooks";
 import { renderMarkup, splitSpeaker } from "../components/PassageText";
 import { FigureView } from "../components/FigureView";
-import { allQuestions, choiceNumber, markColumns, questionLabel } from "../../../shared/scoring";
+import { allQuestions, choiceNumber, markColumns, questionLabel, usesTwoDigitMarks } from "../../../shared/scoring";
 import type { Exam, Passage, Question, QuestionGroup } from "../../../shared/types";
 
 type Paper = "A4" | "B5";
@@ -135,11 +135,13 @@ function Cover({ exam }: { exam: Exam }) {
 /* ---------------- 問題本文 ---------------- */
 function Booklet({ exam }: { exam: Exam }) {
   // 2桁の語群番号で答える空欄は、本文に (1)(2) のように解答欄の組を示す
-  const pairs = new Map(markColumns(exam).filter((c) => c.cols.length === 2).map((c) => [c.q.no, c.cols]));
-  const blank = pairs.size
+  // 接続語の空欄（A）のように名前の付いたものは、枠で囲まずに名前を示す
+  const columns = new Map(markColumns(exam).map((c) => [c.q.no, c]));
+  const blank = usesTwoDigitMarks(exam)
     ? (no: number) => {
-        const c = pairs.get(no);
-        return <span className="b-blank">{c ? <>({c[0]})&thinsp;┆&thinsp;({c[1]})</> : `( ${no} )`}</span>;
+        const c = columns.get(no);
+        if (c?.cols.length === 1 && /^[A-Z]$/.test(c.q.label ?? "")) return <span className="b-blank w">（　{c.q.label}　）</span>;
+        return <span className="b-ansbox">{(c?.cols ?? [no]).map((n, i) => <Fragment key={n}>{i > 0 && <>&thinsp;┆&thinsp;</>}({n})</Fragment>)}</span>;
       }
     : undefined;
   return (
@@ -155,7 +157,7 @@ function Booklet({ exam }: { exam: Exam }) {
           {s.passage && s.groups.map((g, gi) => g.wordBox && <WordBox key={gi} words={g.wordBox} />)}
           {s.passage && <BookletPassage passage={s.passage} blank={blank} />}
           {s.groups.map((g, gi) => (
-            <BookletGroup key={gi} group={g} wordBoxShown={!!s.passage} />
+            <BookletGroup key={gi} group={g} wordBoxShown={!!s.passage} blank={blank} />
           ))}
         </section>
       ))}
@@ -202,15 +204,15 @@ const WordBox = ({ words }: { words: string[] }) => (
   </div>
 );
 
-function BookletGroup({ group, wordBoxShown }: { group: QuestionGroup; wordBoxShown?: boolean }) {
+function BookletGroup({ group, wordBoxShown, blank }: { group: QuestionGroup; wordBoxShown?: boolean; blank?: (no: number) => ReactNode }) {
   return (
-    <div className="b-group">
-      {group.instruction && <div className="b-group-inst">{group.instruction}</div>}
+    <div className={`b-group ${(group.choices && group.choices.length <= 30) || group.questions.some((q) => q.kind === "mark" && q.figure) ? "keep" : ""}`}>
+      {group.instruction && <div className="b-group-inst">{renderMarkup(group.instruction, { blank })}</div>}
       {group.passage && <BookletPassage passage={group.passage} />}
       {group.wordBox && !wordBoxShown && <WordBox words={group.wordBox} />}
       {group.choices && (
         // 語群が多いとき（世界史の語群など）は4列に並べる
-        <div className="b-shared" style={group.choices.length > 8 ? { display: "grid", gridTemplateColumns: "repeat(4, 1fr)", columnGap: "3mm", fontSize: "10pt", lineHeight: 1.45 } : undefined}>
+        <div className="b-shared" style={group.choices.length >= 8 ? { display: "grid", gridTemplateColumns: "repeat(4, 1fr)", columnGap: "3mm", fontSize: "10pt", lineHeight: 1.45 } : undefined}>
           {group.choices.map((c, i) => (
             <div className="c" key={i} style={group.choiceStart ? { gridTemplateColumns: "7mm 1fr" } : undefined}>
               <span>{choiceNumber(group, i + 1)}{group.choiceStart ? "" : "."}</span><span>{c}</span>
@@ -231,8 +233,8 @@ function BookletGroup({ group, wordBoxShown }: { group: QuestionGroup; wordBoxSh
         ))}
       {!group.choices &&
         group.questions
-          .filter((q) => q.kind === "mark")
-          .map((q) => <BookletQuestion key={q.id} q={q} answerLine={group.answerLine} hideNo={!!group.passage?.label} />)}
+          .filter((q) => q.kind === "mark" && !q.digits) // 数値の設問は、指示文の中に解答欄がある
+          .map((q) => <BookletQuestion key={q.id} q={q} answerLine={group.answerLine} hideNo={!!group.passage?.label || /\{\{b:/.test(group.instruction)} />)}
     </div>
   );
 }
@@ -247,6 +249,7 @@ function BookletQuestion({ q, answerLine, hideNo }: { q: Question; answerLine?: 
     <div className={`b-q ${hideNo ? "no-num" : ""}`}>
       {!hideNo && <span className="no">({no})</span>}
       <div>
+        {q.figure && <div className="b-fig-mark"><FigureView figure={q.figure} /></div>}
         {(q.prompt || answerLine) && (
           <div className={`prompt ${isJp ? "jp" : ""}`}>
             {q.prompt}

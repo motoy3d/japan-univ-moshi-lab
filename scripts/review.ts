@@ -35,7 +35,7 @@ function print(list: Item[], key: boolean) {
     console.log(`\n● ${q.id} ${q.label ?? `(${q.no})`} ${q.prompt ?? ""}`);
     if (q.figure) console.log(`   図: web/public${q.figure.src}`);
     q.choices?.forEach((c, i) => console.log(`   ${i + 1}. ${c}`));
-    if (key) console.log(`   正解: ${typeof q.answer === "number" ? `${q.answer}. ${(q.choices ?? g.choices)?.[q.answer - 1]}` : q.answer.join(" / ")}\n   解説: ${q.explanation}`);
+    if (key) console.log(`   正解: ${q.digits ? q.answer : typeof q.answer === "number" ? `${q.answer}. ${(q.choices ?? g.choices)?.[q.answer - 1]}` : q.answer.join(" / ")}\n   解説: ${q.explanation}`);
   }
 }
 

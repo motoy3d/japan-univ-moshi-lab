@@ -19,7 +19,14 @@ export type Category =
   | "wh-islam" // 西アジア・イスラーム世界
   | "wh-contemporary" // 現代（第一次世界大戦以降）
   | "wh-year" // 年代・数値
-  | "wh-essay"; // 論述（自己採点）
+  | "wh-essay" // 論述（自己採点）
+  // 論文テスト（慶應商 B方式）
+  | "ron-vocab" // 空所補充（語句）
+  | "ron-connective" // 空所補充（接続語）
+  | "ron-extract" // 本文からの抜き出し
+  | "ron-calc" // 数値計算
+  | "ron-model" // グラフ・式の選択
+  | "ron-essay"; // 論述（自己採点）
 
 export const CATEGORY_LABELS: Record<Category, string> = {
   logic: "空所補充（文脈・論理）",
@@ -39,6 +46,12 @@ export const CATEGORY_LABELS: Record<Category, string> = {
   "wh-contemporary": "現代（第一次世界大戦以降）",
   "wh-year": "年代・数値",
   "wh-essay": "論述（自己採点）",
+  "ron-vocab": "空所補充（語句）",
+  "ron-connective": "空所補充（接続語）",
+  "ron-extract": "本文からの抜き出し",
+  "ron-calc": "数値計算",
+  "ron-model": "グラフ・式の選択",
+  "ron-essay": "論述（自己採点）",
 };
 
 /** マーク式（選択）か記述式か */
@@ -60,7 +73,12 @@ export interface Question {
   points: number;
   /** 論述など、自動採点しない設問。得点には含めず、結果画面で模範解答と観点を示して自己採点してもらう */
   selfGrade?: boolean;
-  /** 字数の上限（論述。表示用） */
+  /**
+   * 数値で答える設問（マーク）の桁数。選択肢はなく、解答の値・正解は数値そのもの。
+   * マークシートでは1桁に1列を使い、上の位が余れば 0 をマークする（慶應商 論文テストの形式）
+   */
+  digits?: number;
+  /** 字数の上限（論述・抜き出し。表示用） */
   maxChars?: number;
   /** 設問に付ける図（グラフ・地図など）。src は Web の公開パス（web/public 以下） */
   figure?: Figure;
@@ -76,7 +94,7 @@ export interface Figure {
 
 /** 正解・解説（受験前のクライアントには送らない） */
 export interface AnswerKey {
-  /** mark: 正解の選択肢番号（1始まり） / write: 許容解答の配列 */
+  /** mark: 正解の選択肢番号（1始まり）。digits のある設問は数値 / write: 許容解答の配列 */
   answer: number | string[];
   explanation: string;
 }
@@ -84,7 +102,7 @@ export interface AnswerKey {
 export interface QuestionWithKey extends Question, AnswerKey {}
 
 export interface QuestionGroup<Q = Question> {
-  /** 設問指示（例: 「空所（1）〜（4）に入る最も適切な語を…」） */
+  /** 設問指示（例: 「空所（1）〜（4）に入る最も適切な語を…」）。{{b:N}} で解答欄を文中に置ける */
   instruction: string;
   /** グループ共通の選択肢 */
   choices?: string[];
@@ -110,7 +128,7 @@ export interface QuestionGroup<Q = Question> {
 
 export interface Passage {
   title?: string;
-  /** 段落。{{b:N}} = 空所（マーク番号N）、{{u:N|text}} = 下線部（番号N）、{{w:a}} = 記述の空所（ラベル a） */
+  /** 段落。{{b:N}} = 空所（マーク番号N）、{{u:N|text}} = 下線部（番号N）、{{w:a}} = 記述の空所（ラベル a。カタカナも可） */
   paragraphs: string[];
   /**
    * 全訳（段落ごと。受験前のクライアントには送らない）。空所・下線部に当たる訳を

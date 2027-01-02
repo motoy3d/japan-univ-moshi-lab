@@ -22,7 +22,7 @@ export function AboutPage() {
         </h1>
         <p className="about-lead">
           大学・学部ごとの出題形式に合わせて、問題を一から作っています。
-          第1弾は<b>慶應義塾大学 商学部の英語</b>。同じ学部の<b>世界史</b>の模試も受けられます。
+          第1弾は<b>慶應義塾大学 商学部の英語</b>。同じ学部の<b>世界史</b>と<b>論文テスト（B方式の小論文）</b>の模試も受けられます。
         </p>
         <MarkStrip />
         <div className="about-cta">
