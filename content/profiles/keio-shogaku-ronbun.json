@@ -1,0 +1,36 @@
+{
+  "id": "keio-shogaku-ronbun",
+  "name": "慶應義塾大学 商学部 一般選抜（B方式） 論文テスト",
+  "checkedAt": "2027-01-02",
+  "sources": [
+    { "title": "慶應義塾大学 2027年度 一般選抜要項（試験時間・配点）", "url": "https://www.keio.ac.jp/fixed-files/2027_ippan_youkou.pdf" },
+    { "title": "慶應義塾大学 2026年度 一般選抜 試験問題 商学部 論文テスト（公開。二次利用は要許諾）", "url": "https://www.keio.ac.jp/ja/admissions/faculty/examinations/general-admissions/question-2026/" },
+    { "title": "慶應義塾大学 2026年度 一般選抜 出題意図および解答例 商学部 論文テスト", "url": "https://www.keio.ac.jp/ja/admissions/faculty/examinations/general-admissions/answer-2026/" },
+    { "title": "慶應義塾大学 2025年度 一般選抜 試験問題 商学部 論文テスト（公開。二次利用は要許諾）", "url": "https://www.keio.ac.jp/ja/admissions/faculty/examinations/general-admissions/question-2025/" },
+    { "title": "慶應義塾大学 2026年度 一般選抜 得点状況（受験者平均点）", "url": "https://www.keio.ac.jp/files/4b09860d1ae7c06f2c52616e7fc3c44aba80eb28ec3a1fdb39cfe717f5c2ac62" },
+    { "title": "河合塾 2025年度 慶應義塾大学 商学部 論文テスト 分析", "url": "https://www.kawai-juku.ac.jp/nyushi/honshi/25/k15-61c.pdf" },
+    { "title": "河合塾 2026年度 慶應義塾大学 商学部 論文テスト 分析", "url": "https://kaisoku.kawai-juku.ac.jp/nyushi/honshi/26/k15-61c.pdf" },
+    { "title": "文系受験対策（2021〜2026年度の大問別の設問構成）", "url": "https://bunkeijukentaisaku.com/2023/08/28/post-2475/" }
+  ],
+  "format": "ronbun",
+  "durationMin": 70,
+  "totalPoints": 100,
+  "choiceStart": 11,
+  "sections": [
+    { "label": "I", "passageChars": [2600, 3300], "questionGroups": [5, 6], "bankBlanks": [5, 10], "essays": [2, 2], "required": ["ron-vocab", "ron-connective", "ron-extract", "ron-essay"] },
+    { "label": "II", "passageChars": [1900, 3000], "questionGroups": [5, 7], "bankBlanks": [0, 8], "essays": [1, 2], "required": ["ron-calc", "ron-model", "ron-essay"] }
+  ],
+  "bankSize": [12, 26],
+  "essayChars": [15, 30],
+  "markColumns": [29, 60],
+  "notes": [
+    "大問2題（2021〜2026年度）。I は文章の論理をたどる問題、II は数理的な推論の問題。",
+    "I の設問: 語群（11 から番号が付き、2桁でマーク）からの空所補充、接続語（A）〜の空所補充（1桁）、本文からの抜き出し、短い論述2問。2025年度は数値をマークする空欄もある。",
+    "II の設問: 図・式の選択、桁数の決まった数値のマーク、短い論述。2025年度は語群の空欄7つも含む。2026年度は語群がなく、論述が2問。",
+    "論述の字数: 2025年度 15字・30字・25字、2026年度 20字・30字・30字・25字。解答欄は「（　　）ため。」のように前後の言葉が決まっている。",
+    "マークの解答欄: 2025年度 57、2026年度 29。数値の上の位が余るときは 0 をマークする。",
+    "本文の長さは公開PDFの行数（1行約46字）からの概算で、I が2,900〜3,200字、II が約1,900字（2025年度）と約2,900字（2026年度）。",
+    "受験者平均点: 2026年度 62.17点（大学公表）。2025年度 57.22点（学習塾の記事による）。河合塾は2025年度を「やや易化」、2026年度を前年並みとしている。",
+    "配点の内訳は非公表。本模試は独自の想定配点。"
+  ]
+}

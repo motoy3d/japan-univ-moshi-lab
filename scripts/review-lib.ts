@@ -30,6 +30,7 @@ export function solveHash({ section, group, question: q }: Item) {
     section.label, section.instruction, section.example, text(section.passage),
     group.instruction, text(group.passage), group.wordBox, group.wordForms, group.choices, group.choiceStart,
     q.kind, q.no, q.label, q.prompt, q.choices, q.maxChars, q.selfGrade, q.points, figure(q), q.answer,
+    ...(q.digits ? [q.digits] : []), // ない設問では、これまでの印を変えない
   ]);
 }
 /** solveHash に解説を加えたもの */

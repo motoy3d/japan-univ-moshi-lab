@@ -16,7 +16,7 @@ export function renderMarkup(
   } = {},
 ): ReactNode[] {
   const out: ReactNode[] = [];
-  const re = /\{\{([buw]):(\w+)(?:\|([^}]*))?\}\}/g;
+  const re = /\{\{([buw]):([\wァ-ヶ]+)(?:\|([^}]*))?\}\}/g;
   let last = 0;
   let m: RegExpExecArray | null;
   let k = 0;

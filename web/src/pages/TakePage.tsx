@@ -11,7 +11,7 @@ import { getConfig } from "../config";
 import { store, useAsync } from "../hooks";
 import { renderMarkup, splitSpeaker } from "../components/PassageText";
 import { FigureView } from "../components/FigureView";
-import { allQuestions, choiceIndexFromNumber, choiceNumber, questionLabel, usesTwoDigitMarks } from "../../../shared/scoring";
+import { allQuestions, choiceIndexFromNumber, choiceNumber, markColumns, questionLabel, usesDigitMarks, usesTwoDigitMarks } from "../../../shared/scoring";
 import type { Answers, Exam, Passage, Question, QuestionGroup } from "../../../shared/types";
 
 interface Draft {
@@ -107,6 +107,10 @@ function WebExam({ exam }: { exam: Exam }) {
     (qid: string, v: string) => setDraft((d) => ({ ...d, answers: { ...d.answers, [qid]: v } })),
     [],
   );
+  const setNumber = useCallback(
+    (qid: string, v: number | null) => setDraft((d) => ({ ...d, answers: { ...d.answers, [qid]: v } })),
+    [],
+  );
   // スマホ: 本文と設問は同じ画面を切り替えて見せる。それぞれ最後に見ていた位置を覚え、切り替えたら戻す
   const scrollPos = useRef<{ passage: number; questions: number }>({ passage: 0, questions: 0 });
   const switchPane = (to: "passage" | "questions") => {
@@ -157,7 +161,14 @@ function WebExam({ exam }: { exam: Exam }) {
             <li>試験時間は <b>{exam.durationMin}分</b> です。開始するとタイマーが動き出します。</li>
             <li>解答は自動で端末に一時保存されます。途中でページを閉じても、同じ端末なら続きから再開できます。</li>
             {!usesTwoDigitMarks(exam) && <li>本文中の空所をタップすると、その設問に移動します。</li>}
-            {usesTwoDigitMarks(exam) ? (
+            {usesDigitMarks(exam) ? (
+              <>
+                <li>語群から選ぶ空欄は、本文の空欄を押すと一覧が開きます。接続語・数値・抜き出しの空欄は、押すとその設問に移動します。</li>
+                <li>数値を答える設問は、数字をそのまま入力します（本番では1桁ずつマークし、余った上の位には 0 をマーク）。</li>
+                <li>字数指定のある論述は自動採点されません。提出後に模範解答と採点の観点を見て、自分で点を付けます。</li>
+                <li>計算には紙と鉛筆を用意してください。</li>
+              </>
+            ) : usesTwoDigitMarks(exam) ? (
               <>
                 <li>問1の空欄は、本文の空欄を押すと語群の一覧が開くので、そこから選びます（本番では語群の2桁の番号をマーク）。</li>
                 <li>問2以降（語句・論述）は、「設問」の画面の入力欄に書きます（本番では解答用紙Bに記入）。</li>
@@ -225,7 +236,7 @@ function WebExam({ exam }: { exam: Exam }) {
             <SectionHead section={section} />
           )}
           {section.groups.map((g, gi) => (
-            <GroupView key={gi} group={g} answers={draft.answers} onPick={setAnswer} onText={setText} onBlank={jumpTo} onWord={(q) => setPicking({ q, g })} disabled={timeUp} />
+            <GroupView key={gi} group={g} answers={draft.answers} onPick={setAnswer} onText={setText} onNumber={setNumber} onBlank={jumpTo} onWord={(q) => setPicking({ q, g })} disabled={timeUp} />
           ))}
           <div className="row submit-area">
             {draft.section > 0 && <button className="btn" onClick={() => goSection(draft.section - 1)}>← 大問{exam.sections[draft.section - 1].label}</button>}
@@ -339,12 +350,13 @@ function PassageView({ passage: p, answers, onBlank, qs, groups }: { passage: Pa
 }
 
 function GroupView({
-  group, answers, onPick, onText, onBlank, onWord, disabled,
+  group, answers, onPick, onText, onNumber, onBlank, onWord, disabled,
 }: {
   group: QuestionGroup;
   answers: Answers;
   onPick: (id: string, v: number) => void;
   onText: (id: string, v: string) => void;
+  onNumber: (id: string, v: number | null) => void;
   onBlank: (q: Question) => void;
   onWord: (q: Question) => void;
   disabled: boolean;
@@ -352,7 +364,16 @@ function GroupView({
   const wordGroup = !!(group.choiceStart && group.choices);
   return (
     <div className="q-group">
-      {group.instruction && <p className="instruction">{group.instruction}</p>}
+      {group.instruction && (
+        <p className="instruction">
+          {renderMarkup(group.instruction, {
+            blank: (no) => {
+              const q = group.questions.find((x) => x.kind === "mark" && x.no === no);
+              return <span className="inline-no">({q ? questionLabel(q) : no})</span>;
+            },
+          })}
+        </p>
+      )}
       {/* 本番の指示文は紙の解答用紙のもの。画面での答え方を添える */}
       {wordGroup && <p className="web-hint">画面では、本文の空欄か下のボタンを押して、語群から選びます。</p>}
       {!wordGroup && /解答用紙B/.test(group.instruction ?? "") && <p className="web-hint">画面では、下の入力欄に記入します。</p>}
@@ -387,7 +408,9 @@ function GroupView({
             {q.prompt && <span className="q-prompt">{q.prompt}</span>}
           </div>
           {q.figure && <FigureView figure={q.figure} />}
-          {q.kind === "write" ? (
+          {q.digits ? (
+            <NumberInput value={(answers[q.id] as number | null) ?? null} digits={q.digits} onChange={(v) => onNumber(q.id, v)} disabled={disabled} label={`数値(${questionLabel(q)})`} />
+          ) : q.kind === "write" ? (
             <input
               type="text"
               className="write-input"
@@ -396,7 +419,7 @@ function GroupView({
               autoCapitalize="off"
               autoCorrect="off"
               spellCheck={false}
-              placeholder={q.maxChars ? `${q.maxChars}字以内で記述（自己採点）` : /[぀-ヿ一-龯]/.test(q.prompt ?? "") ? "語句を記入" : "1語で記入"}
+              placeholder={q.selfGrade && q.maxChars ? `${q.maxChars}字以内で記述（自己採点）` : q.maxChars ? `${q.maxChars}字で抜き出す` : /[぀-ヿ一-龯]/.test(q.prompt ?? "") ? "語句を記入" : "1語で記入"}
               disabled={disabled}
               aria-label={`記述(${questionLabel(q)})`}
             />
@@ -498,6 +521,9 @@ function PaperEntry({ exam }: { exam: Exam }) {
   );
   const marks = rows.filter((r) => r.q.kind === "mark");
   const writes = rows.filter((r) => r.q.kind === "write");
+  // 接続語の空欄（A）のように名前の付いた設問には、解答用紙Aの解答欄の番号も示す
+  const columns = new Map(markColumns(exam).map((c) => [c.q.id, c.cols]));
+  const markName = (q: Question) => (/^[A-Z]$/.test(q.label ?? "") ? `(${columns.get(q.id)?.[0]}) ${q.label}` : q.label ? `(${q.label})` : q.no);
   const pick = (id: string, v: number) => setAnswers((a) => ({ ...a, [id]: a[id] === v ? null : v }));
 
   return (
@@ -528,12 +554,14 @@ function PaperEntry({ exam }: { exam: Exam }) {
           かかった時間
           <input type="number" min={1} max={300} value={minutes} onChange={(e) => setMinutes(e.target.value)} style={{ width: 90 }} />分
         </label>
-        <h2>{usesTwoDigitMarks(exam) ? <>空欄（語群の2桁の番号を入力・{marks.length}か所）</> : <>マーク（1〜{marks.length}）</>}</h2>
+        <h2>{usesDigitMarks(exam) ? <>解答用紙A（マーク・{marks.length}問）</> : usesTwoDigitMarks(exam) ? <>空欄（語群の2桁の番号を入力・{marks.length}か所）</> : <>マーク（1〜{marks.length}）</>}</h2>
         <div className="sheet-grid">
           {marks.map(({ q, g, n }) => (
             <div className={`sheet-row ${low.includes(q.id) ? "low" : ""}`} key={q.id}>
-              <span className="no" style={g.choiceStart ? { width: "auto", minWidth: 64 } : undefined}>{g.choiceStart ? `(${questionLabel(q)})` : q.no}</span>
-              {g.choiceStart ? (
+              <span className="no" style={q.label ? { width: "auto", minWidth: 64 } : undefined}>{markName(q)}</span>
+              {q.digits ? (
+                <NumberInput value={(answers[q.id] as number | null) ?? null} digits={q.digits} onChange={(v) => setAnswers((a) => ({ ...a, [q.id]: v }))} label={`数値(${questionLabel(q)})`} />
+              ) : g.choiceStart ? (
                 <CodeInput
                   value={(answers[q.id] as number | null) ?? null}
                   toNumber={(i) => choiceNumber(g, i)}
@@ -571,6 +599,34 @@ function PaperEntry({ exam }: { exam: Exam }) {
         </div>
       </div>
     </>
+  );
+}
+
+/** 数値で答える設問の入力欄。余った上の位の 0（例: 09）は、付けても付けなくてもよい */
+function NumberInput({ value, digits, onChange, label, disabled }: {
+  value: number | null;
+  digits: number;
+  onChange: (v: number | null) => void;
+  label: string;
+  disabled?: boolean;
+}) {
+  const [text, setText] = useState(value === null ? "" : String(value));
+  return (
+    <input
+      type="text"
+      inputMode="numeric"
+      className="write-input"
+      style={{ width: 120, textAlign: "center" }}
+      value={text}
+      disabled={disabled}
+      aria-label={label}
+      placeholder={`数字${digits}桁`}
+      onChange={(e) => {
+        const t = e.target.value.normalize("NFKC").replace(/[^0-9]/g, "").slice(0, digits);
+        setText(t);
+        onChange(t === "" ? null : Number(t));
+      }}
+    />
   );
 }
 

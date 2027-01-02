@@ -90,6 +90,8 @@ function sectionKind(s: { groups: { questions: { kind: string; category: string 
   const qs = s.groups.flatMap((g) => g.questions);
   const has = (c: string) => qs.some((q) => q.category === c);
   if (qs.some((q) => q.category.startsWith("wh-"))) return "テーマ史（語群からの空欄補充・語句の記述・論述）";
+  if (has("ron-calc") && has("ron-connective")) return "文章の論理をたどる（空所補充・抜き出し・数値・論述）";
+  if (has("ron-calc")) return "数理的な推論（空所補充・計算・グラフと式の選択・論述）";
   if (has("verb-form")) return "中文空所補充（記述・動詞の語形変化）";
   if (has("noun-form")) return "中文空所補充（記述・名詞形）";
   if (has("inference")) return "短文の内容推測（4題）";

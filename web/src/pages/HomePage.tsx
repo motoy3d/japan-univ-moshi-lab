@@ -66,7 +66,8 @@ function ExamLists({ exams, list, best, error }: { exams?: ExamListItem[]; list:
         </div>
       )}
 
-      <section className="home-sec" id="practice" aria-labelledby="practice-h">
+      {/* 演習がまだない科目（論文テスト）では、演習の欄ごと出さない */}
+      {!(exams && practice.length === 0) && <section className="home-sec" id="practice" aria-labelledby="practice-h">
         <header className="home-sec-head">
           <h2 id="practice-h">大問演習</h2>
           <p className="home-sec-meta">{exams ? `${got} / ${practice.length} クリア` : "15〜25分"}</p>
@@ -95,7 +96,7 @@ function ExamLists({ exams, list, best, error }: { exams?: ExamListItem[]; list:
             <Link className="btn btn-hero" to={`/exams/${boss.next.id}`}>「{shortName(boss.next)}」{boss.retry ? "にもう一度挑む" : "で挑む"}（{boss.next.durationMin}分）</Link>
           </aside>
         )}
-      </section>
+      </section>}
 
       <section className="home-sec" id="mocks" aria-labelledby="mocks-h">
         <header className="home-sec-head">
@@ -166,7 +167,7 @@ function GuestHome() {
         <div className="hero-main">
           <p className="hero-greet">慶應義塾大学 商学部の</p>
           <h1 className="hero-title">本番と同じ形の予想模試</h1>
-          <p className="hero-sub">英語も世界史も、大問の並びと設問の数を本番に合わせて作っています。<b>無料・登録なし</b>で、すぐ受けられます。</p>
+          <p className="hero-sub">英語・世界史・論文テスト（小論文）とも、大問の並びと設問の数を本番に合わせて作っています。<b>無料・登録なし</b>で、すぐ受けられます。</p>
           <div className="row" style={{ marginTop: 14 }}>
             {firstPractice && <a className="btn btn-hero" href="#practice">大問演習（15〜25分）</a>}
             {firstMock && <a className="btn btn-ghost" href="#mocks">模試（本番と同じ時間）</a>}

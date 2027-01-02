@@ -162,7 +162,8 @@ export function usesTwoDigitMarks(exam: Exam<unknown>): boolean {
 }
 
 /**
- * マークシートの解答欄の割り当て。ふつうは1問1列、2桁の語群番号で答える設問は1問2列（十の位・一の位）。
+ * マークシートの解答欄の割り当て。ふつうは1問1列、2桁の語群番号で答える設問は1問2列（十の位・一の位）、
+ * 数値で答える設問は桁数と同じ列。
  * 列番号は 1 から通しで振る。
  */
 export function markColumns<Q extends Question>(exam: Exam<Q>): { q: Q; group: QuestionGroup<Q>; cols: number[] }[] {
@@ -173,11 +174,17 @@ export function markColumns<Q extends Question>(exam: Exam<Q>): { q: Q; group: Q
       for (const q of g.questions) {
         if (q.kind !== "mark") continue;
         const two = !q.choices && g.choiceStart !== undefined && g.choiceStart >= 10;
-        const cols = two ? [col + 1, col + 2] : [col + 1];
+        const n = q.digits ?? (two ? 2 : 1);
+        const cols = Array.from({ length: n }, (_, i) => col + 1 + i);
         col += cols.length;
         out.push({ q, group: g, cols });
       }
   return out;
+}
+
+/** 数値をマークする設問（論文テスト）を含むか */
+export function usesDigitMarks(exam: Exam<Question>): boolean {
+  return allQuestions(exam).some((q) => q.digits !== undefined);
 }
 
 /** 自動採点の満点（論述など自己採点の設問を除く） */
