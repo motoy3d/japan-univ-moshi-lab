@@ -8,7 +8,8 @@ test("登録なしで大問演習を解き、結果・満足度・問題への�
   await expect(page.getByRole("heading", { name: "本番と同じ形の予想模試" })).toBeVisible();
   // ホームは模試だけ。大問演習は一番下のリンクから
   await expect(page.locator(".stk")).toHaveCount(0);
-  await page.getByRole("link", { name: /大問演習（15〜25分）/ }).click();
+  for (const s of ["英語", "世界史", "論文テスト"]) await expect(page.getByRole("region", { name: `${s}の模試` })).toBeVisible();
+  await page.getByRole("link", { name: /大問演習（\d+〜\d+分）/ }).click();
   await expect(page).toHaveURL(/\/practice$/);
   await page.getByText("文法・語法と中文の空所補充", { exact: true }).click();
   await page.getByRole("link", { name: /今すぐ解く/ }).click();

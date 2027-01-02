@@ -49,9 +49,9 @@ export function PracticePage() {
       </nav>
       <header className="home-sec-head">
         <h1 style={{ margin: 0 }}>大問演習</h1>
-        <p className="home-sec-meta" id="practice-count">{all ? `${practice.filter((e) => best[e.id]).length} / ${practice.length} クリア` : "15〜25分"}</p>
+        <p className="home-sec-meta" id="practice-count">{all ? `${practice.filter((e) => best[e.id]).length} / ${practice.length} クリア` : ""}</p>
       </header>
-      <p className="home-sec-lead">模試のあとの復習や、時間が取れない日の練習に。大問を1つ解くと、ステッカーが1枚もらえます（{minutesLabel(practice) || "15〜25分"}）。模試とは別の問題なので、演習で解いた問題が模試に出ることはありません。</p>
+      <p className="home-sec-lead">模試のあとの復習や、時間が取れない日の練習に。大問を1つ解くと、ステッカーが1枚もらえます{practice.length > 0 && `（${minutesLabel(practice)}）`}。模試とは別の問題なので、演習で解いた問題が模試に出ることはありません。</p>
       {exams.error && <p className="error">{exams.error}</p>}
       {subjects.length > 1 && (
         <div className="subject-tabs" role="tablist" aria-label="科目で絞り込む" style={{ margin: "4px 0 18px" }}>

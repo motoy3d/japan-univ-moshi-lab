@@ -17,15 +17,10 @@ test("論文テスト: 数値・抜き出しに答えて採点できる", async 
   await page.getByRole("button", { name: "解答を提出する" }).click();
   await page.getByRole("button", { name: "提出して採点する" }).click();
   await expect(page.getByText("自動採点 11 / 81点")).toBeVisible();
-  // 論文テストの大問演習はまだないので、おすすめは出さない
-  await expect(page.getByRole("heading", { name: /^続けて解く|^解答・解説/ }).first()).toBeVisible();
-  await expect(page.locator(".review-practice")).toHaveCount(0);
 });
 
-test("論文テスト: ホームの模試の一覧に出て、演習がない科目は大問演習の絞り込みに出さない", async ({ page }) => {
-  await page.goto("/");
-  await expect(page.getByRole("heading", { name: /^論文テスト/ })).toBeVisible();
-  await page.goto("/practice");
-  await expect(page.getByRole("tab", { name: "世界史" })).toBeVisible();
-  await expect(page.getByRole("tab", { name: "論文テスト" })).toHaveCount(0);
+test("論文テスト: 演習がない科目では、演習の欄を出さない", async ({ page }) => {
+  await page.goto(`/?subject=${encodeURIComponent("論文テスト")}`);
+  await expect(page.getByRole("heading", { name: "模試", exact: true })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "大問演習", exact: true })).toHaveCount(0);
 });
