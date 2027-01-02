@@ -83,3 +83,10 @@ test("運営の管理画面: 一般ユーザーには出ず、admin は KPI を�
   await page.getByRole("tab", { name: "設問分析" }).click();
   await expect(page.getByText("要確認の目安")).toBeVisible();
 });
+
+test("ホーム画面に追加したときの名前は「模試ラボ」", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.locator('meta[name="apple-mobile-web-app-title"]')).toHaveAttribute("content", "模試ラボ");
+  await expect(page.locator('meta[name="application-name"]')).toHaveAttribute("content", "模試ラボ");
+  await expect(page).toHaveTitle(/^模試ラボ｜慶應商学部/);
+});
