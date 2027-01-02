@@ -99,3 +99,14 @@ test("ホーム画面に追加したときの名前は「模試ラボ」", async
   await expect(page.locator('meta[name="application-name"]')).toHaveAttribute("content", "模試ラボ");
   await expect(page).toHaveTitle(/^模試ラボ｜慶應商学部/);
 });
+
+for (const width of [320, 412, 800]) {
+  test(`ホームと大問演習の一覧が、幅 ${width}px の画面で横にはみ出さない`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    for (const [path, ready] of [["/", ".home-practice"], ["/practice", ".stk"]]) {
+      await page.goto(path);
+      await page.locator(ready).first().waitFor();
+      expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(width);
+    }
+  });
+}

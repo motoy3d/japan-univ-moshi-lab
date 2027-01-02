@@ -43,12 +43,12 @@
 .home-sec-claim span { display: inline-block; background: linear-gradient(transparent 62%, color-mix(in srgb, #ffcf33 65%, transparent) 62%); }
 
 /* ホームの模試: 科目ごとに1枚の枠 */
-.mock-subjects { display: grid; gap: 14px; }
+.mock-subjects { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; } /* minmax がないと、スマホで枠が画面からはみ出す */
 .mock-subject-card { padding: 14px 16px 18px; border: 2px solid var(--outline, var(--line)); border-radius: 18px; background: var(--surface); }
 .mock-subject-card h3 { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 10px; margin: 0 0 12px; font-size: 20px; }
 .mock-subject-card h3 small { font-family: var(--font-ui); font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--ink-2); }
 @media (min-width: 760px) { /* 広い画面では、左に科目、右に各回を1列に並べる */
-  .mock-subject-card { display: grid; grid-template-columns: 180px 1fr; align-items: center; gap: 20px; padding: 18px 24px; }
+  .mock-subject-card { display: grid; grid-template-columns: 180px minmax(0, 1fr); align-items: center; gap: 20px; padding: 18px 24px; }
   .mock-subject-card h3 { flex-direction: column; margin: 0; font-size: 24px; }
 }
 .home-practice { margin: 32px 0 0; font-size: 14px; text-align: center; }
