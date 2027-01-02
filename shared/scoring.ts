@@ -192,6 +192,13 @@ export function autoMaxScore(exam: Exam<Question>): number {
   return allQuestions(exam).reduce((s, q) => s + (q.selfGrade ? 0 : q.points), 0);
 }
 
+/** 分野ごとの配点（論述など自己採点の設問を除く） */
+export function categoryPoints(exam: Exam<Question>): Partial<Record<Category, number>> {
+  const out: Partial<Record<Category, number>> = {};
+  for (const q of allQuestions(exam)) if (!q.selfGrade) out[q.category] = (out[q.category] ?? 0) + q.points;
+  return out;
+}
+
 /** 画面・印刷での設問番号の表記（記述は (a) などのラベル） */
 export function questionLabel(q: Pick<Question, "no" | "label">) {
   return q.label ?? String(q.no);

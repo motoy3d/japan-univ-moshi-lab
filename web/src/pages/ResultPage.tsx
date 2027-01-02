@@ -1,11 +1,11 @@
-import { ExamCrumbs, ExamTitle, NextExams, examHeading } from "../components/ExamNav";
+import { ExamCrumbs, ExamTitle, NextExams, examHeading, listLink, shortName } from "../components/ExamNav";
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { api } from "../api";
 import { track } from "../analytics";
 import { currentUser } from "../auth";
 import { clientId, getLocalResult, guestBest, localResults } from "../guest";
-import { mergeBest, type BestMap } from "../progress";
+import { mergeBest, reviewPicks, type BestMap } from "../progress";
 import { Sticker } from "../components/Sticker";
 import { fmtDate, fmtDuration, store, useAsync, useTitle } from "../hooks";
 import { Histogram, PartBars } from "../components/Charts";
@@ -13,7 +13,7 @@ import { FigureView } from "../components/FigureView";
 import { CountUp, Ring, cheer, opportunities } from "../components/Motivation";
 import { MIN_POPULATION_FOR_DEVIATION, scoreForDeviation } from "../../../shared/stats";
 import { hasTranslation, questionLabel } from "../../../shared/scoring";
-import { FEEDBACK_REASONS, type AttemptReview, type AttemptSummary, type FeedbackReason, type Profile, type QuestionWithKey } from "../../../shared/types";
+import { FEEDBACK_REASONS, type AttemptReview, type AttemptSummary, type FeedbackReason, type PartScore, type Profile, type QuestionWithKey } from "../../../shared/types";
 
 export function ResultPage() {
   const { id = "" } = useParams();
@@ -166,10 +166,12 @@ function Result({ review, history, best, profile, local }: { review: AttemptRevi
         </>
       )}
 
+      {exam.kind !== "practice" && <ReviewPractice exam={exam} categories={a.categories} best={best} />}
+
       <div className="row no-print" style={{ marginTop: 8 }}>
         <Link className="btn" to={local ? `/results/local/${a.attemptId}/print` : `/results/${a.attemptId}/print`}>解答・解説を印刷 / PDF</Link>
         {hasTranslation(exam) && <Link className="btn" to={`${local ? `/results/local/${a.attemptId}/print` : `/results/${a.attemptId}/print`}?view=translation`}>全訳を印刷 / PDF</Link>}
-        <Link className="btn btn-primary" to="/">次の演習・模試を選ぶ</Link>
+        <Link className="btn btn-primary" to={listLink(exam)}>{exam.kind === "practice" ? "ほかの大問演習を選ぶ" : "ほかの模試を選ぶ"}</Link>
         <Link className="btn" to={`/exams/${exam.id}/take`}>もう一度解く</Link>
         {loggedIn && <Link className="btn" to="/history">成績分析へ</Link>}
       </div>
@@ -271,6 +273,33 @@ function Result({ review, history, best, profile, local }: { review: AttemptRevi
   );
 }
 
+/** 模試の復習: 失点の多い分野を練習できる大問演習をすすめる。対応する演習がない科目（今は論文テスト）では何も出さない */
+function ReviewPractice({ exam, categories, best }: { exam: AttemptReview["exam"]; categories: PartScore[]; best: BestMap }) {
+  const exams = useAsync(() => api.exams(), []);
+  const practice = (exams.data ?? []).filter((e) => e.kind === "practice" && e.subject === exam.subject && e.university === exam.university && e.faculty === exam.faculty);
+  const picks = reviewPicks(categories, practice, best);
+  if (!picks.length) return null;
+  return (
+    <section className="review-practice no-print" aria-labelledby="rp-h">
+      <h2 id="rp-h">復習におすすめの大問演習</h2>
+      <p className="small muted">失点の多かった分野を、別の問題で練習できます。</p>
+      <div className="next-rows">
+        {picks.map(({ exam: e, fields, retry }) => (
+          <Link key={e.id} to={`/exams/${e.id}`} className="rp-row" onClick={() => track("practice_link", { from: "result", exam_id: e.id })}>
+            <Sticker exam={e} got={!!best[e.id]} />
+            <span className="rp-body">
+              <small>{e.practiceType}・{e.durationMin}分{retry && "・解き直し"}</small>
+              <b>{shortName(e)}</b>
+              <span>{fields.slice(0, 2).map((f) => `${f.label} −${f.lost}点`).join("、")}</span>
+            </span>
+          </Link>
+        ))}
+      </div>
+      <Link className="next-more" to={`/practice?subject=${encodeURIComponent(exam.subject)}`}>大問演習（{exam.subject}）の一覧へ →</Link>
+    </section>
+  );
+}
+
 /** 初めて解いた回に、獲得したステッカーを見せる。演習は絵柄、模試は点数入りの記念ステッカー */
 function StickerAward({ exam, score, best }: { exam: AttemptReview["exam"]; score: number; best: BestMap }) {
   const exams = useAsync(() => api.exams(), []);
@@ -283,7 +312,7 @@ function StickerAward({ exam, score, best }: { exam: AttemptReview["exam"]; scor
       <div>
         <h2>ステッカー獲得</h2>
         {same.length > 0 && <p>{exam.subject}の{practice ? "大問演習" : "模試"}は {got} / {same.length}枚。{got === same.length ? "全部そろいました。" : `あと${same.length - got}枚です。`}</p>}
-        <Link to={`/?subject=${encodeURIComponent(exam.subject)}#${practice ? "practice" : "mocks"}`}>{practice ? "大問演習" : "模試"}の一覧を見る</Link>
+        <Link to={listLink(exam)}>{practice ? "大問演習" : "模試"}の一覧を見る</Link>
       </div>
     </section>
   );

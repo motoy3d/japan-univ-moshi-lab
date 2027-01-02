@@ -3,7 +3,7 @@ import { findTarget } from "../../content/admissions";
 
 /** 志望校の登録上限 */
 const MAX_TARGETS = 3;
-import { allQuestions, scoreExam, stripAnswers, usesTwoDigitMarks } from "../../shared/scoring";
+import { allQuestions, categoryPoints, scoreExam, stripAnswers, usesTwoDigitMarks } from "../../shared/scoring";
 import { bucketOf, deviationScore, toExamStats, topPercent } from "../../shared/stats";
 import {
   CONTACT_TEXT_MAX,
@@ -180,10 +180,10 @@ export async function route(
 
   // GET /exams
   if (method === "GET" && p === "/exams") {
-    const list: ExamListItem[] = EXAMS.map(({ sections: _s, ...meta }) => ({
-      ...meta,
-      questionCount: allQuestions(findExam(meta.id)!).length,
-    }));
+    const list: ExamListItem[] = EXAMS.map((exam) => {
+      const { sections: _s, ...meta } = exam;
+      return { ...meta, questionCount: allQuestions(exam).length, categoryPoints: categoryPoints(exam) };
+    });
     return ok(list);
   }
 

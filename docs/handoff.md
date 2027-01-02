@@ -153,6 +153,7 @@ npm -w infra run synth # CDK の合成確認（infra/package.json 参照）
 
 ## 8. デザイン（決定済み）
 **2026-12-29 に「ステッカーラリー」へ変更**（配色 `pop`、`web/src/styles-sticker.css`）。大問演習を1つ解くとステッカーが1枚、模試は点数入りの記念ステッカーになる。
+- **2027-01-02 からホームは模試だけ**（特徴の「リアルな模試」に絞る）。大問演習は `/practice` に移し、模試のあとの復習用と位置づける。模試の結果画面では、失点の多い分野の大問演習をすすめる（`web/src/progress.ts` の `reviewPicks`。分野の配点から選ぶので、科目や演習を足しても変更は要らない）。
 - 受験中・印刷の画面は空色のまま（`design.ts` の `applySurface`）。
 - 演習を足したら `web/src/components/Sticker.tsx` の `MOTIFS` に絵柄を1つ足す（無いあいだは種類ごとの絵柄で代用）。
 - ファビコン・ホーム画面のアイコン・SNS 共有用の画像（`web/public/`）は `npm run images` で作る（`scripts/build-images.tsx`）。科目を足したら `shared/subjects.ts` に加えて作り直す（題名や説明の抜けは単体テストが見つける）。

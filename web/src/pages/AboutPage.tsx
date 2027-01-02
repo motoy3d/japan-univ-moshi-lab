@@ -26,8 +26,7 @@ export function AboutPage() {
         </p>
         <MarkStrip />
         <div className="about-cta">
-          <Link className="btn btn-primary" to="/#practice">まず15分の大問演習から</Link>
-          <Link className="btn" to="/#mocks">本番と同じ時間の模試を見る</Link>
+          <Link className="btn btn-primary" to="/#mocks">本番と同じ時間の模試を見る</Link>
         </div>
       </header>
 
@@ -67,7 +66,7 @@ export function AboutPage() {
           正解が二つ考えられる設問がないか、全問を一つずつ点検し、解説には「正解の根拠」と「ほかの選択肢がなぜ違うか」を書いています。
         </p>
         <p>
-          大問演習（15〜25分）と90分の模試は、別の問題です。演習で読んだ英文が模試に出ることはないので、模試はいつでも初見で受けられます。
+          模試のあとの復習用に、<Link to="/practice">大問演習</Link>（1題15〜25分）も用意しています。模試とは別の問題で、演習で読んだ英文が模試に出ることはないので、模試はいつでも初見で受けられます。
         </p>
       </section>
 
@@ -91,8 +90,8 @@ export function AboutPage() {
 
       <footer className="about-foot">
         <div className="about-cta">
-          <Link className="btn btn-primary" to="/#practice">大問演習を解いてみる</Link>
-          <Link className="btn" to="/#mocks">模試の一覧へ</Link>
+          <Link className="btn btn-primary" to="/#mocks">模試の一覧へ</Link>
+          <Link className="btn" to="/practice">復習用の大問演習</Link>
         </div>
         <p className="about-disclaimer">
           模試ラボの問題は、過去の出題形式を参考に独自に作ったものです。慶應義塾大学および同大学の入学試験とは関係ありません。

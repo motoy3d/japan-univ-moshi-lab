@@ -1098,7 +1098,7 @@ main.container { min-height: 100dvh; } /* フッターを最初から画面の�
 .b-passage .uline-no { font-size: 0.88em; }
 
 /* =====================================================================
-   ホームの一覧: 「大問演習」と「模試」を2つの区画として見せる
+   一覧: ホームの「模試」と、大問演習のページ
    ===================================================================== */
 .subject-tabs { display: inline-flex; gap: 4px; padding: 4px; margin: 24px 0 4px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
 .subject-tabs button { min-height: 38px; padding: 0 16px; border: 0; border-radius: 999px; background: transparent; color: var(--ink-2); font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; }

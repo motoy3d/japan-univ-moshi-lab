@@ -13,6 +13,7 @@ import { DesignGallery } from "./pages/DesignGallery";
 import { LocalResultPage } from "./pages/ResultPage";
 import { CallbackPage, LoginPage } from "./pages/LoginPage";
 import { HomePage } from "./pages/HomePage";
+import { PracticePage } from "./pages/PracticePage";
 import { ExamPage } from "./pages/ExamPage";
 import { TakePage } from "./pages/TakePage";
 import { PrintPage } from "./pages/PrintPage";
@@ -35,7 +36,7 @@ function Effects() {
   const loc = useLocation();
   useLayoutEffect(() => applySurface(loc.pathname), [loc.pathname]);
   useEffect(() => trackPage(loc.pathname), [loc.pathname]);
-  // 画面が変わったら先頭へ。#practice などの印が付いていれば、その場所へ（一覧の読み込みを少し待つ）
+  // 画面が変わったら先頭へ。#mocks などの印が付いていれば、その場所へ（一覧の読み込みを少し待つ）
   useEffect(() => {
     if (!loc.hash) {
       window.scrollTo(0, 0);
@@ -169,6 +170,7 @@ export function App({ designPreview = false }: { designPreview?: boolean }) {
       <Route path="/terms" element={<Shell><TermsPage /></Shell>} />
       <Route path="/privacy" element={<Shell><PrivacyPage /></Shell>} />
       <Route path="/" element={open(<HomePage />)} />
+      <Route path="/practice" element={open(<PracticePage />)} />
       <Route path="/exams/:id" element={open(<ExamPage />)} />
       <Route path="/exams/:id/take" element={open(<TakePage />, false)} />
       <Route path="/exams/:id/print" element={open(<PrintPage />, false)} />

@@ -339,6 +339,8 @@ export interface AttemptReview {
 
 export interface ExamListItem extends ExamMeta {
   questionCount: number;
+  /** 分野ごとの配点（自動採点の設問だけ）。模試の結果から、復習に向く大問演習を選ぶのに使う */
+  categoryPoints?: Partial<Record<Category, number>>;
 }
 
 /** ユーザーごとの目標設定（モチベーション表示に使う） */
