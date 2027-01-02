@@ -10,6 +10,8 @@ import { Sticker } from "../components/Sticker";
 import { fmtDate, fmtDuration, store, useAsync, useTitle } from "../hooks";
 import { Histogram, PartBars } from "../components/Charts";
 import { FigureView } from "../components/FigureView";
+import { PassCompare } from "../components/PassCompare";
+import { fullScore, loadSelf, saveSelf } from "../selfgrade";
 import { CountUp, Ring, cheer, opportunities } from "../components/Motivation";
 import { MIN_POPULATION_FOR_DEVIATION, scoreForDeviation } from "../../../shared/stats";
 import { hasTranslation, questionLabel } from "../../../shared/scoring";
@@ -49,15 +51,17 @@ function Result({ review, history, best, profile, local }: { review: AttemptRevi
   // 論述（自己採点）: 模範解答と観点を見て、利用者が自分で点を付ける（この端末に保存。サーバーの得点・偏差値には入れない）
   const selfQs = exam.sections.flatMap((s) => s.groups.flatMap((g) => g.questions)).filter((q) => q.selfGrade);
   const selfMax = selfQs.reduce((t, q) => t + q.points, 0);
-  const selfKey = `moshi.self.${a.attemptId}`;
-  const [selfPts, setSelfPts] = useState<Record<string, number>>(() => store.get<Record<string, number>>(selfKey) ?? {});
-  const setSelf = (id: string, v: number) =>
+  const [selfPts, setSelfPts] = useState(() => loadSelf(a.attemptId));
+  const setSelf = (id: string, v: number | undefined) =>
     setSelfPts((p) => {
-      const n = { ...p, [id]: v };
-      store.set(selfKey, n);
+      const n = { ...p };
+      if (v === undefined) delete n[id];
+      else n[id] = v;
+      saveSelf(a.attemptId, n);
       return n;
     });
   const selfTotal = selfQs.reduce((t, q) => t + (selfPts[q.id] ?? 0), 0);
+  const full = fullScore(a, selfQs, selfPts);
   const loggedIn = !!currentUser();
   useEffect(() => track("result_view", { exam_id: exam.id, kind: exam.kind ?? "mock" }), [exam.id, exam.kind]);
   useTitle(`${examHeading(exam)} 結果`);
@@ -131,7 +135,6 @@ function Result({ review, history, best, profile, local }: { review: AttemptRevi
         <div className="stat">
           <div className="label">得点率</div>
           <div className="value"><CountUp to={pct * 100} decimals={1} /><small>%</small></div>
-          <div className="sub">合格の目安とされる8割 = {Math.ceil(a.maxScore * 0.8)}点</div>
         </div>
         <div className="stat">
           <div className="label">所要時間</div>
@@ -139,6 +142,7 @@ function Result({ review, history, best, profile, local }: { review: AttemptRevi
           <div className="sub">制限 {exam.durationMin}分</div>
         </div>
       </div>
+      {exam.kind !== "practice" && <PassCompare exam={exam} full={full} />}
       <Rating examId={exam.id} attemptRef={a.attemptId} kind={exam.kind ?? "mock"} />
 
       {local && !loggedIn && (
@@ -252,7 +256,8 @@ function Result({ review, history, best, profile, local }: { review: AttemptRevi
                   {q.selfGrade ? (
                     <label className="ans row no-print">
                       自己採点
-                      <select value={selfPts[q.id] ?? 0} onChange={(e) => setSelf(q.id, Number(e.target.value))} aria-label={`(${questionLabel(q)}) の自己採点`}>
+                      <select value={selfPts[q.id] ?? ""} onChange={(e) => setSelf(q.id, e.target.value === "" ? undefined : Number(e.target.value))} aria-label={`(${questionLabel(q)}) の自己採点`}>
+                        <option value="">未採点</option>
                         {Array.from({ length: q.points + 1 }, (_, i) => <option key={i} value={i}>{i}点</option>)}
                       </select>
                       / {q.points}点

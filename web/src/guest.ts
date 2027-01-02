@@ -2,6 +2,7 @@
 // ログインしたら、端末内の結果を自分の履歴へ取り込む（偏差値の母集団には入れない）。
 import { api } from "./api";
 import { store } from "./hooks";
+import { loadSelf, saveSelf } from "./selfgrade";
 import { mergeBest, type BestMap } from "./progress";
 import type { AttemptReview } from "../../shared/types";
 
@@ -57,7 +58,8 @@ export async function importLocalResults(): Promise<number> {
     if (r.imported) continue;
     const a = r.review.attempt;
     try {
-      await api.submit({ examId: a.examId, answers: a.answers, durationSec: a.durationSec, mode: a.mode, imported: true, createdAt: a.createdAt });
+      const saved = await api.submit({ examId: a.examId, answers: a.answers, durationSec: a.durationSec, mode: a.mode, imported: true, createdAt: a.createdAt });
+      saveSelf(saved.attemptId, loadSelf(a.attemptId)); // 論述の自己採点も引き継ぐ
       r.imported = true;
       n++;
     } catch {

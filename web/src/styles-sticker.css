@@ -123,3 +123,15 @@ html[data-palette="pop"] .subject-tabs button.on { background: var(--ink); color
 html[data-palette="pop"] .home-sec { border-top: 0; padding-top: 4px; }
 html[data-palette="pop"] .home-sec-head h2 { font-size: 22px; }
 html[data-palette="pop"] :is(.recent, .next-rows) { border: 2px solid var(--outline); }
+
+/* ========== 本番と比べる（結果画面） ========== */
+.pass { margin: 14px 0; }
+.pass h2 { margin: 0 0 10px; font-size: 18px; }
+.pass ul { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 8px; }
+.pass li { display: grid; grid-template-columns: 10em 1fr 3em; align-items: center; gap: 10px; font-size: 14px; }
+.pass li b { text-align: right; font-variant-numeric: tabular-nums; }
+.pass-bar { height: 10px; border-radius: 5px; background: var(--surface-2); overflow: hidden; }
+.pass-bar i { display: block; height: 100%; max-width: 100%; border-radius: 5px; background: var(--chart-other); }
+.pass .me { font-weight: 700; }
+.pass .me .pass-bar i { background: var(--chart-bar); }
+.pass p { margin: 0; }
