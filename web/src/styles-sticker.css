@@ -42,6 +42,29 @@
 .home-sec-claim { margin: 6px 0 2px; font-size: 16px; font-weight: 700; line-height: 1.5; }
 .home-sec-claim span { display: inline-block; background: linear-gradient(transparent 62%, color-mix(in srgb, #ffcf33 65%, transparent) 62%); }
 
+/* ホームの模試: 科目ごとに1枚の枠 */
+.mock-subjects { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; } /* minmax がないと、スマホで枠が画面からはみ出す */
+.mock-subject-card { padding: 14px 16px 18px; border: 2px solid var(--outline, var(--line)); border-radius: 18px; background: var(--surface); }
+.mock-subject-card h3 { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 10px; margin: 0 0 12px; font-size: 20px; }
+.mock-subject-card h3 small { font-family: var(--font-ui); font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--ink-2); }
+@media (min-width: 760px) { /* 広い画面では、左に科目、右に各回を1列に並べる */
+  .mock-subject-card { display: grid; grid-template-columns: 180px minmax(0, 1fr); align-items: center; gap: 20px; padding: 18px 24px; }
+  .mock-subject-card h3 { flex-direction: column; margin: 0; font-size: 24px; }
+}
+.home-practice { margin: 32px 0 0; font-size: 14px; text-align: center; }
+
+/* 模試の結果: 復習におすすめの大問演習 */
+.review-practice { margin: 24px 0; }
+.review-practice h2 { margin-bottom: 2px; }
+.review-practice > p { margin: 0 0 10px; }
+.rp-row { display: flex; align-items: center; gap: 16px; padding: 12px 14px; color: inherit; text-decoration: none; border-top: 1px solid var(--line); }
+.rp-row:first-child { border-top: 0; }
+.rp-row:hover { background: var(--surface-2); }
+.rp-row .stk-art { flex: none; width: 60px; height: 60px; border-radius: 17px; }
+.rp-body { display: grid; gap: 1px; min-width: 0; font-size: 13px; color: var(--ink-2); }
+.rp-body b { font-size: 15px; color: var(--ink); }
+.rp-body small { color: var(--muted); }
+
 /* 模試の記念ステッカー（丸） */
 .grid-mocks { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 14px; max-width: 640px; }
 .mock-card { aspect-ratio: 1; max-width: 116px; padding: 0; gap: 0; border-radius: 50%; border: 2px dashed var(--muted); background: var(--surface-2); box-shadow: none; color: var(--ink); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.25; text-decoration: none; font-size: 13px; font-weight: 700; }
@@ -52,7 +75,7 @@
 .skeleton.mock-skel { min-height: 0; aspect-ratio: 1; max-width: 116px; border-radius: 50%; }
 
 .boss { margin-top: 26px; padding: 16px 18px 18px; border: 2px solid var(--outline, var(--line)); border-radius: 16px; background: var(--accent-soft); }
-.boss h3 { margin: 0; font-size: 18px; }
+.boss h2 { margin: 0; font-size: 18px; }
 .boss p { margin: 6px 0 12px; font-size: 14px; }
 .boss .btn { background: var(--ink); border-color: var(--ink); color: var(--surface); }
 
@@ -79,7 +102,7 @@
   }
 }
 html[data-palette="pop"] .app-header { background: var(--bg); color: var(--ink); border-bottom: 2px solid var(--outline); --logo-bg: var(--tomato); --logo-fg: var(--black); --logo-accent: var(--sun); }
-html[data-palette="pop"] :is(h1, .hero-title, .home-sec-head h2, .boss h3, .award h2, .result-title, .next-list h2) { font-family: var(--font-pop); font-weight: 400; letter-spacing: 0.02em; }
+html[data-palette="pop"] :is(h1, .hero-title, .home-sec-head h2, .mock-subject-card h3, .boss h2, .award h2, .result-title, .next-list h2) { font-family: var(--font-pop); font-weight: 400; letter-spacing: 0.02em; }
 html[data-palette="pop"] :is(.card, .kpi, .stat, .result-hero) { border: 2px solid var(--outline); box-shadow: 3px 3px 0 var(--drop); }
 html[data-palette="pop"] .result-hero { background: var(--surface); }
 html[data-palette="pop"] .stamp { font-family: var(--font-pop); font-weight: 400; }

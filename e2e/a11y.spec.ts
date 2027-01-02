@@ -4,6 +4,7 @@ import { expect, test } from "@playwright/test";
 
 for (const [name, path] of [
   ["ホーム", "/"],
+  ["大問演習の一覧", "/practice"],
   ["模試の案内", "/exams/keio-shogaku-eigo-01"],
   ["受験画面", "/exams/keio-shogaku-eigo-p03/take"],
   ["紙の答えの入力", "/exams/keio-shogaku-eigo-01/take?mode=paper"],

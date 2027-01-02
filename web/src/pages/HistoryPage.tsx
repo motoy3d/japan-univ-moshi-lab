@@ -45,8 +45,8 @@ export function HistoryPage() {
           <EmptyMarks />
           <p>まだ受験の記録がありません。<br />1回受けると、ここに得点の推移と、伸ばしたい分野が出ます。</p>
           <div className="row" style={{ justifyContent: "center" }}>
-            <Link className="btn btn-primary" to="/#practice">15分の大問演習から</Link>
-            <Link className="btn" to="/#mocks">90分の模試</Link>
+            <Link className="btn btn-primary" to="/#mocks">模試を選ぶ</Link>
+            <Link className="btn" to="/practice">短い大問演習から</Link>
           </div>
         </div>
       </>

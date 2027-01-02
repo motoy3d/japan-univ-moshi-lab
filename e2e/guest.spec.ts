@@ -6,6 +6,11 @@ test("登録なしで大問演習を解き、結果・満足度・問題への�
 
   await page.goto("/");
   await expect(page.getByRole("heading", { name: "本番と同じ形の予想模試" })).toBeVisible();
+  // ホームは模試だけ。大問演習は一番下のリンクから
+  await expect(page.locator(".stk")).toHaveCount(0);
+  for (const s of ["英語", "世界史", "論文テスト"]) await expect(page.getByRole("region", { name: `${s}の模試` })).toBeVisible();
+  await page.getByRole("link", { name: /大問演習（\d+〜\d+分）/ }).click();
+  await expect(page).toHaveURL(/\/practice$/);
   await page.getByText("文法・語法と中文の空所補充", { exact: true }).click();
   await page.getByRole("link", { name: /今すぐ解く/ }).click();
   await page.getByRole("button", { name: "試験を開始する" }).click();
@@ -46,6 +51,11 @@ test("模試は紙で受ける導線: 印刷 → 答えを入力して採点", a
   await page.getByRole("button", { name: "採点する" }).first().click();
   await expect(page).toHaveURL(/\/results\/local\//);
   await expect(page.getByText("紙で受験")).toBeVisible();
+
+  // 失点の多い分野の大問演習をすすめる
+  const picks = page.locator(".review-practice .rp-row");
+  await expect(picks).toHaveCount(3);
+  await expect(picks.first()).toContainText("下線部の内容説明");
 
   // 採点後は、英文と和訳を並べた全訳を印刷できる
   await page.getByRole("link", { name: "全訳を印刷 / PDF" }).click();
@@ -90,3 +100,14 @@ test("ホーム画面に追加したときの名前は「模試ラボ」", async
   await expect(page.locator('meta[name="application-name"]')).toHaveAttribute("content", "模試ラボ");
   await expect(page).toHaveTitle(/^模試ラボ｜慶應商学部/);
 });
+
+for (const width of [320, 412, 800]) {
+  test(`ホームと大問演習の一覧が、幅 ${width}px の画面で横にはみ出さない`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    for (const [path, ready] of [["/", ".home-practice"], ["/practice", ".stk"]]) {
+      await page.goto(path);
+      await page.locator(ready).first().waitFor();
+      expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(width);
+    }
+  });
+}

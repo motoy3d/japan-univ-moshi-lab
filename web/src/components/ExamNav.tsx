@@ -10,7 +10,8 @@ import type { ExamListItem } from "../../../shared/types";
 type ExamMeta = Pick<ExamListItem, "id" | "kind" | "subject" | "title" | "edition" | "practiceType">;
 
 const kindLabel = (e: Pick<ExamMeta, "kind">) => (e.kind === "practice" ? "大問演習" : "模試");
-const listLink = (e: Pick<ExamMeta, "kind" | "subject">) => `/?subject=${encodeURIComponent(e.subject)}#${e.kind === "practice" ? "practice" : "mocks"}`;
+/** 一覧の場所。演習は科目で絞った大問演習のページ、模試はホームの一覧 */
+export const listLink = (e: Pick<ExamMeta, "kind" | "subject">) => (e.kind === "practice" ? `/practice?subject=${encodeURIComponent(e.subject)}` : "/#mocks");
 
 /** 一覧での呼び名。演習は「返品無料の代償」、模試は「第1回」 */
 export function shortName(e: ExamMeta) {
