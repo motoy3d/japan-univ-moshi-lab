@@ -16,8 +16,6 @@ import { HomePage } from "./pages/HomePage";
 import { PracticePage } from "./pages/PracticePage";
 import { ExamPage } from "./pages/ExamPage";
 import { TakePage } from "./pages/TakePage";
-import { ProctorPage } from "./pages/ProctorPage";
-import { FullMockPage } from "./pages/FullMockPage";
 import { PrintPage } from "./pages/PrintPage";
 import { ResultPage } from "./pages/ResultPage";
 import { HistoryPage } from "./pages/HistoryPage";
@@ -175,8 +173,6 @@ export function App({ designPreview = false }: { designPreview?: boolean }) {
       <Route path="/practice" element={open(<PracticePage />)} />
       <Route path="/exams/:id" element={open(<ExamPage />)} />
       <Route path="/exams/:id/take" element={open(<TakePage />, false)} />
-      <Route path="/exams/:id/proctor" element={open(<ProctorPage />, false)} />
-      <Route path="/full" element={open(<FullMockPage />)} />
       <Route path="/exams/:id/print" element={open(<PrintPage />, false)} />
       <Route path="/exams/:id/photo" element={authed(<PhotoPage />)} />
       <Route path="/results/local/:id" element={open(<LocalResultPage />)} />

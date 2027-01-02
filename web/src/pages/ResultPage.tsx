@@ -12,7 +12,6 @@ import { Histogram, PartBars } from "../components/Charts";
 import { FigureView } from "../components/FigureView";
 import { PassCompare } from "../components/PassCompare";
 import { fullScore, loadSelf, saveSelf } from "../selfgrade";
-import { attemptIn, loadRun } from "../fullmock";
 import { CountUp, Ring, cheer, opportunities } from "../components/Motivation";
 import { MIN_POPULATION_FOR_DEVIATION, scoreForDeviation } from "../../../shared/stats";
 import { hasTranslation, questionLabel } from "../../../shared/scoring";
@@ -63,9 +62,6 @@ function Result({ review, history, best, profile, local }: { review: AttemptRevi
     });
   const selfTotal = selfQs.reduce((t, q) => t + (selfPts[q.id] ?? 0), 0);
   const full = fullScore(a, selfQs, selfPts);
-  // 1日通し模試の途中なら、時間割へ戻る道を出す
-  const run = loadRun();
-  const inRun = !!run && run.examIds.includes(exam.id) && attemptIn(run, exam.id, history)?.attemptId === a.attemptId;
   const loggedIn = !!currentUser();
   useEffect(() => track("result_view", { exam_id: exam.id, kind: exam.kind ?? "mock" }), [exam.id, exam.kind]);
   useTitle(`${examHeading(exam)} 結果`);
@@ -139,7 +135,6 @@ function Result({ review, history, best, profile, local }: { review: AttemptRevi
         <div className="stat">
           <div className="label">得点率</div>
           <div className="value"><CountUp to={pct * 100} decimals={1} /><small>%</small></div>
-          <div className="sub">{a.score} / {a.maxScore}点</div>
         </div>
         <div className="stat">
           <div className="label">所要時間</div>
@@ -148,7 +143,6 @@ function Result({ review, history, best, profile, local }: { review: AttemptRevi
         </div>
       </div>
       {exam.kind !== "practice" && <PassCompare exam={exam} full={full} />}
-      {inRun && <p className="notice"><Link to="/full">1日通し模試の時間割に戻る →</Link></p>}
       <Rating examId={exam.id} attemptRef={a.attemptId} kind={exam.kind ?? "mock"} />
 
       {local && !loggedIn && (

@@ -52,6 +52,10 @@ test("模試は紙で受ける導線: 印刷 → 答えを入力して採点", a
   await expect(page).toHaveURL(/\/results\/local\//);
   await expect(page.getByText("紙で受験")).toBeVisible();
 
+  // 大学公表の受験者平均・合格最低点と、得点率で比べる
+  const pass = page.getByRole("region", { name: "2026年度の本番と比べる" });
+  await expect(pass.getByRole("listitem")).toHaveText([/^あなた\d+%$/, "受験者平均58%", "A方式の合格最低点70%", "B方式の合格最低点75%"]);
+
   // 失点の多い分野の大問演習をすすめる
   const picks = page.locator(".review-practice .rp-row");
   await expect(picks).toHaveCount(3);

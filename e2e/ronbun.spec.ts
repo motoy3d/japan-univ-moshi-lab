@@ -17,6 +17,13 @@ test("論文テスト: 数値・抜き出しに答えて採点できる", async 
   await page.getByRole("button", { name: "解答を提出する" }).click();
   await page.getByRole("button", { name: "提出して採点する" }).click();
   await expect(page.getByText("自動採点 11 / 81点")).toBeVisible();
+  // 論述の自己採点は、0点を付けたものと未採点を区別する。A方式は論文テストを使わないので比べない
+  const pass = page.getByRole("region", { name: "2026年度の本番と比べる" });
+  await expect(pass).not.toContainText("A方式");
+  await expect(pass).toContainText("論述は自己採点すると加わります");
+  const essays = page.locator("select").and(page.getByLabel(/の自己採点$/));
+  for (let i = 0; i < (await essays.count()); i++) await essays.nth(i).selectOption("0");
+  await expect(pass).not.toContainText("論述は自己採点すると加わります");
 });
 
 test("論文テスト: 大問演習を解いて採点できる", async ({ page }) => {

@@ -31,7 +31,6 @@ function MockLists({ exams, best, error }: { exams?: ExamListItem[]; best: BestM
       {schools.map((s) => <p key={s} className="home-sec-claim">{s}の<span>本番と同じ時間・形式</span></p>)}
       <p className="home-sec-lead">本番どおりに受けるなら、印刷して紙で解くのがおすすめです。{getConfig().photoGrading ? "解答用紙は撮影して採点できます。" : "解き終えた答えを入力すると採点できます。"}</p>
       {!exams && !error && <div className="grid-mocks"><Skeletons n={5} cls="mock-skel" /></div>}
-      <Link className="full-banner" to="/full"><b>1日通し模試（B方式）→</b><span>入試当日と同じ時間割で3科目を受け、合計点を合格最低点と比べます。</span></Link>
       <div className="mock-subjects">
         {bySubject(mocks).map(([sub, items]) => (
           <section key={sub} className="mock-subject-card" aria-label={`${sub}の模試`}>
