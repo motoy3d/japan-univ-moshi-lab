@@ -32,6 +32,10 @@ const MOTIFS: Record<string, Motif> = {
   "keio-shogaku-sekaishi-p04": same("M8 52v-9h8v-9h8v-9h16v9h8v9h8v9z", "M28 25v-9h8v9 M28 52V34h8v18"), // 階段状の神殿
   "keio-shogaku-sekaishi-p05": same("M32 14c4 7 14 11 14 20 0 4-3 7-6 8H24c-3-1-6-4-6-8 0-9 10-13 14-20z", "M32 14V7 M29 10h6 M23 42v11h18V42 M32 53v-6"), // 玉ねぎ形の屋根
   "keio-shogaku-sekaishi-p06": same("M16 14h32v36H16z", "M12 14h40 M12 50h40 M25 22v20 M32 22v20 M39 22v12"), // 答案の巻物
+  "keio-shogaku-ronbun-p01": same("M18 24h28l-3 18a11 11 0 0 1-22 0z", "M18 24q-8 0-9-9q7 0 11 6 M46 24q8 0 9-9q-7 0-11 6 M27 32v2 M37 32v2 M28 44h8"), // 牛
+  "keio-shogaku-ronbun-p02": same("M14 26h36L34 54h-4z", "M22 26a6 6 0 1 1 5-9 6 6 0 0 1 10 0 6 6 0 1 1 5 9 M24 42h16"), // 花束
+  "keio-shogaku-ronbun-p03": same("M28 8h8v14l18 10v7l-18-5v11l7 5v5l-11-3-11 3v-5l7-5V34l-18 5v-7l18-10z", "M15 33v1 M49 33v1"), // 飛行機
+  "keio-shogaku-ronbun-p04": same("M12 30h40v24H12z", "M24 30V12h16v18 M28 20l3 3 6-6 M22 30h20"), // 投票箱
 };
 
 const BY_TYPE: [RegExp, Motif][] = [

@@ -151,13 +151,19 @@ interface RonbunProfile {
   essayChars: [number, number];
   markColumns: [number, number];
 }
-function checkRonbunProfile(exam: (typeof EXAMS)[number], pr: RonbunProfile) {
+/** practice: 大問演習（大問ごとの形式だけを見る。合計・試験時間・大問の並びは見ない） */
+function checkRonbunProfile(exam: (typeof EXAMS)[number], pr: RonbunProfile, practice = false) {
   const tag = `プロファイル ${exam.profile}`;
-  if (exam.totalPoints !== pr.totalPoints || exam.durationMin !== pr.durationMin) fail(exam.id, `${tag}: 配点・試験時間が違う`);
-  if (exam.sections.map((s) => s.label).join(",") !== pr.sections.map((s) => s.label).join(",")) return fail(exam.id, `${tag}: 大問の並びが違う`);
+  if (practice) {
+    if (!exam.practiceType) fail(exam.id, "practiceType（一覧の表示名）がない");
+  } else {
+    if (exam.totalPoints !== pr.totalPoints || exam.durationMin !== pr.durationMin) fail(exam.id, `${tag}: 配点・試験時間が違う`);
+    if (exam.sections.map((s) => s.label).join(",") !== pr.sections.map((s) => s.label).join(",")) return fail(exam.id, `${tag}: 大問の並びが違う`);
+  }
   const check = (name: string, v: number, r: [number, number]) => inRange(v, r) || fail(exam.id, `${tag}: ${name} ${v}（基準 ${r.join("〜")}）`);
-  pr.sections.forEach((ps, i) => {
-    const s = exam.sections[i], at = `大問${s.label} の`;
+  exam.sections.forEach((s) => {
+    const ps = pr.sections.find((x) => x.label === s.label), at = `大問${s.label} の`;
+    if (!ps) return fail(exam.id, `大問${s.label} がプロファイルにない`);
     const sq = s.groups.flatMap((g) => g.questions);
     check(`${at}本文の字数`, countChars(s.passage?.paragraphs), ps.passageChars);
     check(`${at}問の数`, s.groups.length, ps.questionGroups);
@@ -182,7 +188,7 @@ function checkRonbunProfile(exam: (typeof EXAMS)[number], pr: RonbunProfile) {
       for (const a of q.answer as string[]) if (!text.includes(a) || a.length !== q.maxChars) fail(exam.id, `${q.id}: 抜き出しの正解「${a}」が本文にないか、字数が合わない`);
   });
   const cols = markColumns(exam);
-  check("マークの解答欄", cols.reduce((n, c) => n + c.cols.length, 0), pr.markColumns);
+  if (!practice) check("マークの解答欄", cols.reduce((n, c) => n + c.cols.length, 0), pr.markColumns);
   // 表示する番号が、マークシートの列と一致すること（接続語は A〜）
   for (const { q, cols: c } of cols) {
     const want = c.length > 1 ? `${c[0]}-${c[c.length - 1]}` : String(c[0]);
@@ -202,6 +208,7 @@ function checkPracticeProfile(exam: (typeof EXAMS)[number]) {
   if (!fs.existsSync(file)) return fail(exam.id, `プロファイル ${exam.profile} が見つからない`);
   const raw = JSON.parse(fs.readFileSync(file, "utf8"));
   if (raw.format === "history-blank-bank") return checkHistoryProfile(exam, raw as HistoryProfile, true);
+  if (raw.format === "ronbun") return checkRonbunProfile(exam, raw as RonbunProfile, true);
   const pr: Profile = raw;
   if (!exam.practiceType) fail(exam.id, "practiceType（一覧の表示名）がない");
   for (const s of exam.sections) {
