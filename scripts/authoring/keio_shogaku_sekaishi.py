@@ -75,12 +75,43 @@ def bank_key(item):
 _counter = {"mark": 0}
 
 
-def section(label, paragraphs, blanks, bank, writes):
+# 空欄の難しさの下限（2025・2026年度の公開問題と比べて決めた。docs/authoring/README.md の世界史の節を参照）
+MIN_RIVALS = 2        # 空欄1つあたりの、同じ種類の紛らわしい語
+MIN_RIVALS_AVG = 2.4  # その大問平均
+MIN_HARD = 6          # 太字の基本用語だけでは答えられない空欄（大問あたり）
+
+
+def check_difficulty(label, blanks, bank, rivals, hard):
+    """語群が「正解＋各空欄の紛らわしい語」だけでできているか、易しすぎる大問になっていないかを調べる。
+    rivals: キー → 紛らわしい語（空白区切り）。hard: 難しめの空欄のキー（空白区切り）"""
+    terms = {t for t, _ in bank}
+    words = {k: v.split() for k, v in rivals.items()}
+    if set(words) != set(blanks):
+        raise ValueError(f"大問{label}: 紛らわしい語の表と空欄が合わない {sorted(set(words) ^ set(blanks))}")
+    for k, ws in words.items():
+        if blanks[k]["answer"] in ws or not set(ws) <= terms:
+            raise ValueError(f"大問{label}: 空欄 {k} の紛らわしい語が、正解と同じか語群にない: {ws}")
+        if len(set(ws)) < MIN_RIVALS:
+            raise ValueError(f"大問{label}: 空欄 {k} の紛らわしい語が {MIN_RIVALS} 語未満（消去法で解ける）")
+    avg = sum(len(ws) for ws in words.values()) / len(words)
+    if avg < MIN_RIVALS_AVG:
+        raise ValueError(f"大問{label}: 紛らわしい語の平均 {avg:.1f} が {MIN_RIVALS_AVG} 未満")
+    unused = terms - {b["answer"] for b in blanks.values()} - {w for ws in words.values() for w in ws}
+    if unused:
+        raise ValueError(f"大問{label}: どの空欄とも紛らわしくない語が語群にある {sorted(unused)}")
+    keys = hard.split()
+    if not set(keys) <= set(blanks) or len(set(keys)) < MIN_HARD:
+        raise ValueError(f"大問{label}: 難しめの空欄が {MIN_HARD} 未満か、空欄にないキーがある {keys}")
+
+
+def section(label, paragraphs, blanks, bank, writes, rivals, hard):
     """大問を組み立てる。
     paragraphs: 本文。空欄は [[キー]]、下線部は {{u:a|語句}}、記述の空欄（あ）は文字のまま書く。
     blanks: キー → blank()。本文に出てくる順に解答番号を振る。
     bank: 語群（(語句, 読み) のリスト）。正解の語句をすべて含めること。
-    writes: write() / essay() のリスト（問2以降の順）。"""
+    writes: write() / essay() のリスト（問2以降の順）。
+    rivals, hard: check_difficulty() を参照。"""
+    check_difficulty(label, blanks, bank, rivals, hard)
     terms = [t for t, _ in bank]
     if len(set(terms)) != len(terms):
         dup = sorted({t for t in terms if terms.count(t) > 1})
