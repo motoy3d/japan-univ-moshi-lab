@@ -155,7 +155,7 @@ npm -w infra run synth # CDK の合成確認（infra/package.json 参照）
 **2026-12-29 に「ステッカーラリー」へ変更**（配色 `pop`、`web/src/styles-sticker.css`）。大問演習を1つ解くとステッカーが1枚、模試は点数入りの記念ステッカーになる。
 - 受験中・印刷の画面は空色のまま（`design.ts` の `applySurface`）。
 - 演習を足したら `web/src/components/Sticker.tsx` の `MOTIFS` に絵柄を1つ足す（無いあいだは種類ごとの絵柄で代用）。
-- ファビコン・ホーム画面のアイコン・SNS 共有用の画像（`web/public/`）は `npm run images` で作る（`scripts/build-images.tsx`）。
+- ファビコン・ホーム画面のアイコン・SNS 共有用の画像（`web/public/`）は `npm run images` で作る（`scripts/build-images.tsx`）。科目を足したら `shared/subjects.ts` に加えて作り直す（題名や説明の抜けは単体テストが見つける）。
 - 登録なしの人の自己ベストは `moshi.guest.best.v1` に点数だけ保存する（結果の全文は10件まで）。
 
 以下はそれまでの決定。

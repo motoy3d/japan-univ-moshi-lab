@@ -27,7 +27,7 @@ export function AboutPage() {
         <MarkStrip />
         <div className="about-cta">
           <Link className="btn btn-primary" to="/#practice">まず15分の大問演習から</Link>
-          <Link className="btn" to="/#mocks">90分の模試を見る</Link>
+          <Link className="btn" to="/#mocks">本番と同じ時間の模試を見る</Link>
         </div>
       </header>
 

@@ -4,7 +4,7 @@
 
 第1弾は **慶應義塾大学 商学部 英語**（90分・200点、大問 I〜VIII、マーク46問＋記述11問）。
 
-第2弾として **慶應義塾大学 商学部 世界史**（60分・100点、大問3題、語群から選ぶ空欄59＋記述・論述19）の第1回を作成中です（形式の根拠は `content/profiles/keio-shogaku-sekaishi.json`、品質は `docs/quality/review-keio-shogaku-sekaishi-01.md`）。
+第2弾として **慶應義塾大学 商学部 世界史**（60分・100点、大問3題、語群から選ぶ空欄59＋記述・論述19）の第1〜4回があります（形式の根拠は `content/profiles/keio-shogaku-sekaishi.json`、品質は `docs/quality/review-keio-shogaku-sekaishi-01.md`）。
 
 第3弾として **慶應義塾大学 商学部 論文テスト（B方式の小論文）**（70分・100点、大問2題）の第1回があります（形式の根拠は `content/profiles/keio-shogaku-ronbun.json`、品質は `docs/quality/review-keio-shogaku-ronbun-01.md`）。
 

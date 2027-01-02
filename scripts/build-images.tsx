@@ -5,6 +5,7 @@ import fs from "node:fs";
 import { chromium } from "@playwright/test";
 import * as React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
+import { SUBJECT_LINE } from "../shared/subjects";
 import { Sticker } from "../web/src/components/Sticker";
 
 // tsx は web/ の部品を React.createElement の形に変換するので、React を見えるようにしておく
@@ -19,7 +20,7 @@ const STICKERS: [string, number, number, number][] = [
   ["keio-shogaku-eigo-p08", 715, 66, 1.75],
   ["keio-shogaku-sekaishi-p06", 945, 82, 1.65],
   ["keio-shogaku-eigo-p07", 838, 240, 1.75],
-  ["keio-shogaku-eigo-p10", 690, 404, 1.65],
+  ["keio-shogaku-eigo-p10", 722, 418, 1.65],
   ["keio-shogaku-eigo-p12", 938, 410, 1.7],
 ];
 const stickers = STICKERS.map(
@@ -38,7 +39,7 @@ h1 { margin: 16px 0 26px; font: 400 76px/1.3 "Mochiy Pop One"; white-space: nowr
 .brand { position: absolute; left: 76px; bottom: 76px; display: flex; align-items: center; gap: 16px; font-size: 32px; }
 .brand svg { width: 56px; height: 56px; } .brand small { font-size: 25px; margin-left: 8px; }
 </style><body><div class="panel"></div>
-<div class="copy"><p>慶應義塾大学 商学部の</p><h1>本番と同じ形の<br>予想模試</h1><p class="free">英語・世界史　無料・登録なし</p></div>
+<div class="copy"><p>慶應義塾大学 商学部の</p><h1>本番と同じ形の<br>予想模試</h1><p class="free">${SUBJECT_LINE}　無料・登録なし</p></div>
 ${stickers}
 <div class="brand">${logo}<span>模試ラボ</span><small>moshi-lab.com</small></div></body></html>`;
 
