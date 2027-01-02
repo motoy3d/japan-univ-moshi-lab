@@ -200,9 +200,9 @@ function Result({ review, history, best, profile, local }: { review: AttemptRevi
 
       {selfQs.length > 0 && (
         <section className="card" style={{ marginTop: 16 }} aria-label="論述の自己採点">
-          <b>論述は自己採点です</b>
+          <b>論述{selfQs.length}問は、自分で点を付けます</b>
           <p className="small" style={{ margin: "4px 0" }}>
-            論述 {selfQs.length}問（{selfMax}点）は自動採点の得点・偏差値に含めていません。下の解説にある模範解答と採点の観点を見て、各問に点を付けてください（この端末に保存されます）。
+            書き方が一つに決まらないため、自動では採点していません。下の解説の模範解答と採点の観点を見て、点を選んでください。偏差値には入りません。
           </p>
           <p style={{ margin: 0 }}>
             自動採点 {a.score} / {a.maxScore}点 ＋ 論述 {selfTotal} / {selfMax}点 ＝ <b>{a.score + selfTotal}</b> / {a.maxScore + selfMax}点（参考）
